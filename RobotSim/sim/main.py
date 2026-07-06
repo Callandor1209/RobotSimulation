@@ -8,6 +8,7 @@ print("Python: Hello Java")
 #All these errors are not actual errors it is mujoco and pylance being stupid
 #TODO clean up XML code to be in an xml file and not sitting in the Python
 xml = """
+
 <mujoco>
 <include file="C:/Random Robotics Stuff/Testing/Block CAD/field.xml"/>
     <default>
@@ -20,29 +21,37 @@ xml = """
         </default>
     </default>
     <worldbody>
-        <body name="ball1" pos="8 3 2" euler="0 0 0">
+        <replicate count="100" offset="0.03 0.03 0.3">
+        <body name="ball" pos="8.4 3 2" euler="0 0 0">
             <joint type="free"/>
             <geom class="fuel"></geom>
         </body>
-        <body name="ball2" pos="4.63 4.03 10" euler="0 0 0">
-                <joint type="free"/>
-            <geom class="fuel"></geom>
-        </body>
-        <body name="ball3" pos="8 3.02 6" euler="0 0 0">
-            <joint type="free"/>
-            <geom class="fuel"></geom>
-        </body>
-        <body name="ball4" pos="4.63 4.03 11" euler="0 0 0">
-            <joint type="free"/>
-            <geom class="fuel"></geom>
-        </body>
+        </replicate>
     </worldbody>
     
 </mujoco>
 """
 
+model = mujoco.MjModel.from_xml_string(xml) # type: ignore
+
 def triggerShutdown():
     sys.exit(0)
+
+def collectIds():
+    ball_ids=[]
+    i = 0
+    prefix = "ball"
+
+    for i in range(model.nbody):
+            string = model.body(i).name
+            if string.startswith(prefix):
+                id = model.body(i).id
+                ball_ids.append(id)
+                i+=1
+    return ball_ids
+
+
+
 
 def  main():
     inst = ntcore.NetworkTableInstance.getDefault()
@@ -53,17 +62,13 @@ def  main():
     inst.startClient4("Python")
     inst.setServer("localhost")
 
-
-
-
-    
-    model = mujoco.MjModel.from_xml_string(xml) # type: ignore
-    ball1id = model.body("ball1").id
-    ball2id = model.body("ball2").id
-    ball3id = model.body("ball3").id
-    ball4id = model.body("ball4").id
     data = mujoco.MjData(model) # type: ignore
     connectionCounter = 0
+
+    ids = collectIds()
+    print(ids)
+
+
 
 
 
@@ -75,14 +80,15 @@ def  main():
             connectionCounter += 1
             time.sleep(0.02)
         else:
-            ball1Pose = Pose3d(Translation3d(data.xpos[ball1id]), Rotation3d())
-            ball2Pose = Pose3d(Translation3d(data.xpos[ball2id]), Rotation3d())
-            ball3Pose = Pose3d(Translation3d(data.xpos[ball3id]), Rotation3d())
-            ball4Pose = Pose3d(Translation3d(data.xpos[ball4id]), Rotation3d())
-            fuelPosePub.set([ball1Pose, ball2Pose,ball3Pose,ball4Pose])
+            i=0
+            poseArray = []
+            for i in ids:
+                pose = Pose3d(Translation3d(data.xpos[i]), Rotation3d())
+                poseArray.append(pose)
+            fuelPosePub.set(poseArray)
             connectionCounter = 0  
             mujoco.mj_step(model,data) # type: ignore
-            time.sleep(0.001)
+            time.sleep(0.0001)
         if(connectionCounter > 100):    
             print("Python out")
             triggerShutdown()
@@ -90,3 +96,4 @@ def  main():
 
 if __name__ == "__main__":
     main()
+
