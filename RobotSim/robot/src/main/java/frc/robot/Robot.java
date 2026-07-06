@@ -5,34 +5,26 @@
 package frc.robot;
 
 import java.io.IOException;
-import java.util.function.DoubleSupplier;
 
 import org.littletonrobotics.junction.LoggedRobot;
 import org.littletonrobotics.junction.Logger;
 import org.littletonrobotics.junction.networktables.NT4Publisher;
 import org.littletonrobotics.junction.wpilog.WPILOGWriter;
-import org.opencv.dnn.Net;
 
 import com.ctre.phoenix6.swerve.SwerveModule.DriveRequestType;
 import com.ctre.phoenix6.swerve.SwerveRequest;
 
-import edu.wpi.first.math.kinematics.SwerveModulePosition;
-import edu.wpi.first.networktables.DoublePublisher;
-import edu.wpi.first.networktables.DoubleSubscriber;
-import edu.wpi.first.networktables.NetworkTable;
-import edu.wpi.first.networktables.NetworkTableInstance;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.CommandScheduler;
 import edu.wpi.first.wpilibj2.command.button.CommandXboxController;
 import frc.robot.commands.DrivetrainDefaultCommand;
 import frc.robot.subsystems.DrivetrainSubsystem;
+import frc.robot.util.Logging;
+import frc.robot.util.NetworkTables;
 import frc.robot.util.TunerConstants;
 
 public class Robot extends LoggedRobot {
   private Command m_autonomousCommand;
-
-  DoublePublisher mod1Pub;
-  DoubleSubscriber mod1Sub;
 
 
   public static final SwerveRequest.FieldCentric SWERVE_REQUEST_DRIVE = new SwerveRequest.FieldCentric()
@@ -42,7 +34,12 @@ public class Robot extends LoggedRobot {
 
   public static final CommandXboxController DRIVER_CONTROLLER = new CommandXboxController(0);
 
+  public static NetworkTables NETWORK_TABLES;
+  public static Logging LOGGING;
+
   public Robot() {
+
+    
 
       if(isSimulation()){
       ProcessBuilder pb = new ProcessBuilder("py", "-u", "C:\\RobotSimulation\\RobotSim\\sim\\main.py").inheritIO();
@@ -53,8 +50,9 @@ public class Robot extends LoggedRobot {
         //   System.out.println("The simulation failed to start");
         // }
         System.out.println("Java: Hello Python");
+        NETWORK_TABLES = new NetworkTables();
+        LOGGING = new Logging();
       } catch (IOException e) {
-        // TODO Auto-generated catch block
         e.printStackTrace();
         System.out.println("Failed");
       }
@@ -74,11 +72,6 @@ public class Robot extends LoggedRobot {
 
     configureDriverBindings();
 
-    NetworkTableInstance inst = NetworkTableInstance.getDefault();
-    NetworkTable table = inst.getTable("datatable");
-    mod1Pub = table.getDoubleTopic("mod1").publish();
-    mod1Sub = table.getDoubleTopic("mod1Py").subscribe(0.0);
-
   }
 
   public void configureDriverBindings(){
@@ -88,9 +81,8 @@ public class Robot extends LoggedRobot {
   @Override
   public void robotPeriodic() {
     CommandScheduler.getInstance().run();
-    SwerveModulePosition[] array = DRIVETRAIN_SUBSYSTEM.getState().ModulePositions;
-    mod1Pub.set(array[1].angle.getDegrees());
-    System.out.println("Java: " + mod1Sub.get());
+    LOGGING.periodic();
+    NETWORK_TABLES.periodic();
 
   }
 
