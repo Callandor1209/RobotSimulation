@@ -7,6 +7,8 @@ print("Python: Hello Java")
 
 #All these errors are not actual errors it is mujoco and pylance being stupid
 #TODO clean up XML code to be in an xml file and not sitting in the Python
+
+#TODO add realistic friction values to the carpet, bump, and fuel
 xml = """
 
 <mujoco>
@@ -14,20 +16,27 @@ xml = """
     <default>
         <default class="fuel">
             <geom type="sphere" size="0.0751" mass="0.215" friction="1.05 0.02 0.01"
-             solref="0.012 0.2"
+             solref="0.012 0.5"
              solimp="0.85 0.92 0.012 0.5 2"
              condim="6"
              margin="0.001"/>
         </default>
     </default>
     <worldbody>
-        <replicate count="100" offset="0.03 0.03 0.3">
-        <body name="ball" pos="8.4 3 2" euler="0 0 0">
+        <replicate count="12" offset="0.16 0 0">
+        <replicate count="30" offset="0 0.16 0">
+        <body name="ball" pos="7.3 1.75 0" euler="0 0 0">
             <joint type="free"/>
             <geom class="fuel"></geom>
         </body>
         </replicate>
+        </replicate>
+        <body name="ball" pos="8 4 6" euler="0 0 0">
+            <joint type="free"/>
+            <geom class="fuel"></geom>
+        </body>
     </worldbody>
+<option timestep="0.004" integrator="implicitfast"/>
     
 </mujoco>
 """
@@ -55,7 +64,7 @@ def collectIds():
 
 def  main():
     inst = ntcore.NetworkTableInstance.getDefault()
-    table = inst.getTable("datatable")
+    table = inst.getTable("Sim Logging Table")
     mod1Sub = table.getDoubleTopic("mod1").subscribe(0)
     mod1Pub = table.getDoubleTopic("mod1Py").publish()
     fuelPosePub = table.getStructArrayTopic("fuelPoses", Pose3d).publish()
@@ -66,8 +75,6 @@ def  main():
     connectionCounter = 0
 
     ids = collectIds()
-    print(ids)
-
 
 
 
@@ -76,6 +83,8 @@ def  main():
     #This is the main "periodic" loop, no lockstep has been given yet
     #TODO implement literally anything better than a sleep timer
     while True:
+        start_time = time.perf_counter()
+
         if(inst.isConnected() == False):
             connectionCounter += 1
             time.sleep(0.02)
@@ -87,8 +96,17 @@ def  main():
                 poseArray.append(pose)
             fuelPosePub.set(poseArray)
             connectionCounter = 0  
-            mujoco.mj_step(model,data) # type: ignore
-            time.sleep(0.0001)
+            mujoco.mj_step(model,data) # type: ignore   
+            mujoco.mj_step(model,data) # type: ignore   
+            mujoco.mj_step(model,data) # type: ignore   
+            mujoco.mj_step(model,data) # type: ignore  
+            mujoco.mj_step(model,data) # type: ignore  
+            timer = 0
+            end_time = time.perf_counter()
+            timer = end_time - start_time
+            if(timer < 0.02):
+                time.sleep(0.02 - timer)
+
         if(connectionCounter > 100):    
             print("Python out")
             triggerShutdown()
