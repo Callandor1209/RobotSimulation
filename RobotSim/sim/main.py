@@ -81,7 +81,6 @@ def  main():
 
 
     #This is the main "periodic" loop, no lockstep has been given yet
-    #TODO implement literally anything better than a sleep timer
     while True:
         start_time = time.perf_counter()
 
@@ -96,11 +95,10 @@ def  main():
                 poseArray.append(pose)
             fuelPosePub.set(poseArray)
             connectionCounter = 0  
-            mujoco.mj_step(model,data) # type: ignore   
-            mujoco.mj_step(model,data) # type: ignore   
-            mujoco.mj_step(model,data) # type: ignore   
-            mujoco.mj_step(model,data) # type: ignore  
-            mujoco.mj_step(model,data) # type: ignore  
+            i = 0
+            while i < 5:
+                mujoco.mj_step(model,data) # type: ignore   
+                i += 1
             timer = 0
             end_time = time.perf_counter()
             timer = end_time - start_time
