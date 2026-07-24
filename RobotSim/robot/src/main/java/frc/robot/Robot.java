@@ -5,20 +5,26 @@
 package frc.robot;
 
 import java.io.IOException;
+import java.sql.Time;
 
 import org.littletonrobotics.junction.LoggedRobot;
 import org.littletonrobotics.junction.Logger;
 import org.littletonrobotics.junction.networktables.NT4Publisher;
 import org.littletonrobotics.junction.wpilog.WPILOGWriter;
 
+import com.ctre.phoenix6.Utils;
 import com.ctre.phoenix6.swerve.SwerveModule.DriveRequestType;
 import com.ctre.phoenix6.swerve.SwerveRequest;
 
+import edu.wpi.first.math.geometry.Rotation2d;
+import edu.wpi.first.wpilibj.Timer;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.CommandScheduler;
+import edu.wpi.first.wpilibj2.command.InstantCommand;
 import edu.wpi.first.wpilibj2.command.button.CommandXboxController;
 import frc.robot.commands.DrivetrainDefaultCommand;
 import frc.robot.subsystems.DrivetrainSubsystem;
+import frc.robot.subsystems.IntakeRollerSubsystem;
 import frc.robot.util.Logging;
 import frc.robot.util.NetworkTables;
 import frc.robot.util.TunerConstants;
@@ -27,16 +33,28 @@ public class Robot extends LoggedRobot {
   private Command m_autonomousCommand;
 
 
-  public static final SwerveRequest.FieldCentric SWERVE_REQUEST_DRIVE = new SwerveRequest.FieldCentric()
-    .withDriveRequestType(DriveRequestType.OpenLoopVoltage); // Use open-loop control for drive motors
+  
   public static final SwerveRequest.SwerveDriveBrake SWERVE_REQUEST_BRAKE = new SwerveRequest.SwerveDriveBrake();
   public static final DrivetrainSubsystem DRIVETRAIN_SUBSYSTEM = TunerConstants.createDrivetrain();
+  public static final IntakeRollerSubsystem INTAKE_ROLLER_SUBSYSTEM = new IntakeRollerSubsystem();
 
   public static final CommandXboxController DRIVER_CONTROLLER = new CommandXboxController(0);
+    public static final SwerveRequest.FieldCentric SWERVE_REQUEST_DRIVE = new SwerveRequest.FieldCentric().withDeadband(DRIVETRAIN_SUBSYSTEM.getMaxVelocity() * 0.05).withRotationalDeadband(DRIVETRAIN_SUBSYSTEM.getMaxRotationalVelocity() * 0.05)
+      .withDriveRequestType(DriveRequestType.OpenLoopVoltage); // Use open-loop control for drive motors
 
   public static NetworkTables NETWORK_TABLES;
   public static Logging LOGGING;
 
+  public static boolean CUT_POWER = false;
+
+  private double startTime;
+  private double endTime = 0.0;
+
+  public double timesRun = 0;
+
+  public Timer periodicTimer = new Timer();
+
+  public static double lastLoopTime = 0;
   public Robot() {
 
     
@@ -57,6 +75,7 @@ public class Robot extends LoggedRobot {
         System.out.println("Failed");
       }
     }
+      periodicTimer.start();
 
     Logger.recordMetadata("ProjectName", "MyProject"); // Set a metadata value
 
@@ -70,21 +89,32 @@ public class Robot extends LoggedRobot {
     Logger.start(); // Start logging! No more data receivers, replay sources, or metadata values may
                     // be added.
 
+            if (Utils.isSimulation()) {
+            DRIVETRAIN_SUBSYSTEM.startSimThread();
+        }
+
     configureDriverBindings();
 
   }
 
   public void configureDriverBindings(){
+    DRIVER_CONTROLLER.rightTrigger().whileTrue(new InstantCommand(() -> Robot.CUT_POWER = true));
+    DRIVER_CONTROLLER.rightTrigger().whileFalse(new InstantCommand(() -> Robot.CUT_POWER = false));
     DRIVETRAIN_SUBSYSTEM.setDefaultCommand(new DrivetrainDefaultCommand());
   }
 
   @Override
   public void robotPeriodic() {
+    lastLoopTime = periodicTimer.get();
+    periodicTimer.restart();
+    timesRun++;
+    //System.out.println("Java times run: " + timesRun);
     CommandScheduler.getInstance().run();
     LOGGING.periodic();
-    NETWORK_TABLES.periodic();
+    //NETWORK_TABLES.periodic();
+    //obot.DRIVETRAIN_SUBSYSTEM.holdPosition();
 
-  }
+  } 
 
   @Override
   public void disabledInit() {

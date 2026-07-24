@@ -174,9 +174,6 @@ public class DrivetrainSubsystem extends TunerSwerveDrivetrain implements Subsys
             SwerveDrivetrainConstants drivetrainConstants,
             SwerveModuleConstants<?, ?, ?>... modules) {
         super(drivetrainConstants, modules);
-        if (Utils.isSimulation()) {
-            startSimThread();
-        }
         // configureAutoBuilder();
     }
 
@@ -242,7 +239,7 @@ public class DrivetrainSubsystem extends TunerSwerveDrivetrain implements Subsys
         super(drivetrainConstants, odometryUpdateFrequency, odometryStandardDeviation, visionStandardDeviation,
                 modules);
         if (Utils.isSimulation()) {
-            startSimThread();
+           startSimThread();
         }
         // configureAutoBuilder();
     }
@@ -357,7 +354,7 @@ public class DrivetrainSubsystem extends TunerSwerveDrivetrain implements Subsys
         m_poseEstimator.resetPosition(pose.getRotation(), getState().ModulePositions, pose);
     }
 
-    private void startSimThread() {
+    public void startSimThread() {
         m_lastSimTime = Utils.getCurrentTimeSeconds();
 
         /* Run simulation at a faster rate so PID gains behave more reasonably */
@@ -367,7 +364,9 @@ public class DrivetrainSubsystem extends TunerSwerveDrivetrain implements Subsys
             m_lastSimTime = currentTime;
 
             /* use the measured time delta, get battery voltage from WPILib */
-            updateSimState(deltaTime, RobotController.getBatteryVoltage());
+            //updateSimState(deltaTime, RobotController.getBatteryVoltage());  
+
+        Robot.NETWORK_TABLES.periodic();
         });
         m_simNotifier.startPeriodic(kSimLoopPeriod);
     }

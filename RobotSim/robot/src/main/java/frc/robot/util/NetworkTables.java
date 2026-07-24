@@ -4,15 +4,23 @@
 
 package frc.robot.util;
 
+import java.util.ArrayList;
+
+import org.littletonrobotics.junction.Logger;
+
+import com.ctre.phoenix6.hardware.CANcoder;
+import com.ctre.phoenix6.hardware.Pigeon2;
+import com.ctre.phoenix6.hardware.TalonFX;
+import com.ctre.phoenix6.sim.ChassisReference;
+import com.ctre.phoenix6.swerve.SwerveModule;
+
 import edu.wpi.first.math.geometry.Pose3d;
-import edu.wpi.first.math.geometry.Rotation3d;
-import edu.wpi.first.math.kinematics.SwerveModulePosition;
-import edu.wpi.first.math.kinematics.SwerveModuleState;
+import edu.wpi.first.networktables.DoubleArrayPublisher;
 import edu.wpi.first.networktables.DoubleArraySubscriber;
 import edu.wpi.first.networktables.DoublePublisher;
-import edu.wpi.first.networktables.DoubleSubscriber;
 import edu.wpi.first.networktables.NetworkTable;
 import edu.wpi.first.networktables.NetworkTableInstance;
+import edu.wpi.first.networktables.StructSubscriber;
 import frc.robot.Robot;
 
 /** Add your docs here. */
@@ -20,42 +28,106 @@ public class NetworkTables {
     //This class is for anything going between Python and Java, all Subscribers and Publishers go through here
     //Any variables the rest of the robot code needs should be public in this class
 
-    DoublePublisher mod1Pub;
-    DoublePublisher mod2Pub;
-    DoublePublisher mod3Pub;
-    DoublePublisher mod4Pub;
-    DoubleSubscriber mod1Sub;
-    DoublePublisher modTarget1Pub;
-    DoublePublisher modTarget2Pub;
-    DoublePublisher modTarget3Pub;
-    DoublePublisher modTarget4Pub;
+    DoublePublisher totalTime;
+    DoubleArrayPublisher steerVoltages;
+    DoubleArrayPublisher driveVoltages;
+
+    DoubleArraySubscriber steerPositions;
+    DoubleArraySubscriber steerVelocities;
+
+    DoubleArraySubscriber drivePositions;
+    DoubleArraySubscriber driveVelocities;
+
+    StructSubscriber<Pose3d> robotPosition;
+
+    Pigeon2 pigeon2 = Robot.DRIVETRAIN_SUBSYSTEM.getPigeon2();
+
+    ArrayList<Double> steerVoltageArray = new ArrayList<>();
+    ArrayList<Double> driveVoltageArray = new ArrayList<>();
+
+    NetworkTableInstance inst = NetworkTableInstance.getDefault();
+    NetworkTable table = inst.getTable("Sim Logging Table");
 
     public NetworkTables() {
 
-        NetworkTableInstance inst = NetworkTableInstance.getDefault();
-        NetworkTable table = inst.getTable("datatable");
-        mod1Pub = table.getDoubleTopic("module1").publish();
-        mod2Pub = table.getDoubleTopic("module2").publish();
-        mod3Pub = table.getDoubleTopic("module3").publish();
-        mod4Pub = table.getDoubleTopic("module4").publish();
-        modTarget1Pub = table.getDoubleTopic("moduleTarget1").publish();
-        modTarget2Pub = table.getDoubleTopic("moduleTarget2").publish();
-        modTarget3Pub = table.getDoubleTopic("moduleTarget3").publish();
-        modTarget4Pub = table.getDoubleTopic("moduleTarget4").publish();
-        mod1Sub = table.getDoubleTopic("mod1Py").subscribe(0.0);
+        totalTime = table.getDoubleTopic("totalTime").publish();
+
+        steerVoltages = table.getDoubleArrayTopic("steerVoltages").publish();
+        driveVoltages = table.getDoubleArrayTopic("driveVoltages").publish();
+
+        steerPositions = table.getDoubleArrayTopic("steerPositions").subscribe(new double[] {0,0,0,0});
+
+        steerVelocities = table.getDoubleArrayTopic("steerVelocities").subscribe(new double[] {0,0,0,0});
+
+        drivePositions = table.getDoubleArrayTopic("drivePositions").subscribe(new double[] {0,0,0,0});
+
+        driveVelocities = table.getDoubleArrayTopic("driveVelocities").subscribe(new double[] {0,0,0,0});
+
+        robotPosition = table.getStructTopic("robotPosition", Pose3d.struct).subscribe(new Pose3d());
     }
 
     public void periodic() {
-        SwerveModulePosition[] array = Robot.DRIVETRAIN_SUBSYSTEM.getState().ModulePositions;
-        mod1Pub.set(array[0].angle.getDegrees());
-        mod2Pub.set(array[1].angle.getDegrees());
-        mod3Pub.set(array[2].angle.getDegrees());
-        mod4Pub.set(array[3].angle.getDegrees());
-        SwerveModuleState[] motorArray = Robot.DRIVETRAIN_SUBSYSTEM.getState().ModuleTargets;
-        modTarget1Pub.set(motorArray[0].angle.getDegrees());
-        modTarget2Pub.set(motorArray[1].angle.getDegrees());
-        modTarget3Pub.set(motorArray[2].angle.getDegrees());
-        modTarget4Pub.set(motorArray[3].angle.getDegrees());
+        totalTime.set(Robot.lastLoopTime);
+
+        inst.flush();
+
+       logSwerveModules();
+
+    }
+
+
+    public void logSwerveModules(){
+        SwerveModule[] modules = Robot.DRIVETRAIN_SUBSYSTEM.getModules();
+
+         //System.out.println(modules[0].getSteerMotor().getPosition());
+
+        double[] steerPos = steerPositions.get();
+        double[] steerVel = steerVelocities.get();
+        double[] drivePos = drivePositions.get();
+        double[] driveVel = driveVelocities.get();  
+
+        Pose3d robotPos = robotPosition.get();
+
+        pigeon2.getSimState().setSupplyVoltage(12);
+        pigeon2.getSimState().setRawYaw(Math.toDegrees(robotPos.getRotation().getZ()));
+
+
+        
+ 
+        for(int i = 0; i < modules.length; i++){
+            TalonFX steer = (TalonFX) modules[i].getSteerMotor();
+            TalonFX drive = (TalonFX) modules[i].getDriveMotor();
+            CANcoder encoder = (CANcoder) modules[i].getEncoder();
+            if(i == 1 || i == 3){
+                drive.getSimState().Orientation = ChassisReference.Clockwise_Positive;
+
+            }
+            else{
+                drive.getSimState().Orientation = ChassisReference.CounterClockwise_Positive;
+            }
+                            steer.getSimState().Orientation = ChassisReference.CounterClockwise_Positive    ;
+                encoder.getSimState().Orientation = ChassisReference.CounterClockwise_Positive  ;
+            steer.getSimState().setSupplyVoltage(12);
+            steer.getSimState().setRawRotorPosition(steerPos[i] * 21.4286 / (2 * Math.PI));
+            steer.getSimState().setRotorVelocity(steerVel[i]  * 21.4286 / (2 * Math.PI));
+            drive.getSimState().setSupplyVoltage(12);
+            drive.getSimState().setRawRotorPosition(drivePos[i] * 6.75 / (2 * Math.PI));
+            drive.getSimState().setRotorVelocity(driveVel[i] *  6.75 / (2 * Math.PI));
+            encoder.getSimState().setSupplyVoltage(12);
+            encoder.getSimState().setRawPosition(steerPos[i] / (2 * Math.PI));
+            encoder.getSimState().setVelocity(steerVel[i] / (2 * Math.PI));
+            steerVoltageArray.add(steer.getSimState().getMotorVoltage());
+            driveVoltageArray.add(drive.getSimState().getMotorVoltage());
+        }
+        double[] steerVolts = steerVoltageArray.stream().mapToDouble(Double::doubleValue).toArray();
+        double[] driveVolts = driveVoltageArray.stream().mapToDouble(Double::doubleValue).toArray();
+        steerVoltages.set(steerVolts);
+        driveVoltages.set(driveVolts);
+        driveVoltageArray.clear();   
+        steerVoltageArray.clear();
+
         
     }
+
+    //The decided way of logging swerves will be fl fr bl br (in accordance with the Phoenix CTRE method of logging )
 }

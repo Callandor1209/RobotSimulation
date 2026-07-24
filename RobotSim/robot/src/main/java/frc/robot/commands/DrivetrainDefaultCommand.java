@@ -30,7 +30,7 @@ public class DrivetrainDefaultCommand extends Command {
     double controllerDirection = DriverStation.getAlliance().orElse(Alliance.Blue) == Alliance.Red ? 1 : -1;
     double x = Robot.DRIVER_CONTROLLER.getRawAxis(1) * controllerDirection;
     double y = Robot.DRIVER_CONTROLLER.getRawAxis(0) * controllerDirection;
-    double r = Robot.DRIVER_CONTROLLER.getRawAxis(4) * -1;
+    double r = Robot.DRIVER_CONTROLLER.getRawAxis(2) * -1;
     x = squareAndKeepSign(x);
     y = squareAndKeepSign(y);
     r = squareAndKeepSign(r);
@@ -41,6 +41,12 @@ public class DrivetrainDefaultCommand extends Command {
     x = x * maxVelocity;
     y = y * maxVelocity;
     r = r * Robot.DRIVETRAIN_SUBSYSTEM.getMaxRotationalVelocity();
+
+    if(Robot.CUT_POWER == true){
+      x = x * 0.4;
+      y = y * 0.4;
+      r = r * 0.4;
+    }
 
 
     Robot.DRIVETRAIN_SUBSYSTEM.drive(x, y, r);
