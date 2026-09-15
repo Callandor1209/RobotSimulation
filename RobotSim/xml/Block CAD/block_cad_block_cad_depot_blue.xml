@@ -1,0 +1,25 @@
+<mujoco model="block_cad_block_cad_depot_blue">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="0.000000_0.000000_1.000000_0.000000_0.000000" specular="0.0" shininess="0.0" rgba="0.0000 0.0000 1 1"/>
+    <mesh file="block_cad_block_cad_depot_blue.obj"/>
+    <mesh file="block_cad_block_cad_depot_blue_collision_0.obj"/>
+    <mesh file="block_cad_block_cad_depot_blue_collision_1.obj"/>
+    <mesh file="block_cad_block_cad_depot_blue_collision_2.obj"/>
+  </asset>
+  <worldbody>
+    <body name="block_cad_block_cad_depot_blue">
+      <geom material="0.000000_0.000000_1.000000_0.000000_0.000000" mesh="block_cad_block_cad_depot_blue" class="visual"/>
+      <geom mesh="block_cad_block_cad_depot_blue_collision_0" rgba="0.2936289856124683 0.4629317865800038 0.4407866181629322 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_depot_blue_collision_1" rgba="0.5635600123616458 0.25627804285112343 0.62173253244822 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_depot_blue_collision_2" rgba="0.07955455128070188 0.622714937148887 0.4164324852664246 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

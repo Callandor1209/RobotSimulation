@@ -1,0 +1,33 @@
+<mujoco model="block_cad_block_cad_outpost_blue">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="0.000000_0.000000_1.000000_0.000000_0.000000" specular="0.0" shininess="0.0" rgba="0.0000 0.0000 1 1"/>
+    <mesh file="block_cad_block_cad_outpost_blue.obj"/>
+    <mesh file="block_cad_block_cad_outpost_blue_collision_0.obj"/>
+    <mesh file="block_cad_block_cad_outpost_blue_collision_1.obj"/>
+    <mesh file="block_cad_block_cad_outpost_blue_collision_2.obj"/>
+    <mesh file="block_cad_block_cad_outpost_blue_collision_3.obj"/>
+    <mesh file="block_cad_block_cad_outpost_blue_collision_4.obj"/>
+    <mesh file="block_cad_block_cad_outpost_blue_collision_5.obj"/>
+    <mesh file="block_cad_block_cad_outpost_blue_collision_6.obj"/>
+  </asset>
+  <worldbody>
+    <body name="block_cad_block_cad_outpost_blue">
+      <geom material="0.000000_0.000000_1.000000_0.000000_0.000000" mesh="block_cad_block_cad_outpost_blue" class="visual"/>
+      <geom mesh="block_cad_block_cad_outpost_blue_collision_0" rgba="0.20542939698655072 0.9960107320739113 0.9954951020842827 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_outpost_blue_collision_1" rgba="0.6614009186698446 0.6553465241988312 0.4166171212436677 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_outpost_blue_collision_2" rgba="0.026373919265279877 0.17161843854944103 0.3003232003112436 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_outpost_blue_collision_3" rgba="0.7264521488447105 0.26810866629631835 0.13624831948568528 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_outpost_blue_collision_4" rgba="0.8642199656107064 0.5261811310283694 0.32465650783246924 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_outpost_blue_collision_5" rgba="0.4427380087154841 0.7981913230871854 0.7768313826134223 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_outpost_blue_collision_6" rgba="0.0260413010200774 0.5076317436240914 0.6737231089928306 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

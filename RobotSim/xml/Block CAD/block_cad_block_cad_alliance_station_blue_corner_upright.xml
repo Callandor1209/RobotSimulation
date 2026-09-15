@@ -1,0 +1,27 @@
+<mujoco model="block_cad_block_cad_alliance_station_blue_corner_upright">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="0.901961_0.901961_0.901961_0.000000_0.000000" specular="0.0" shininess="0.0" rgba="0.902 0.902 0.902 1"/>
+    <mesh file="block_cad_block_cad_alliance_station_blue_corner_upright.obj"/>
+    <mesh file="block_cad_block_cad_alliance_station_blue_corner_upright_collision_0.obj"/>
+    <mesh file="block_cad_block_cad_alliance_station_blue_corner_upright_collision_1.obj"/>
+    <mesh file="block_cad_block_cad_alliance_station_blue_corner_upright_collision_2.obj"/>
+    <mesh file="block_cad_block_cad_alliance_station_blue_corner_upright_collision_3.obj"/>
+  </asset>
+  <worldbody>
+    <body name="block_cad_block_cad_alliance_station_blue_corner_upright">
+      <geom material="0.901961_0.901961_0.901961_0.000000_0.000000" mesh="block_cad_block_cad_alliance_station_blue_corner_upright" class="visual"/>
+      <geom mesh="block_cad_block_cad_alliance_station_blue_corner_upright_collision_0" rgba="0.3887211876578469 0.49589169381047493 0.006316544280607128 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_alliance_station_blue_corner_upright_collision_1" rgba="0.7489937881133226 0.21797622166793562 0.8019627793832409 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_alliance_station_blue_corner_upright_collision_2" rgba="0.28928491465005224 0.8156205507571346 0.37614704390011344 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_alliance_station_blue_corner_upright_collision_3" rgba="0.02548179743648027 0.661661579758816 0.22211864040074514 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

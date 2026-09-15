@@ -1,0 +1,37 @@
+<mujoco model="block_cad_block_cad_trench_fixed_red">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="0.972549_0.529412_0.003922_0.000000_0.000000" specular="0.0" shininess="0.0" rgba="0.9725 0.5294 0.003922 1"/>
+    <mesh file="block_cad_block_cad_trench_fixed_red.obj"/>
+    <mesh file="block_cad_block_cad_trench_fixed_red_collision_0.obj"/>
+    <mesh file="block_cad_block_cad_trench_fixed_red_collision_1.obj"/>
+    <mesh file="block_cad_block_cad_trench_fixed_red_collision_2.obj"/>
+    <mesh file="block_cad_block_cad_trench_fixed_red_collision_3.obj"/>
+    <mesh file="block_cad_block_cad_trench_fixed_red_collision_4.obj"/>
+    <mesh file="block_cad_block_cad_trench_fixed_red_collision_5.obj"/>
+    <mesh file="block_cad_block_cad_trench_fixed_red_collision_6.obj"/>
+    <mesh file="block_cad_block_cad_trench_fixed_red_collision_7.obj"/>
+    <mesh file="block_cad_block_cad_trench_fixed_red_collision_8.obj"/>
+  </asset>
+  <worldbody>
+    <body name="block_cad_block_cad_trench_fixed_red">
+      <geom material="0.972549_0.529412_0.003922_0.000000_0.000000" mesh="block_cad_block_cad_trench_fixed_red" class="visual"/>
+      <geom mesh="block_cad_block_cad_trench_fixed_red_collision_0" rgba="0.8260076063675661 0.43182521733781953 0.15033168135378772 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_fixed_red_collision_1" rgba="0.9419228177308078 0.36958405852603704 0.052119654296107765 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_fixed_red_collision_2" rgba="0.4930522348070109 0.40511402709307365 0.8767046110959994 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_fixed_red_collision_3" rgba="0.4906020935396752 0.1648420952658708 0.30980529762690545 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_fixed_red_collision_4" rgba="0.8756929024314752 0.007469215662837536 0.5251896435853902 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_fixed_red_collision_5" rgba="0.26083457105444785 0.6179002428021791 0.951881472150992 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_fixed_red_collision_6" rgba="0.7531041571448077 0.23743779438187318 0.03551027114751015 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_fixed_red_collision_7" rgba="0.30471388517034004 0.3512667028283851 0.24054565966538533 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_fixed_red_collision_8" rgba="0.05737645765404309 0.22077169256657148 0.356491257793743 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

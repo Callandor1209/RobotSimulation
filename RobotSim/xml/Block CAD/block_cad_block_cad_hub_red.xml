@@ -1,0 +1,37 @@
+<mujoco model="block_cad_block_cad_hub_red">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="1.000000_0.000000_0.000000_0.000000_0.000000" specular="0.0" shininess="0.0" rgba="1 0.0000 0.0000 1"/>
+    <mesh file="block_cad_block_cad_hub_red.obj"/>
+    <mesh file="block_cad_block_cad_hub_red_collision_0.obj"/>
+    <mesh file="block_cad_block_cad_hub_red_collision_1.obj"/>
+    <mesh file="block_cad_block_cad_hub_red_collision_2.obj"/>
+    <mesh file="block_cad_block_cad_hub_red_collision_3.obj"/>
+    <mesh file="block_cad_block_cad_hub_red_collision_4.obj"/>
+    <mesh file="block_cad_block_cad_hub_red_collision_5.obj"/>
+    <mesh file="block_cad_block_cad_hub_red_collision_6.obj"/>
+    <mesh file="block_cad_block_cad_hub_red_collision_7.obj"/>
+    <mesh file="block_cad_block_cad_hub_red_collision_8.obj"/>
+  </asset>
+  <worldbody>
+    <body name="block_cad_block_cad_hub_red">
+      <geom material="1.000000_0.000000_0.000000_0.000000_0.000000" mesh="block_cad_block_cad_hub_red" class="visual"/>
+      <geom mesh="block_cad_block_cad_hub_red_collision_0" rgba="0.333174031270119 0.5346832502936203 0.38383337599164336 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_red_collision_1" rgba="0.38054720953772403 0.9079359280655768 0.2566508518983477 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_red_collision_2" rgba="0.31173220662722034 0.26414808205383755 0.5139848635211102 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_red_collision_3" rgba="0.47983421811516025 0.3019011448408149 0.934931450173923 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_red_collision_4" rgba="0.3673767649164251 0.3701316411991161 0.9647080627292194 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_red_collision_5" rgba="0.7180844918017327 0.5743990245405952 0.30222380531605275 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_red_collision_6" rgba="0.14598747533197087 0.26769386084514535 0.5254577799121946 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_red_collision_7" rgba="0.8553474760602073 0.6177715624347665 0.8283923497537532 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_red_collision_8" rgba="0.5443541853838721 0.9730714987097201 0.9295622412635385 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

@@ -20,6 +20,8 @@ import edu.wpi.first.networktables.DoubleArraySubscriber;
 import edu.wpi.first.networktables.DoublePublisher;
 import edu.wpi.first.networktables.NetworkTable;
 import edu.wpi.first.networktables.NetworkTableInstance;
+import edu.wpi.first.networktables.StringArrayPublisher;
+import edu.wpi.first.networktables.StringArraySubscriber;
 import edu.wpi.first.networktables.StructSubscriber;
 import frc.robot.Robot;
 
@@ -48,7 +50,16 @@ public class NetworkTables {
     NetworkTableInstance inst = NetworkTableInstance.getDefault();
     NetworkTable table = inst.getTable("Sim Logging Table");
 
+    private ArrayList<String> subsystemArray = new ArrayList<>();
+    private StringArrayPublisher  subsystemArrayPub;
+
+    private ArrayList<Double> gearRatioArray = new ArrayList<>();
+    private DoubleArrayPublisher gearRatioPub;
+
     public NetworkTables() {
+
+        subsystemArrayPub = table.getStringArrayTopic("subsystemArray").publish();
+        gearRatioPub = table.getDoubleArrayTopic("gearRatioArray").publish();
 
         totalTime = table.getDoubleTopic("totalTime").publish();
 
@@ -72,8 +83,11 @@ public class NetworkTables {
         inst.flush();
 
        logSwerveModules();
+       subsystemArrayPub.set(subsystemArray.toArray(new String[0]));
+       gearRatioPub.set(gearRatioArray.stream().mapToDouble(Double::doubleValue).toArray());
 
     }
+
 
 
     public void logSwerveModules(){
@@ -105,8 +119,8 @@ public class NetworkTables {
             else{
                 drive.getSimState().Orientation = ChassisReference.CounterClockwise_Positive;
             }
-                            steer.getSimState().Orientation = ChassisReference.CounterClockwise_Positive    ;
-                encoder.getSimState().Orientation = ChassisReference.CounterClockwise_Positive  ;
+            steer.getSimState().Orientation = ChassisReference.CounterClockwise_Positive    ;
+            encoder.getSimState().Orientation = ChassisReference.CounterClockwise_Positive  ;
             steer.getSimState().setSupplyVoltage(12);
             steer.getSimState().setRawRotorPosition(steerPos[i] * 21.4286 / (2 * Math.PI));
             steer.getSimState().setRotorVelocity(steerVel[i]  * 21.4286 / (2 * Math.PI));
@@ -127,6 +141,11 @@ public class NetworkTables {
         steerVoltageArray.clear();
 
         
+    }
+
+    public void registerSubsystem(String name, double gearRatio){
+        subsystemArray.add(name);
+        gearRatioArray.add(gearRatio);
     }
 
     //The decided way of logging swerves will be fl fr bl br (in accordance with the Phoenix CTRE method of logging )

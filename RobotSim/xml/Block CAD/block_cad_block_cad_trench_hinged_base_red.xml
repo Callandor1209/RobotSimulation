@@ -1,0 +1,43 @@
+<mujoco model="block_cad_block_cad_trench_hinged_base_red">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="0.972549_0.529412_0.003922_0.000000_0.000000" specular="0.0" shininess="0.0" rgba="0.9725 0.5294 0.003922 1"/>
+    <mesh file="block_cad_block_cad_trench_hinged_base_red.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_base_red_collision_0.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_base_red_collision_1.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_base_red_collision_2.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_base_red_collision_3.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_base_red_collision_4.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_base_red_collision_5.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_base_red_collision_6.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_base_red_collision_7.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_base_red_collision_8.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_base_red_collision_9.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_base_red_collision_10.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_base_red_collision_11.obj"/>
+  </asset>
+  <worldbody>
+    <body name="block_cad_block_cad_trench_hinged_base_red">
+      <geom material="0.972549_0.529412_0.003922_0.000000_0.000000" mesh="block_cad_block_cad_trench_hinged_base_red" class="visual"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_base_red_collision_0" rgba="0.38945184723590487 0.3761173687195821 0.5795212919941907 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_base_red_collision_1" rgba="0.1829498161753944 0.6365930838060035 0.07688976120161162 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_base_red_collision_2" rgba="0.8178556413028485 0.0951295507342973 0.3515294562467779 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_base_red_collision_3" rgba="0.9636945813195419 0.26103452138194816 0.3019428389955965 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_base_red_collision_4" rgba="0.47477796500873193 0.2577276292893246 0.04910562526964146 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_base_red_collision_5" rgba="0.8476014669209685 0.1191185415224717 0.06581262613253003 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_base_red_collision_6" rgba="0.26348782965312967 0.3830178306519054 0.05023536087744407 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_base_red_collision_7" rgba="0.5365597352468324 0.05365371049288381 0.9341588999216724 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_base_red_collision_8" rgba="0.25218664680453495 0.7875323702109148 0.5566445583511888 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_base_red_collision_9" rgba="0.8768795114814651 0.07858803314021245 0.9556323207625218 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_base_red_collision_10" rgba="0.4078112986754203 0.4088939944457608 0.04483354658444383 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_base_red_collision_11" rgba="0.06711145693798648 0.8496645388628109 0.16446136265784528 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

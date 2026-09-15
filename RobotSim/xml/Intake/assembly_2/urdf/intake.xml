@@ -1,0 +1,100 @@
+<mujoco model="assembly_2">
+  <compiler angle="radian"/>
+
+  <asset>
+    <mesh name="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl"/>
+    <mesh name="_0_541__ID_Custom_Spacer__0_75__OD_0_3__L_" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_3__L_.stl"/>
+    <mesh name="_12t_Aluminum_Pulley__HTD_5mm__9mm_Wide__Falcon_Spline_Bore_" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/_12t_Aluminum_Pulley__HTD_5mm__9mm_Wide__Falcon_Spline_Bore_.stl"/>
+    <mesh name="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl"/>
+    <mesh name="_1_2__Rounded_Hex__25_8__L__13_75mm_OD_" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/_1_2__Rounded_Hex__25_8__L__13_75mm_OD_.stl"/>
+    <mesh name="_68T_5M_9mm_Wide_Belt" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/_68T_5M_9mm_Wide_Belt.stl"/>
+    <mesh name="_95T_5M_9mm_Wide_Belt" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/_95T_5M_9mm_Wide_Belt.stl"/>
+    <mesh name="_10_32_Nylon_Insert_Locknut" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/_10_32_Nylon_Insert_Locknut.stl"/>
+    <mesh name="_10_32_Square_Nut" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/_10_32_Square_Nut.stl"/>
+    <mesh name="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl"/>
+    <mesh name="_10_32_x_0_5__L_Shaft_End_Screw__V2__Steel__Black_Oxide_" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/_10_32_x_0_5__L_Shaft_End_Screw__V2__Steel__Black_Oxide_.stl"/>
+    <mesh name="_10_32_x_1_1_2__L_BHCS__Steel__Black_Oxide_" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/_10_32_x_1_1_2__L_BHCS__Steel__Black_Oxide_.stl"/>
+    <mesh name="_10_32_x_1_2__L_BHCS__Steel__Black_Oxide_" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/_10_32_x_1_2__L_BHCS__Steel__Black_Oxide_.stl"/>
+    <mesh name="Deadaxle_Tube_24_05_in" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/Deadaxle_Tube_24_05_in.stl"/>
+    <mesh name="Kraken_X60_Brushless_Motor" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/Kraken_X60_Brushless_Motor.stl"/>
+    <mesh name="Origin_Cube" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/Origin_Cube.stl"/>
+    <mesh name="Part_2" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/Part_2.stl"/>
+    <mesh name="Part_5" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/Part_5.stl"/>
+    <mesh name="Roller_Endcap_HTD_24_Tooth_Square_Nut" content_type="model/stl" file="C:/Users/veale/Downloads/Intake/assembly_2/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl"/>
+  </asset>
+
+  <worldbody>
+    <geom pos="0.2667 0.33528 0.27305" quat="0.707105 0.707108 0 0" type="mesh" mesh="_10_32_Nylon_Insert_Locknut"/>
+    <geom pos="0.2667 0.33528 0.27305" quat="0.707105 0.707108 0 0" type="mesh" mesh="_10_32_Nylon_Insert_Locknut"/>
+    <geom pos="0.2667 0.33528 0.27305" quat="0.707105 0.707108 0 0" type="mesh" mesh="_10_32_Nylon_Insert_Locknut"/>
+    <geom pos="0.2667 0.33528 0.27305" quat="0.707105 0.707108 0 0" type="mesh" mesh="_10_32_Nylon_Insert_Locknut"/>
+    <geom pos="0.2667 0.33528 0.27305" quat="0.707105 0.707108 0 0" type="mesh" mesh="_10_32_Nylon_Insert_Locknut"/>
+    <geom type="mesh" mesh="Origin_Cube"/>
+    <geom type="mesh" mesh="Part_5"/>
+    <geom pos="0.513985 0.3302 0.1524" quat="0.707105 -0.707108 0 0" type="mesh" mesh="_10_32_x_1_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom pos="0.458963 0.3302 0.24765" quat="0.707105 -0.707108 0 0" type="mesh" mesh="_10_32_x_1_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom pos="0.2667 0.33528 0.27305" quat="0.707105 0.707108 0 0" type="mesh" mesh="_10_32_Nylon_Insert_Locknut"/>
+    <geom pos="0.2667 0.32766 0.22225" quat="0.707105 0.707108 0 0" type="mesh" mesh="_10_32_x_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom pos="0.288697 0.32766 0.26035" quat="0.707105 0.707108 0 0" type="mesh" mesh="_10_32_x_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom pos="0.244703 0.32766 0.23495" quat="0.707105 0.707108 0 0" type="mesh" mesh="_10_32_x_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom pos="0.244703 0.32766 0.26035" quat="0.707105 0.707108 0 0" type="mesh" mesh="_10_32_x_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom pos="0.288697 0.32766 0.23495" quat="0.707105 0.707108 0 0" type="mesh" mesh="_10_32_x_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom pos="0.2667 0.32766 0.27305" quat="0.707105 0.707108 0 0" type="mesh" mesh="_10_32_x_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom type="mesh" mesh="Part_2"/>
+    <geom pos="0.2667 -0.33528 0.24765" quat="9.38184e-07 9.38187e-07 0.707108 0.707105" type="mesh" mesh="Kraken_X60_Brushless_Motor"/>
+    <geom pos="0.2667 -0.330518 0.24765" quat="-0.707105 0.707108 0 1.87637e-06" type="mesh" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_3__L_"/>
+    <geom pos="0.2667 -0.313373 0.24765" quat="3.67321e-06 1 -1.32679e-06 1.32679e-06" type="mesh" mesh="_12t_Aluminum_Pulley__HTD_5mm__9mm_Wide__Falcon_Spline_Bore_"/>
+    <geom pos="0.2667 -0.296228 0.24765" quat="0.707111 0.707103 -1.87637e-06 -6.89232e-12" type="mesh" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_3__L_"/>
+    <geom pos="0.2667 -0.296228 0.24765" quat="-0.707102 0.707112 -9.38184e-12 1.87637e-06" type="mesh" mesh="_10_32_x_0_5__L_Shaft_End_Screw__V2__Steel__Black_Oxide_"/>
+    <geom pos="-5.33739e-07 -0.288768 0.495299" quat="3.67321e-06 1 -1.32679e-06 1.32679e-06" type="mesh" mesh="_95T_5M_9mm_Wide_Belt"/>
+    <geom pos="0.458963 -0.3302 0.24765" quat="0.707105 0.707108 0 0" type="mesh" mesh="_10_32_x_1_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom pos="0.513985 -0.3302 0.1524" quat="0.707105 0.707108 0 0" type="mesh" mesh="_10_32_x_1_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom pos="0.288697 -0.32766 0.26035" quat="0.707105 -0.707108 0 0" type="mesh" mesh="_10_32_x_1_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom pos="0.2667 -0.32766 0.22225" quat="0.707105 -0.707108 0 0" type="mesh" mesh="_10_32_x_1_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom pos="0.288697 -0.32766 0.23495" quat="0.707105 -0.707108 0 0" type="mesh" mesh="_10_32_x_1_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom pos="0.244703 -0.32766 0.23495" quat="0.707105 -0.707108 0 0" type="mesh" mesh="_10_32_x_1_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom pos="0.244703 -0.32766 0.26035" quat="0.707105 -0.707108 0 0" type="mesh" mesh="_10_32_x_1_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <geom pos="0.2667 -0.32766 0.27305" quat="0.707105 -0.707108 0 0" type="mesh" mesh="_10_32_x_1_1_2__L_BHCS__Steel__Black_Oxide_"/>
+    <body name="0_541__id_custom_spacer__0_75__od_0_25__l__3" pos="0.513985 0.32766 0.1524" quat="0.707105 -0.707108 0 0">
+      <inertial pos="-0.132683 0.162952 0.0220951" quat="0.764171 0.556141 -0.229842 -0.232211" mass="0.569457" diaginertia="0.0496166 0.0365811 0.0229629"/>
+      <joint name="intake2_joint" pos="0 0 0" axis="0 0 1"/>
+      <geom pos="0 0 -0.00635" quat="1 0 0 0" type="mesh" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="0 0 0" quat="0.707105 -0.707108 0 0" type="mesh" mesh="_1_2__Rounded_Hex__25_8__L__13_75mm_OD_"/>
+      <geom pos="0 0 -0.00635" quat="0.707105 0 0 -0.707108" type="mesh" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="0 0 -0.32766" quat="0.707105 0 -0.707108 0" type="mesh" mesh="Deadaxle_Tube_24_05_in"/>
+      <geom pos="0.0254011 6.74012e-08 -0.620395" quat="9.38184e-07 -0.707105 -9.38187e-07 -0.707108" type="mesh" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="2.36048e-06 1.18024e-06 -0.64897" quat="-3.89602e-06 0.707107 -0.707107 1.29867e-06" type="mesh" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="2.30217e-06 1.15108e-06 -0.641033" quat="-1.8366e-06 1 1.8366e-06 3.67321e-06" type="mesh" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom pos="2.36048e-06 1.18024e-06 -0.64897" quat="-3.6732e-06 -1.8366e-06 -1 -1.83661e-06" type="mesh" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="-0.0158728 1.07528e-06 -0.620395" quat="-0.500004 0.499996 -0.499998 0.500002" type="mesh" mesh="_10_32_Square_Nut"/>
+      <geom pos="0.0158772 1.07528e-06 -0.620395" quat="0.499998 0.500002 -0.5 -0.5" type="mesh" mesh="_10_32_Square_Nut"/>
+      <geom pos="0.0253989 6.74012e-08 -0.0349249" quat="9.38184e-07 -0.707105 -9.38187e-07 -0.707108" type="mesh" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0.152399 0.292735 0.160926" quat="-1.29868e-06 0.707106 -0.707108 -1.29868e-06" type="mesh" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0.152397 -0.292735 0.160926" quat="-1.29868e-06 0.707106 -0.707108 -1.29868e-06" type="mesh" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0 0 -0.0142875" quat="1 0 0 0" type="mesh" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom pos="0.015875 -5.83121e-08 -0.034925" quat="0.499998 0.5 -0.500002 -0.5" type="mesh" mesh="_10_32_Square_Nut"/>
+      <geom pos="-0.015875 5.83121e-08 -0.034925" quat="0.499998 -0.5 0.500002 -0.5" type="mesh" mesh="_10_32_Square_Nut"/>
+    </body>
+    <body name="0_541__id_custom_spacer__0_75__od_0_25__l__1" pos="0.458963 0.32766 0.24765" quat="0.707105 -0.707108 0 0">
+      <inertial pos="-0.127954 0.158034 0.0200041" quat="0.766887 0.553835 -0.237414 -0.220876" mass="0.586688" diaginertia="0.0498181 0.0373797 0.0240238"/>
+      <joint name="intake_joint" pos="0 0 0" axis="0 0 1"/>
+      <geom pos="0 0 -0.00635" quat="1 0 0 0" type="mesh" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="0 0 0" quat="0.707105 -0.707108 0 0" type="mesh" mesh="_1_2__Rounded_Hex__25_8__L__13_75mm_OD_"/>
+      <geom pos="0 0 -0.00635" quat="0.707105 0 0 -0.707108" type="mesh" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="-0.458963 0.24765 -0.0514849" quat="0.707105 0.707108 0 0" type="mesh" mesh="_68T_5M_9mm_Wide_Belt"/>
+      <geom pos="0 0 -0.32766" quat="0.707105 0 -0.707108 0" type="mesh" mesh="Deadaxle_Tube_24_05_in"/>
+      <geom pos="0.0254011 6.74012e-08 -0.620395" quat="9.38184e-07 -0.707105 -9.38187e-07 -0.707108" type="mesh" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="2.36048e-06 1.18024e-06 -0.64897" quat="-3.89602e-06 0.707107 -0.707107 1.29867e-06" type="mesh" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="2.30217e-06 1.15108e-06 -0.641033" quat="-1.8366e-06 1 1.8366e-06 3.67321e-06" type="mesh" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom pos="2.36048e-06 1.18024e-06 -0.64897" quat="-3.6732e-06 -1.8366e-06 -1 -1.83661e-06" type="mesh" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="-0.0158728 1.07528e-06 -0.620395" quat="-0.500004 0.499996 -0.499998 0.500002" type="mesh" mesh="_10_32_Square_Nut"/>
+      <geom pos="0.0158772 1.07528e-06 -0.620395" quat="0.499998 0.500002 -0.5 -0.5" type="mesh" mesh="_10_32_Square_Nut"/>
+      <geom pos="0.0253989 6.74012e-08 -0.0349249" quat="9.38184e-07 -0.707105 -9.38187e-07 -0.707108" type="mesh" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0.247648 -0.292736 0.105904" quat="-1.29868e-06 0.707106 -0.707108 -1.29868e-06" type="mesh" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0.247649 0.292734 0.105904" quat="-1.29868e-06 0.707106 -0.707108 -1.29868e-06" type="mesh" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0 0 -0.0142875" quat="1 0 0 0" type="mesh" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom pos="0.015875 -5.83121e-08 -0.034925" quat="0.499998 0.5 -0.500002 -0.5" type="mesh" mesh="_10_32_Square_Nut"/>
+      <geom pos="-0.015875 5.83121e-08 -0.034925" quat="0.499998 -0.5 0.500002 -0.5" type="mesh" mesh="_10_32_Square_Nut"/>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,21 @@
+<mujoco model="block_cad_block_cad_bump_blue_audience">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="0.447059_0.243137_0.000000_0.000000_0.000000" specular="0.0" shininess="0.0" rgba="0.4471 0.2431 0.0000 1"/>
+    <mesh file="block_cad_block_cad_bump_blue_audience.obj"/>
+    <mesh file="block_cad_block_cad_bump_blue_audience_collision_0.obj"/>
+  </asset>
+  <worldbody>
+    <body name="block_cad_block_cad_bump_blue_audience">
+      <geom material="0.447059_0.243137_0.000000_0.000000_0.000000" mesh="block_cad_block_cad_bump_blue_audience" class="visual"/>
+      <geom mesh="block_cad_block_cad_bump_blue_audience_collision_0" rgba="0.2081090200599628 0.4618073294920424 0.773264176155712 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,25 @@
+<mujoco model="block_cad_block_cad_trench_hinged_arm_blue">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="0.913725_0.647059_0.329412_0.000000_0.000000" specular="0.0" shininess="0.0" rgba="0.9137 0.6471 0.3294 1"/>
+    <mesh file="block_cad_block_cad_trench_hinged_arm_blue.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_arm_blue_collision_0.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_arm_blue_collision_1.obj"/>
+    <mesh file="block_cad_block_cad_trench_hinged_arm_blue_collision_2.obj"/>
+  </asset>
+  <worldbody>
+    <body name="block_cad_block_cad_trench_hinged_arm_blue">
+      <geom material="0.913725_0.647059_0.329412_0.000000_0.000000" mesh="block_cad_block_cad_trench_hinged_arm_blue" class="visual"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_arm_blue_collision_0" rgba="0.3816307887707705 0.9965827315253515 0.9722738527819658 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_arm_blue_collision_1" rgba="0.05770783302951088 0.7145441300320755 0.08013147340475268 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_trench_hinged_arm_blue_collision_2" rgba="0.23077902857378574 0.8101421990091786 0.457588782737151 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,5 +1,5 @@
 package frc.robot;
 
 public class RobotMap {
-    public static int intakeMotorID = 15;
+    public static int intakeMotorID = 47;
 }

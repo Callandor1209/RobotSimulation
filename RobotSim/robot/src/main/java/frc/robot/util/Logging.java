@@ -22,9 +22,10 @@ public class Logging {
 
     public void periodic(){
         SwerveModulePosition[] array = Robot.DRIVETRAIN_SUBSYSTEM.getState().ModulePositions;
-        Logger.recordOutput("DrivetrainSubsystem/Wheels/Module 1",new Pose3d(0.25,0.25,0.043, new Rotation3d(0,0, array[0].angle.getDegrees())) );
-        Logger.recordOutput("DrivetrainSubsystem/Wheels/Module 2",new Pose3d(0.25,-0.25,0.043, new Rotation3d(0,0, array[1].angle.getDegrees())) );
-        Logger.recordOutput("DrivetrainSubsystem/Wheels/Module 3",new Pose3d(-0.25,0.25,0.043, new Rotation3d(0,0, array[2].angle.getDegrees())) );
-        Logger.recordOutput("DrivetrainSubsystem/Wheels/Module 4",new Pose3d(-0.25,-0.25,0.043, new Rotation3d(0,0, array[3].angle.getDegrees() )) );
+        Logger.recordOutput("DrivetrainSubsystem/Wheels/Module 1",new Pose3d(0.25,0.25,0.043, new Rotation3d(0,0, array[0].angle.getRadians())) );
+        Logger.recordOutput("DrivetrainSubsystem/Wheels/Module 2",new Pose3d(0.25,-0.25,0.043, new Rotation3d(0,0, array[1].angle.getRadians())) );
+        Logger.recordOutput("DrivetrainSubsystem/Wheels/Module 3",new Pose3d(-0.25,0.25,0.043, new Rotation3d(0,0, array[2].angle.getRadians())) );
+        Logger.recordOutput("DrivetrainSubsystem/Wheels/Module 4",new Pose3d(-0.25,-0.25,0.043, new Rotation3d(0,0, array[3].angle.getRadians() )) );
+        Logger.recordOutput("Robot/Intake",new Pose3d(0,0,0, new Rotation3d()));
     }
 }

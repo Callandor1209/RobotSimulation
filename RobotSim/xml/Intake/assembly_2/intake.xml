@@ -1,0 +1,14 @@
+<mujoco model="assembly_2">
+  <compiler angle="radian"/>
+
+  <worldbody>
+    <body name="0_541__id_custom_spacer__0_75__od_0_25__l__3" pos="0.513985 0.32766 0.1524" quat="0.707105 -0.707108 0 0">
+      <inertial pos="-0.133481 0.162741 0.0219283" quat="0.76667 0.554335 -0.228945 -0.229161" mass="0.568729" diaginertia="0.0493582 0.0362994 0.0227475"/>
+      <joint name="intake2_joint" pos="0 0 0" axis="0 0 1"/>
+    </body>
+    <body name="0_541__id_custom_spacer__0_75__od_0_25__l__1" pos="0.458963 0.32766 0.24765" quat="0.707105 -0.707108 0 0">
+      <inertial pos="-0.128654 0.157824 0.0197213" quat="0.769733 0.551273 -0.237217 -0.217571" mass="0.58596" diaginertia="0.0495674 0.0371533 0.0237958"/>
+      <joint name="intake_joint" pos="0 0 0" axis="0 0 1"/>
+    </body>
+  </worldbody>
+</mujoco>

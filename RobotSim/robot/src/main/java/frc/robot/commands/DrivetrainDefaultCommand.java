@@ -46,8 +46,9 @@ public class DrivetrainDefaultCommand extends Command {
       x = x * 0.4;
       y = y * 0.4;
       r = r * 0.4;
+      
     }
-
+ 
 
     Robot.DRIVETRAIN_SUBSYSTEM.drive(x, y, r);
   }

@@ -1,0 +1,41 @@
+<mujoco model="block_cad_block_cad_hub_blue">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="0.000000_0.000000_1.000000_0.000000_0.000000" specular="0.0" shininess="0.0" rgba="0.0000 0.0000 1 1"/>
+    <mesh file="block_cad_block_cad_hub_blue.obj"/>
+    <mesh file="block_cad_block_cad_hub_blue_collision_0.obj"/>
+    <mesh file="block_cad_block_cad_hub_blue_collision_1.obj"/>
+    <mesh file="block_cad_block_cad_hub_blue_collision_2.obj"/>
+    <mesh file="block_cad_block_cad_hub_blue_collision_3.obj"/>
+    <mesh file="block_cad_block_cad_hub_blue_collision_4.obj"/>
+    <mesh file="block_cad_block_cad_hub_blue_collision_5.obj"/>
+    <mesh file="block_cad_block_cad_hub_blue_collision_6.obj"/>
+    <mesh file="block_cad_block_cad_hub_blue_collision_7.obj"/>
+    <mesh file="block_cad_block_cad_hub_blue_collision_8.obj"/>
+    <mesh file="block_cad_block_cad_hub_blue_collision_9.obj"/>
+    <mesh file="block_cad_block_cad_hub_blue_collision_10.obj"/>
+  </asset>
+  <worldbody>
+    <body name="block_cad_block_cad_hub_blue">
+      <geom material="0.000000_0.000000_1.000000_0.000000_0.000000" mesh="block_cad_block_cad_hub_blue" class="visual"/>
+      <geom mesh="block_cad_block_cad_hub_blue_collision_0" rgba="0.8149411749124535 0.1868252850478216 0.3132950525778284 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_blue_collision_1" rgba="0.3858795314440121 0.23061174471492696 0.586592930916944 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_blue_collision_2" rgba="0.2602390475709426 0.29674241942756563 0.8884914106502118 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_blue_collision_3" rgba="0.14116844130626516 0.1280628913909856 0.3146079562488946 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_blue_collision_4" rgba="0.8844830403717173 0.4483621250816564 0.40125308780082103 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_blue_collision_5" rgba="0.4570131206884893 0.7562975580226255 0.5659038287894381 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_blue_collision_6" rgba="0.5917504932978757 0.10530529454692228 0.873773734909303 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_blue_collision_7" rgba="0.5066220777572362 0.2304267818453194 0.9427738475338279 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_blue_collision_8" rgba="0.684286685326469 0.5340294010290092 0.14410572296559654 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_blue_collision_9" rgba="0.8701562338095385 0.035365277889341074 0.2714829491788445 1" class="collision"/>
+      <geom mesh="block_cad_block_cad_hub_blue_collision_10" rgba="0.6882562931194148 0.20002555503180663 0.5873395299360595 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

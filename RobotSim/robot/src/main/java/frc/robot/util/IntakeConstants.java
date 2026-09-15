@@ -14,6 +14,7 @@ public class IntakeConstants {
 
     public static final double GEAR_RATIO_ROLLER = 2;
 
+    
 
 
     public static Slot0Configs getSlot0ConfigsIntake() {
