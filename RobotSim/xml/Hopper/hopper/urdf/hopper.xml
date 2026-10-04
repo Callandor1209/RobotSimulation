@@ -1,0 +1,14 @@
+<mujoco model="hopper">
+  <compiler angle="radian"/>
+
+  <asset>
+    <mesh name="Part_2" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Part_2.stl"/>
+    <mesh name="Part_3" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Part_3.stl"/>
+  </asset>
+
+  <worldbody>
+    <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0 0 0 1" mesh="Part_2"/>
+    <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0 0 0 1" mesh="Part_3"/>
+    <geom pos="-0.634999 -1.16624e-06 0" quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0 0 0 1" mesh="Part_2"/>
+  </worldbody>
+</mujoco>

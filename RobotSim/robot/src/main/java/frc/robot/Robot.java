@@ -19,6 +19,7 @@ import com.ctre.phoenix6.swerve.SwerveRequest;
 
 import edu.wpi.first.math.geometry.Rotation2d;
 import edu.wpi.first.wpilibj.Timer;
+import edu.wpi.first.wpilibj.simulation.SimHooks;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.CommandScheduler;
 import edu.wpi.first.wpilibj2.command.InstantCommand;
@@ -28,8 +29,11 @@ import edu.wpi.first.wpilibj2.command.button.CommandXboxController;
 import frc.robot.commands.DrivetrainDefaultCommand;
 import frc.robot.commands.IntakeForwardCommand;
 import frc.robot.commands.IntakeReverseCommand;
+import frc.robot.commands.ShooterForwardCommand;
+import frc.robot.commands.ShooterReverseCommand;
 import frc.robot.subsystems.DrivetrainSubsystem;
 import frc.robot.subsystems.IntakeRollerSubsystem;
+import frc.robot.subsystems.ShooterSubsystem;
 import frc.robot.util.Logging;
 import frc.robot.util.NetworkTables;
 import frc.robot.util.TunerConstants;
@@ -42,6 +46,7 @@ public class Robot extends LoggedRobot {
   public static final SwerveRequest.SwerveDriveBrake SWERVE_REQUEST_BRAKE = new SwerveRequest.SwerveDriveBrake();
   public static final DrivetrainSubsystem DRIVETRAIN_SUBSYSTEM = TunerConstants.createDrivetrain();
   public static final IntakeRollerSubsystem INTAKE_ROLLER_SUBSYSTEM = new IntakeRollerSubsystem();
+  public static final ShooterSubsystem SHOOTER_SUBSYSTEM = new ShooterSubsystem();
 
   //public static final CommandXboxController DRIVER_CONTROLLER = new CommandXboxController(0);
   public static final CommandPS5Controller DRIVER_CONTROLLER = new CommandPS5Controller(0);
@@ -63,6 +68,7 @@ public class Robot extends LoggedRobot {
   public static double lastLoopTime = 0;
   public Robot() {
 
+    //super(0.004);
     
 
       if(isSimulation()){
@@ -80,6 +86,7 @@ public class Robot extends LoggedRobot {
         e.printStackTrace();
         System.out.println("Failed");
       }
+
     }
       periodicTimer.start();
 
@@ -96,6 +103,7 @@ public class Robot extends LoggedRobot {
                     // be added.
 
             if (Utils.isSimulation()) {
+              //setUseTiming(false);
             DRIVETRAIN_SUBSYSTEM.startSimThread();
         }
 
@@ -114,6 +122,8 @@ public class Robot extends LoggedRobot {
     DRIVER_CONTROLLER.R2().whileFalse(new InstantCommand(() -> Robot.CUT_POWER = false));
     DRIVER_CONTROLLER.cross().whileTrue(new IntakeReverseCommand());
     DRIVER_CONTROLLER.L1().whileTrue(new IntakeForwardCommand());
+    DRIVER_CONTROLLER.R1().whileTrue(new ShooterForwardCommand());
+    DRIVER_CONTROLLER.circle().whileTrue(new ShooterReverseCommand());
     DRIVETRAIN_SUBSYSTEM.setDefaultCommand(new DrivetrainDefaultCommand());
   }
 

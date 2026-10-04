@@ -1,26 +1,9 @@
 import sys
 import ntcore
 import time
-
-# ============================================================================
-# TODO: REMOVE VIDEO RECORDING  [added for debugging the intake] -- BLOCK 1/4
-# MUJOCO_GL must be set BEFORE `import mujoco`.
-# On Windows with a display, the default backend works, so this stays commented.
-# If mujoco.Renderer(...) throws a GL/context error, uncomment ONE of these:
-#   import os; os.environ["MUJOCO_GL"] = "egl"      # headless GPU (Linux)
-#   import os; os.environ["MUJOCO_GL"] = "osmesa"   # headless CPU, no GPU
-# ============================================================================
-
 import mujoco 
 from wpimath.geometry import Pose3d, Rotation3d, Translation3d, Quaternion
 from wpimath.system.plant import DCMotor
-
-# ============================================================================
-# TODO: REMOVE VIDEO RECORDING  -- BLOCK 2/4  (imports)
-import imageio  # pip install imageio imageio-ffmpeg
-import numpy as np  # for frame array conversion (torque overlay)
-# ============================================================================
-
 print("Python: Hello Java")
 
 #All these errors are not actual errors it is mujoco and pylance being stupid
@@ -30,33 +13,36 @@ print("Python: Hello Java")
 xml = """
 
 <mujoco>
-<!-- TODO: REMOVE VIDEO RECORDING -- enlarges offscreen framebuffer for 1280x720 capture -->
-<visual>
-    <global offwidth="1280" offheight="720"/>
-</visual>
 <include file="C:\\RobotSimulation\\RobotSim\\xml\\Block CAD\\drivetrain.xml"/>
 <include file="C:\\RobotSimulation\\RobotSim\\xml\\Block CAD\\field.xml"/>
     <default>
         <default class="fuel">
             <geom type="sphere" size="0.0751" mass="0.215" friction="1.05 0.02 0.01"
-             solref="0.04 0.8"
-             solimp="0.3 0.82 0.05 0.5 2"
+             solref="0.06 0.8"
+             solimp="0.2 0.75 0.07 0.5 2"
              condim="6"
              margin="0.001"/>
         </default>
     </default>
     <worldbody>
-        <replicate count="100" offset="0.02 0.01 0.3">
-        <body name="ball" pos="8 4 6" euler="0 0 0">
+        <replicate count="12" offset="0.16 0 0">
+        <replicate count="30" offset="0 0.16 0">
+        <body name="ball" pos="7.3 1.75 0" euler="0 0 0">
             <joint type="free"/>
             <geom class="fuel"></geom>
         </body>
         </replicate>
+        </replicate>
+        <body name="ball" pos="8 4 6" euler="0 0 0">
+            <joint type="free"/>
+            <geom class="fuel"></geom>
+        </body>
     </worldbody>
 <option timestep="0.004" integrator="implicitfast"/>
     
 </mujoco>
 """
+
 
 model = mujoco.MjModel.from_xml_string(xml) # type: ignore
 
@@ -78,7 +64,7 @@ driveVelocities = table.getDoubleArrayTopic("driveVelocities").publish()
 
 robotPosition = table.getStructTopic("robotPosition", Pose3d).publish()
 
-subsystemArraySub = table.getStringArrayTopic("subsystemArray").subscribe([""])
+subsystemArraySub = table.getStringArrayTopic("subsystemArray").subscribe([])
 
 gearRatioArraySub = table.getDoubleArrayTopic("gearRatioArray").subscribe([0])
 
@@ -99,90 +85,7 @@ inst.startClient4("Python")
 
 data = mujoco.MjData(model) # type: ignore
 
-# ============================================================================
-# TODO: REMOVE VIDEO RECORDING  -- BLOCK 3/4  (renderer + writer + camera setup)
-# Records the sim to sim.mp4. Delete this whole block when done debugging.
-_rec_renderer = mujoco.Renderer(model, height=720, width=1280)  # type: ignore
-_rec_video = imageio.get_writer(f"C:\\RobotSimulation\\RobotSim\\sim\\sim_{int(time.time())}.mp4", fps=50, macro_block_size=None)
-_rec_frame_i = 0
-_REC_EVERY = 5          # timestep 0.004 * 5 = 0.02s -> 50 fps. Bump to 10 if it drags.
-
-# Tracking camera aimed at the chassis, so we film the robot (which spawns far
-# from the world origin) instead of empty carpet. No XML changes needed.
-_rec_cam = mujoco.MjvCamera()                               # type: ignore
-_rec_cam.type = mujoco.mjtCamera.mjCAMERA_TRACKING          # type: ignore
-_rec_cam.trackbodyid = model.body("chassis").id
-_rec_cam.distance = 2.0     # zoom: smaller = closer to the intake
-_rec_cam.azimuth = 90       # spin around the robot
-_rec_cam.elevation = -20    # tilt down
-
-# Torque overlay: draw the intake roller torques onto each frame.
-#   commanded = data.actuator("intake_joint").force  (motor torque after gear/DCMotor math)
-#   resisting = data.joint(...).qfrc_constraint       (contact/constraint torque fighting the joint)
-from PIL import Image, ImageDraw, ImageFont
-try:
-    _rec_font = ImageFont.truetype("arial.ttf", 28)
-except Exception:
-    _rec_font = ImageFont.load_default()
-_rec_intake_acts = ["intake_joint"]              # driven actuator(s)
-_rec_intake_joints = ["intake_joint", "intake2_joint"]  # both rollers
-
-# Per-ball roller load logging. Identify roller bodies by the joints they carry
-# (robust to body names differing in drivetrain.xml), and ball bodies by name.
-_rec_roller_bids = set()
-for _jn in _rec_intake_joints:
-    try:
-        _rec_roller_bids.add(int(model.jnt_bodyid[model.joint(_jn).id]))
-    except Exception:
-        pass
-_rec_ball_bids = set()
-for _bi in range(model.nbody):
-    if (model.body(_bi).name or "").startswith("ball"):
-        _rec_ball_bids.add(_bi)
-_rec_wrench = np.zeros(6)          # scratch buffer for mj_contactForce
-_REC_MAX_BALLS_SHOWN = 4          # cap overlay lines so it doesn't overflow
-
-def _rec_ball_roller_loads():
-    """Return {ball_body_id: (Fmag, Fz, Ttot)} for balls in contact with a roller.
-       Fmag = total contact force magnitude, Fz = vertical force on the ball
-       (the 'does it push it up' number), Ttot = net torque about the ball COM."""
-    out = {}
-    for i in range(data.ncon):
-        c = data.contact[i]
-        b1 = int(model.geom_bodyid[c.geom1])
-        b2 = int(model.geom_bodyid[c.geom2])
-        if b1 in _rec_ball_bids and b2 in _rec_roller_bids:
-            ball_b, ball_is_g1 = b1, True
-        elif b2 in _rec_ball_bids and b1 in _rec_roller_bids:
-            ball_b, ball_is_g1 = b2, False
-        else:
-            continue
-        mujoco.mj_contactForce(model, data, i, _rec_wrench)   # type: ignore
-        R = c.frame.reshape(3, 3)
-        f_w = R.T @ _rec_wrench[:3]         # force in world (on geom1 per MuJoCo)
-        t_w = R.T @ _rec_wrench[3:]         # torque in world, about contact point
-        # Force on the BALL specifically (flip if the ball is geom2):
-        f_ball = f_w if ball_is_g1 else -f_w
-        t_ball = t_w if ball_is_g1 else -t_w
-        r = np.asarray(c.pos) - np.asarray(data.xipos[ball_b])  # contact - ball COM
-        tau = t_ball + np.cross(r, f_ball)                      # net torque about COM
-        F, Fz, T = np.linalg.norm(f_ball), float(f_ball[2]), np.linalg.norm(tau)
-        if ball_b in out:
-            p = out[ball_b]
-            out[ball_b] = (p[0] + F, p[1] + Fz, p[2] + T)
-        else:
-            out[ball_b] = (F, Fz, T)
-    return out
-# ============================================================================
-
 def triggerShutdown():
-    # --- TODO: REMOVE VIDEO RECORDING -- BLOCK 4a/4 (finalize the mp4) ---
-    try:
-        _rec_video.close()
-        print("Saved sim.mp4")
-    except Exception:
-        pass
-    # --------------------------------------------------------------------
     sys.exit(0)
 
 def collectIds():
@@ -200,10 +103,6 @@ def collectIds():
 
 
 def main():
-    # --- TODO: REMOVE VIDEO RECORDING -- BLOCK 4b/4 (needed to write the counter) ---
-    global _rec_frame_i
-    # -------------------------------------------------------------------------------
-
     connectionCounter = 0
 
     ids = collectIds()
@@ -240,44 +139,6 @@ def main():
             logSwerveModules()
             logSubsystems()
             mujoco.mj_step(model,data) # type: ignore 
-
-            # --- TODO: REMOVE VIDEO RECORDING -- BLOCK 4c/4 (grab a frame) ---
-            _rec_frame_i += 1
-            if _rec_frame_i % _REC_EVERY == 0:
-                _rec_renderer.update_scene(data, camera=_rec_cam)
-                _rec_pixels = _rec_renderer.render()
-
-                # Commanded motor torque (sum over driven actuators):
-                _rec_cmd = sum(float(data.actuator(a).force[0]) for a in _rec_intake_acts)
-                # Resisting/contact torque on each roller joint:
-                _rec_react = {j: float(data.joint(j).qfrc_constraint[0]) for j in _rec_intake_joints}
-
-                _rec_img = Image.fromarray(_rec_pixels)
-                _rec_draw = ImageDraw.Draw(_rec_img)
-                _rec_lines = [f"cmd torque: {_rec_cmd:+.3f} N*m"]
-                for j in _rec_intake_joints:
-                    _rec_lines.append(f"react {j}: {_rec_react[j]:+.3f} N*m")
-
-                # Per-ball load from the rollers (only balls actually in contact).
-                # Fz is the vertical force -- positive = roller pushing the ball UP.
-                _rec_loads = _rec_ball_roller_loads()
-                if _rec_loads:
-                    _rec_lines.append(f"-- balls on roller: {len(_rec_loads)} --")
-                    _rec_ranked = sorted(_rec_loads.items(), key=lambda kv: -kv[1][0])
-                    for _bid, (_F, _Fz, _T) in _rec_ranked[:_REC_MAX_BALLS_SHOWN]:
-                        _rec_lines.append(
-                            f"{model.body(_bid).name}: F={_F:5.1f} Fz={_Fz:+5.1f} N  tau={_T:.3f} N*m")
-                else:
-                    _rec_lines.append("-- no ball on roller --")
-
-                _rec_y = 10
-                for _rec_line in _rec_lines:
-                    _rec_draw.text((12, _rec_y), _rec_line, fill=(255, 255, 0),
-                                   font=_rec_font, stroke_width=2, stroke_fill=(0, 0, 0))
-                    _rec_y += 34
-                _rec_video.append_data(np.asarray(_rec_img))
-            # ----------------------------------------------------------------
-
             inst.flush()
         if(connectionCounter > 100):    
             print("Python out")
@@ -368,7 +229,7 @@ def logSubsystems():
                 subsystemPositionPubs[string].set(motorPos)
                 subsystemVelocityPubs[string].set(motorVel)
             except Exception as e: 
-                #print(e)
+                print(e)
                 return
             i += 1
 

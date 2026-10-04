@@ -1,0 +1,74 @@
+{
+  "shooter": {
+    "body": "shooter",
+    "parent": "chassis",
+    "default_class": null,
+    "assets": [
+      [
+        "mesh",
+        "shooter__0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"
+      ],
+      [
+        "mesh",
+        "shooter__1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"
+      ],
+      [
+        "mesh",
+        "shooter__1_2__Rounded_Hex__26__L__13_75mm_OD_"
+      ],
+      [
+        "mesh",
+        "shooter__10_32_Square_Nut"
+      ],
+      [
+        "mesh",
+        "shooter_Deadaxle_Tube_25_in"
+      ],
+      [
+        "mesh",
+        "shooter_Roller_Endcap_None_24_Tooth_Square_Nut"
+      ],
+      [
+        "mesh",
+        "shooter_Track"
+      ],
+      [
+        "mesh",
+        "shooter_Track_c00"
+      ],
+      [
+        "mesh",
+        "shooter_Track_c01"
+      ],
+      [
+        "mesh",
+        "shooter_Track_c02"
+      ],
+      [
+        "mesh",
+        "shooter_Track_c03"
+      ],
+      [
+        "mesh",
+        "shooter_Track_c04"
+      ],
+      [
+        "mesh",
+        "shooter_Track_c05"
+      ],
+      [
+        "mesh",
+        "shooter_Track_c06"
+      ]
+    ],
+    "sections": {
+      "contact": [
+        "shooter_base_vs_shooter_track"
+      ]
+    },
+    "actuators": [
+      "shooter_joint"
+    ],
+    "keyframe": {}
+  }
+}

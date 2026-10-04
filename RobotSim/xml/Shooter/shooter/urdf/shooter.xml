@@ -1,0 +1,33 @@
+<mujoco model="shooter">
+  <compiler angle="radian"/>
+
+  <asset>
+    <mesh name="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl"/>
+    <mesh name="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl"/>
+    <mesh name="_1_2__Rounded_Hex__26__L__13_75mm_OD_" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/_1_2__Rounded_Hex__26__L__13_75mm_OD_.stl"/>
+    <mesh name="_10_32_Square_Nut" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/_10_32_Square_Nut.stl"/>
+    <mesh name="Deadaxle_Tube_25_in" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/Deadaxle_Tube_25_in.stl"/>
+    <mesh name="Roller_Endcap_None_24_Tooth_Square_Nut" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/Roller_Endcap_None_24_Tooth_Square_Nut.stl"/>
+    <mesh name="Track" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/Track.stl"/>
+  </asset>
+
+  <worldbody>
+    <geom pos="-0.1524 -0.32385 0.24765" quat="9.38184e-07 -9.38187e-07 -0.707108 0.707105" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+    <geom pos="-0.1524 -0.32385 0.24765" quat="0.500001 0.500001 -0.500001 0.499997" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_None_24_Tooth_Square_Nut"/>
+    <geom pos="-0.152399 -3.32501e-12 0.247651" quat="-0.500004 0.499999 0.499998 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="Deadaxle_Tube_25_in"/>
+    <geom pos="-0.152396 0.32385 0.247654" quat="-0.500001 0.500002 0.499994 0.500003" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_None_24_Tooth_Square_Nut"/>
+    <geom pos="-0.152396 0.315913 0.247654" quat="-0.707109 0.707104 -6.49337e-06 5.77691e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+    <geom pos="-0.152396 0.32385 0.247654" quat="-0.707109 0.707104 -6.49337e-06 5.77691e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+    <geom pos="-0.152396 0.3302 0.247654" quat="-1.83661e-06 1 -4.99999e-06 -4.18302e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_1_2__Rounded_Hex__26__L__13_75mm_OD_"/>
+    <geom pos="-0.136521 0.3048 0.247653" quat="-0.707108 -3.60488e-07 0.707105 4.83421e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+    <geom pos="-0.168271 0.3048 0.247654" quat="2.23687e-06 0.707108 -7.43155e-06 0.707105" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+    <geom pos="-0.1524 -0.315913 0.24765" quat="0.707105 0.707108 1.65917e-06 -3.53553e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+    <geom pos="-0.168275 -0.3048 0.24765" quat="-1.65917e-06 0.707108 -9.38187e-07 0.707105" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+    <geom pos="-0.136525 -0.3048 0.24765" quat="0.707108 -9.38184e-07 -0.707105 -3.53553e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+    <body name="track" pos="-0.152396 0.3302 0.247654" quat="-1 -5.09811e-07 -4.18303e-06 4.99998e-06">
+      <inertial pos="-0.100678 -0.3302 -0.100678" quat="0.653281 0.653281 -0.270598 0.270598" mass="8.32308" diaginertia="0.370642 0.359348 0.0322979"/>
+      <joint name="revolute_2" axis="0 -1 0"/>
+      <geom pos="0.1524 -0.3302 -0.24765" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0 0 0 1" density="0" mesh="Track"/>
+    </body>
+  </worldbody>
+</mujoco>
