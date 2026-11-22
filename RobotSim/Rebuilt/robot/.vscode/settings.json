@@ -1,0 +1,9 @@
+{
+    "java.jdt.ls.vmargs": "-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx8G -Xms100m -Xlog:disable",
+    "editor.formatOnSave": false,
+    "java.format.settings.url": "https://raw.githubusercontent.com/google/styleguide/gh-pages/intellij-java-google-style.xml",
+    "java.format.settings.profile": "GoogleStyle",
+    "editor.tabSize": 2,
+    "window.title": "${dirty}Rebuilt",
+    "java.configuration.updateBuildConfiguration": "interactive"
+}

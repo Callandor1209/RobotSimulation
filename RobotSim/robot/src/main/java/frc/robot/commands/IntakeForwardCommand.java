@@ -25,7 +25,6 @@ public class IntakeForwardCommand extends Command {
   @Override
   public void execute() {
     Robot.INTAKE_ROLLER_SUBSYSTEM.setIntakeMotorSpeed(.8);
-    System.out.println("Speed " +  Robot.INTAKE_ROLLER_SUBSYSTEM.getIntakeMotorPower());
   }
 
   // Called once the command ends or is interrupted.

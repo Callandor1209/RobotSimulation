@@ -1,0 +1,9 @@
+<mujoco>
+  <!-- Drivetrain -->
+  <worldbody>
+  </worldbody>
+  <actuator>
+  </actuator>
+  <equality>
+  </equality>
+</mujoco>

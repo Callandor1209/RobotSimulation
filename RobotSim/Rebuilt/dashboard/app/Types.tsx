@@ -1,0 +1,1 @@
+export type Connection = undefined | "Robot" | "Simulation";

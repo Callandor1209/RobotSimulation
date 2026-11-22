@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 0.8057555555555556,
+        "y": 0.702399999999999
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.0567222222222217,
+        "y": 0.702399999999999
+      },
+      "isLocked": false,
+      "linkedName": "Depot-Outpost-Climb 3"
+    },
+    {
+      "anchor": {
+        "x": 2.442822222222223,
+        "y": 4.015511111111111
+      },
+      "prevControl": {
+        "x": 2.2010535879065607,
+        "y": 3.951887786291201
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Depot-Outpost-Climb 4"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -178.83086067209246
+  },
+  "reversed": false,
+  "folder": "Depot-Outpost",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "useDefaultConstraints": true
+}

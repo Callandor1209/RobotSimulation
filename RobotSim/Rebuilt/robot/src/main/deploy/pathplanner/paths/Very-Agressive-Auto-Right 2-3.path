@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 8.289,
+        "y": 1.453
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 8.193476194002148,
+        "y": 1.684030739270091
+      },
+      "isLocked": false,
+      "linkedName": "Very-Agressive-Auto-Right 2"
+    },
+    {
+      "anchor": {
+        "x": 6.145711111111111,
+        "y": 2.5441
+      },
+      "prevControl": {
+        "x": 8.718244444444444,
+        "y": 5.369988888888888
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 4.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 13.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 3.0,
+    "rotation": -175.3331416285609
+  },
+  "reversed": false,
+  "folder": "Very-Agressive-Auto-Right",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 113.19859051364814
+  },
+  "useDefaultConstraints": false
+}

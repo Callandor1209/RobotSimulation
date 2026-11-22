@@ -29,9 +29,11 @@ import edu.wpi.first.wpilibj2.command.button.CommandXboxController;
 import frc.robot.commands.DrivetrainDefaultCommand;
 import frc.robot.commands.IntakeForwardCommand;
 import frc.robot.commands.IntakeReverseCommand;
+import frc.robot.commands.ShooterDefaultCommand;
 import frc.robot.commands.ShooterForwardCommand;
 import frc.robot.commands.ShooterReverseCommand;
 import frc.robot.subsystems.DrivetrainSubsystem;
+import frc.robot.subsystems.IndexerSubsystem;
 import frc.robot.subsystems.IntakeRollerSubsystem;
 import frc.robot.subsystems.ShooterSubsystem;
 import frc.robot.util.Logging;
@@ -47,16 +49,18 @@ public class Robot extends LoggedRobot {
   public static final DrivetrainSubsystem DRIVETRAIN_SUBSYSTEM = TunerConstants.createDrivetrain();
   public static final IntakeRollerSubsystem INTAKE_ROLLER_SUBSYSTEM = new IntakeRollerSubsystem();
   public static final ShooterSubsystem SHOOTER_SUBSYSTEM = new ShooterSubsystem();
+  public static final IndexerSubsystem INDEXER_SUBSYSTEM = new IndexerSubsystem();
 
   //public static final CommandXboxController DRIVER_CONTROLLER = new CommandXboxController(0);
   public static final CommandPS5Controller DRIVER_CONTROLLER = new CommandPS5Controller(0);
     public static final SwerveRequest.FieldCentric SWERVE_REQUEST_DRIVE = new SwerveRequest.FieldCentric().withDeadband(DRIVETRAIN_SUBSYSTEM.getMaxVelocity() * 0.05).withRotationalDeadband(DRIVETRAIN_SUBSYSTEM.getMaxRotationalVelocity() * 0.05)
       .withDriveRequestType(DriveRequestType.OpenLoopVoltage); // Use open-loop control for drive motors
 
+  public static boolean CUT_POWER = false;
   public static NetworkTables NETWORK_TABLES;
   public static Logging LOGGING;
 
-  public static boolean CUT_POWER = false;
+
 
   private double startTime;
   private double endTime = 0.0;
@@ -68,7 +72,7 @@ public class Robot extends LoggedRobot {
   public static double lastLoopTime = 0;
   public Robot() {
 
-    //super(0.004);
+    super(0.004);
     
 
       if(isSimulation()){
@@ -125,6 +129,7 @@ public class Robot extends LoggedRobot {
     DRIVER_CONTROLLER.R1().whileTrue(new ShooterForwardCommand());
     DRIVER_CONTROLLER.circle().whileTrue(new ShooterReverseCommand());
     DRIVETRAIN_SUBSYSTEM.setDefaultCommand(new DrivetrainDefaultCommand());
+    SHOOTER_SUBSYSTEM.setDefaultCommand(new ShooterDefaultCommand());
   }
 
   @Override
@@ -135,7 +140,7 @@ public class Robot extends LoggedRobot {
     //System.out.println("Java times run: " + timesRun);
     CommandScheduler.getInstance().run();
     LOGGING.periodic();
-
+    
   } 
 
   @Override

@@ -1,0 +1,50 @@
+{
+  "robotWidth": 0.68,
+  "robotLength": 0.68,
+  "holonomicMode": true,
+  "pathFolders": [
+    "2-Cycle-Over-Bump",
+    "Agressive-2-Cycle-Left",
+    "Agressive-2-Cycle-Right",
+    "Depot-Climb",
+    "Depot-Outpost",
+    "Left-1-Cycle",
+    "Left-2-Cycle-Middle",
+    "Left-Pickup-Shoot",
+    "Orbit-Auto-Right",
+    "Right-1-Cycle",
+    "Right-2-Cycle-Middle",
+    "Right-Pickup-Shoot",
+    "Very-Agressive-Auto-Right"
+  ],
+  "autoFolders": [
+    "Autos we don't use"
+  ],
+  "defaultMaxVel": 3.0,
+  "defaultMaxAccel": 3.0,
+  "defaultMaxAngVel": 540.0,
+  "defaultMaxAngAccel": 720.0,
+  "defaultNominalVoltage": 12.0,
+  "robotMass": 108.0,
+  "robotMOI": 6.883,
+  "robotTrackwidth": 0.546,
+  "driveWheelRadius": 0.048,
+  "driveGearing": 5.143,
+  "maxDriveSpeed": 5.45,
+  "driveMotorType": "krakenX60",
+  "driveCurrentLimit": 60.0,
+  "wheelCOF": 1.2,
+  "flModuleX": 0.273,
+  "flModuleY": 0.273,
+  "frModuleX": 0.273,
+  "frModuleY": -0.273,
+  "blModuleX": -0.273,
+  "blModuleY": 0.273,
+  "brModuleX": -0.273,
+  "brModuleY": -0.273,
+  "bumperOffsetX": 0.0,
+  "bumperOffsetY": 0.0,
+  "robotFeatures": [
+    "{\"name\":\"Rectangle\",\"type\":\"rounded_rect\",\"data\":{\"center\":{\"x\":0.475,\"y\":0.0},\"size\":{\"width\":0.68,\"length\":0.25},\"borderRadius\":0.05,\"strokeWidth\":0.02,\"filled\":false}}"
+  ]
+}

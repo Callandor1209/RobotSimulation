@@ -2,13 +2,161 @@
   <compiler angle="radian"/>
 
   <asset>
-    <mesh name="Part_2" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Part_2.stl"/>
-    <mesh name="Part_3" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Part_3.stl"/>
+    <mesh name="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl"/>
+    <mesh name="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl"/>
+    <mesh name="_1_2__Rounded_Hex__25_8__L__13_75mm_OD_" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__25_8__L__13_75mm_OD_.stl"/>
+    <mesh name="_10_32_Square_Nut" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl"/>
+    <mesh name="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl"/>
+    <mesh name="Backplate" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Backplate.stl"/>
+    <mesh name="Deadaxle_Tube_24_05_in" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Deadaxle_Tube_24_05_in.stl"/>
+    <mesh name="Leftplate" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Leftplate.stl"/>
+    <mesh name="Rightplate" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Rightplate.stl"/>
+    <mesh name="Roller_Endcap_HTD_24_Tooth_Square_Nut" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl"/>
   </asset>
 
   <worldbody>
-    <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0 0 0 1" mesh="Part_2"/>
-    <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0 0 0 1" mesh="Part_3"/>
-    <geom pos="-0.634999 -1.16624e-06 0" quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0 0 0 1" mesh="Part_2"/>
+    <geom pos="0 0 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0 0 0 1" density="0" mesh="Leftplate"/>
+    <geom pos="-0.323851 -0.003175 0" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0 0 0 1" density="0" mesh="Backplate"/>
+    <geom pos="-2.37913e-06 -0.00635 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0 0 0 1" density="0" mesh="Rightplate"/>
+    <body name="roller_endcap_htd_24_tooth_square_nut_11" pos="0.105408 -0.3302 0.24003" quat="0.499998 0.500002 -0.5 0.5">
+      <inertial pos="-6.76546e-05 -0.00201963 -0.321944" quat="0.680051 -0.00100559 0.00116839 0.733164" mass="0.573131" diaginertia="0.0289079 0.0287835 0.000784272"/>
+      <joint name="revolute_1"/>
+      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="0 0 -0.32131" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="Deadaxle_Tube_24_05_in"/>
+      <geom pos="-9.32983e-08 -0.0253989 -0.0285749" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="-9.33005e-08 -0.0254011 -0.614045" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="3.67321e-06 1 -5.09808e-07 1.8366e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="1.15108e-06 -2.30217e-06 -0.634683" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="1.20356e-06 -2.40713e-06 -0.64897" quat="0.500001 0.499997 -0.500003 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_1_2__Rounded_Hex__25_8__L__13_75mm_OD_"/>
+      <geom pos="1.05909e-06 -0.0158772 -0.614045" quat="-0.707105 0.707108 9.38187e-07 1.65916e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="1.09146e-06 0.0158728 -0.614045" quat="0.707111 0.707103 -1.65916e-06 9.38181e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="-0.301625 -0.240031 -0.401319" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0.283845 -0.24003 -0.401319" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0 0 -0.0079375" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="0 0.015875 -0.028575" quat="0.707105 0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="0 -0.015875 -0.028575" quat="0.707105 -0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+    </body>
+    <body name="roller_endcap_htd_24_tooth_square_nut" pos="0.222248 -0.3302 0.24003" quat="0.499998 0.500002 -0.5 0.5">
+      <inertial pos="-6.76546e-05 -0.00201964 -0.322842" quat="0.680463 -0.00241505 0.00280401 0.732773" mass="0.573131" diaginertia="0.0290531 0.0289275 0.000782992"/>
+      <joint name="revolute_12"/>
+      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="0 0 -0.32131" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="Deadaxle_Tube_24_05_in"/>
+      <geom pos="-9.32983e-08 -0.0253989 -0.0285749" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="-9.33005e-08 -0.0254011 -0.614045" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="3.67321e-06 1 -5.09808e-07 1.8366e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="1.15108e-06 -2.30217e-06 -0.634683" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="1.20356e-06 -2.40713e-06 -0.64897" quat="0.500001 0.499997 -0.500003 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_1_2__Rounded_Hex__25_8__L__13_75mm_OD_"/>
+      <geom pos="1.05909e-06 -0.0158772 -0.614045" quat="-0.707105 0.707108 9.38187e-07 1.65916e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="1.09146e-06 0.0158728 -0.614045" quat="0.707111 0.707103 -1.65916e-06 9.38181e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="-0.301625 -0.240031 -0.518159" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0.283845 -0.24003 -0.518159" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0 0 -0.0079375" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="0 0.015875 -0.028575" quat="0.707105 0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="0 -0.015875 -0.028575" quat="0.707105 -0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+    </body>
+    <body name="roller_endcap_htd_24_tooth_square_nut_9" pos="0.280668 -0.3302 0.24003" quat="0.499998 0.500002 -0.5 0.5">
+      <inertial pos="-6.76546e-05 -0.00201964 -0.32329" quat="0.680788 -0.00311068 0.00360863 0.732465" mass="0.573131" diaginertia="0.0291708 0.0290442 0.000781964"/>
+      <joint name="revolute_2"/>
+      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="0 0 -0.32131" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="Deadaxle_Tube_24_05_in"/>
+      <geom pos="-9.32983e-08 -0.0253989 -0.0285749" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="-9.33005e-08 -0.0254011 -0.614045" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="3.67321e-06 1 -5.09808e-07 1.8366e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="1.15108e-06 -2.30217e-06 -0.634683" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="1.20356e-06 -2.40713e-06 -0.64897" quat="0.500001 0.499997 -0.500003 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_1_2__Rounded_Hex__25_8__L__13_75mm_OD_"/>
+      <geom pos="1.05909e-06 -0.0158772 -0.614045" quat="-0.707105 0.707108 9.38187e-07 1.65916e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="1.09146e-06 0.0158728 -0.614045" quat="0.707111 0.707103 -1.65916e-06 9.38181e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="-0.301625 -0.240031 -0.576579" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0.283845 -0.24003 -0.576579" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0 0 -0.0079375" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="0 0.015875 -0.028575" quat="0.707105 0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="0 -0.015875 -0.028575" quat="0.707105 -0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+    </body>
+    <body name="roller_endcap_htd_24_tooth_square_nut_3" pos="0.0469876 -0.3302 0.24003" quat="0.499998 0.500002 -0.5 0.5">
+      <inertial pos="-6.76546e-05 -0.00201963 -0.321495" quat="0.679971 -0.000295659 0.000342999 0.733239" mass="0.573131" diaginertia="0.0288804 0.0287563 0.000784516"/>
+      <joint name="revolute_6"/>
+      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="0 0 -0.32131" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="Deadaxle_Tube_24_05_in"/>
+      <geom pos="-9.32983e-08 -0.0253989 -0.0285749" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="-9.33005e-08 -0.0254011 -0.614045" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="3.67321e-06 1 -5.09808e-07 1.8366e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="1.15108e-06 -2.30217e-06 -0.634683" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="1.20356e-06 -2.40713e-06 -0.64897" quat="0.500001 0.499997 -0.500003 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_1_2__Rounded_Hex__25_8__L__13_75mm_OD_"/>
+      <geom pos="1.09146e-06 0.0158728 -0.614045" quat="0.707111 0.707103 -1.65916e-06 9.38181e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="1.05909e-06 -0.0158772 -0.614045" quat="-0.707105 0.707108 9.38187e-07 1.65916e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="0.283845 -0.24003 -0.342899" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="-0.301625 -0.240031 -0.342899" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0 0 -0.0079375" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="0 -0.015875 -0.028575" quat="0.707105 -0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="0 0.015875 -0.028575" quat="0.707105 0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+    </body>
+    <body name="roller_endcap_htd_24_tooth_square_nut_6" pos="-0.0114324 -0.3302 0.24003" quat="0.499998 0.500002 -0.5 0.5">
+      <inertial pos="-6.76546e-05 -0.00201963 -0.321047" quat="0.679979 0.000415094 -0.000483598 0.733231" mass="0.573131" diaginertia="0.028883 0.0287589 0.000784493"/>
+      <joint name="revolute_7"/>
+      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="0 0 -0.32131" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="Deadaxle_Tube_24_05_in"/>
+      <geom pos="-9.32983e-08 -0.0253989 -0.0285749" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="-9.33005e-08 -0.0254011 -0.614045" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="3.67321e-06 1 -5.09808e-07 1.8366e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="1.15108e-06 -2.30217e-06 -0.634683" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="1.20356e-06 -2.40713e-06 -0.64897" quat="0.500001 0.499997 -0.500003 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_1_2__Rounded_Hex__25_8__L__13_75mm_OD_"/>
+      <geom pos="1.05909e-06 -0.0158772 -0.614045" quat="-0.707105 0.707108 9.38187e-07 1.65916e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="1.09146e-06 0.0158728 -0.614045" quat="0.707111 0.707103 -1.65916e-06 9.38181e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="-0.301625 -0.24003 -0.284479" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0.283845 -0.240029 -0.284479" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0 0 -0.0079375" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="0 0.015875 -0.028575" quat="0.707105 0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="0 -0.015875 -0.028575" quat="0.707105 -0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+    </body>
+    <body name="roller_endcap_htd_24_tooth_square_nut_5" pos="-0.0698524 -0.3302 0.24003" quat="0.499998 0.500002 -0.5 0.5">
+      <inertial pos="-6.76546e-05 -0.00201963 -0.320598" quat="0.680074 0.00112468 -0.00130848 0.733142" mass="0.573131" diaginertia="0.0289157 0.0287913 0.000784203"/>
+      <joint name="revolute_8"/>
+      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="0 0 -0.32131" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="Deadaxle_Tube_24_05_in"/>
+      <geom pos="-9.32983e-08 -0.0253989 -0.0285749" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="-9.33005e-08 -0.0254011 -0.614045" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="3.67321e-06 1 -5.09808e-07 1.8366e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="1.15108e-06 -2.30217e-06 -0.634683" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="1.20356e-06 -2.40713e-06 -0.64897" quat="0.500001 0.499997 -0.500003 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_1_2__Rounded_Hex__25_8__L__13_75mm_OD_"/>
+      <geom pos="1.05909e-06 -0.0158772 -0.614045" quat="-0.707105 0.707108 9.38187e-07 1.65916e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="1.09146e-06 0.0158728 -0.614045" quat="0.707111 0.707103 -1.65916e-06 9.38181e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="-0.301625 -0.24003 -0.226059" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0.283845 -0.240029 -0.226059" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0 0 -0.0079375" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="0 0.015875 -0.028575" quat="0.707105 0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="0 -0.015875 -0.028575" quat="0.707105 -0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+    </body>
+    <body name="roller_endcap_htd_24_tooth_square_nut_13" pos="0.163828 -0.3302 0.24003" quat="0.499998 0.500002 -0.5 0.5">
+      <inertial pos="-6.76546e-05 -0.00201964 -0.322393" quat="0.680216 -0.00171271 0.00198968 0.733007" mass="0.573131" diaginertia="0.0289654 0.0288406 0.000783763"/>
+      <joint name="revolute_9"/>
+      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="0 0 -0.32131" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="Deadaxle_Tube_24_05_in"/>
+      <geom pos="-9.32983e-08 -0.0253989 -0.0285749" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="-9.33005e-08 -0.0254011 -0.614045" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="3.67321e-06 1 -5.09808e-07 1.8366e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut"/>
+      <geom pos="1.15108e-06 -2.30217e-06 -0.634683" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="1.20356e-06 -2.40713e-06 -0.64897" quat="0.500001 0.499997 -0.500003 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_1_2__Rounded_Hex__25_8__L__13_75mm_OD_"/>
+      <geom pos="1.05909e-06 -0.0158772 -0.614045" quat="-0.707105 0.707108 9.38187e-07 1.65916e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="1.09146e-06 0.0158728 -0.614045" quat="0.707111 0.707103 -1.65916e-06 9.38181e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="0.283845 -0.24003 -0.459739" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="-0.301625 -0.240031 -0.459739" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"/>
+      <geom pos="0 0 -0.0079375" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"/>
+      <geom quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"/>
+      <geom pos="0 0.015875 -0.028575" quat="0.707105 0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+      <geom pos="0 -0.015875 -0.028575" quat="0.707105 -0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="_10_32_Square_Nut"/>
+    </body>
   </worldbody>
 </mujoco>

@@ -1,0 +1,59 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 2.0920222222222224,
+        "y": 5.2627999999999995
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.840206537228319,
+        "y": 5.258668982348796
+      },
+      "isLocked": false,
+      "linkedName": "Left-2-Cycle-Bump 3"
+    },
+    {
+      "anchor": {
+        "x": 7.587888888888889,
+        "y": 5.155611111111111
+      },
+      "prevControl": {
+        "x": 6.071471580282138,
+        "y": 5.558612046283088
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Left-2-Cycle-Bump 4"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.08713692946058361,
+      "rotationDegrees": -0.3548274282113824
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 1.0,
+    "rotation": 4.127192982031382
+  },
+  "reversed": false,
+  "folder": "2-Cycle-Over-Bump",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -170.34010692155772
+  },
+  "useDefaultConstraints": false
+}

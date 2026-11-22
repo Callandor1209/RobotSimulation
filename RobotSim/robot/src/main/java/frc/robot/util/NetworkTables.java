@@ -82,15 +82,22 @@ public class NetworkTables {
 
         inst.flush();
 
-       logSwerveModules();
        subsystemArrayPub.set(subsystemArray.toArray(new String[0]));
        gearRatioPub.set(gearRatioArray.stream().mapToDouble(Double::doubleValue).toArray());
+
+       
+        Pose3d robotPos = robotPosition.get();
+
+        pigeon2.getSimState().setSupplyVoltage(12);
+        pigeon2.getSimState().setRawYaw(Math.toDegrees(robotPos.getRotation().getZ()));
 
     }
 
 
-
-    public void logSwerveModules(){
+    @Deprecated
+    private void logSwerveModules(){
+        //DO NOT USE THIS 
+        //Simply for posterities sake or something like that I guess, can delete later
         SwerveModule[] modules = Robot.DRIVETRAIN_SUBSYSTEM.getModules();
 
          //System.out.println(modules[0].getSteerMotor().getPosition());

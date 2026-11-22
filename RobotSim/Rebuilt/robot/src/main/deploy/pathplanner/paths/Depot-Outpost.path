@@ -1,0 +1,95 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 3.5634333333333332,
+        "y": 4.278611111111111
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.330537470280552,
+        "y": 4.123347202409257
+      },
+      "isLocked": false,
+      "linkedName": "Depot-Outpost-Climb 1"
+    },
+    {
+      "anchor": {
+        "x": 0.8,
+        "y": 5.984
+      },
+      "prevControl": {
+        "x": 0.567880827278685,
+        "y": 6.076847669088526
+      },
+      "nextControl": {
+        "x": 1.0321191727213148,
+        "y": 5.891152330911474
+      },
+      "isLocked": false,
+      "linkedName": "Depot-Outpost-Climb 2"
+    },
+    {
+      "anchor": {
+        "x": 0.8057555555555556,
+        "y": 0.702399999999999
+      },
+      "prevControl": {
+        "x": 3.193144444444444,
+        "y": 0.8583111111111099
+      },
+      "nextControl": {
+        "x": -0.41126564521424136,
+        "y": 0.6229210644395226
+      },
+      "isLocked": false,
+      "linkedName": "Depot-Outpost-Climb 3"
+    },
+    {
+      "anchor": {
+        "x": 2.442822222222223,
+        "y": 4.015511111111111
+      },
+      "prevControl": {
+        "x": 3.641388888888891,
+        "y": 3.0605555555555553
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Depot-Outpost-Climb 4"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1.0,
+      "rotationDegrees": 180.0
+    },
+    {
+      "waypointRelativePos": 2,
+      "rotationDegrees": 178.9390883097358
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -178.83086067209246
+  },
+  "reversed": false,
+  "folder": "Depot-Outpost",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "useDefaultConstraints": true
+}

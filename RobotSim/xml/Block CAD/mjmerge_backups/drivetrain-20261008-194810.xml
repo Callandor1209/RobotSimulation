@@ -1,0 +1,283 @@
+<mujoco>
+  <!-- Drivetrain -->
+  <default>
+    <default class="Wheel">
+      <geom type="cylinder" size="0.050165 0.01905" euler="90 0 0" condim="6" friction="1.15 0.05 0.0001" contype="1" conaffinity="1" />
+    </default>
+  </default>
+  <asset>
+    <mesh name="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" content_type="model/stl" file="C:\RobotSimulation\RobotSim\xml\Intake\assembly_2\meshes\_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" />
+    <mesh name="_0_541__ID_Custom_Spacer__0_75__OD_0_3__L_" content_type="model/stl" file="C:\RobotSimulation\RobotSim\xml\Intake\assembly_2\meshes\_0_541__ID_Custom_Spacer__0_75__OD_0_3__L_.stl" />
+    <mesh name="_12t_Aluminum_Pulley__HTD_5mm__9mm_Wide__Falcon_Spline_Bore_" content_type="model/stl" file="C:\RobotSimulation\RobotSim\xml\Intake\assembly_2\meshes\_12t_Aluminum_Pulley__HTD_5mm__9mm_Wide__Falcon_Spline_Bore_.stl" />
+    <mesh name="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" content_type="model/stl" file="C:\RobotSimulation\RobotSim\xml\Intake\assembly_2\meshes\_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" />
+    <mesh name="_1_2__Rounded_Hex__25_8__L__13_75mm_OD_" content_type="model/stl" file="C:\RobotSimulation\RobotSim\xml\Intake\assembly_2\meshes\_1_2__Rounded_Hex__25_8__L__13_75mm_OD_.stl" />
+    <mesh name="Deadaxle_Tube_24_05_in" content_type="model/stl" file="C:\RobotSimulation\RobotSim\xml\Intake\assembly_2\meshes\Deadaxle_Tube_24_05_in.stl" />
+    <mesh name="Kraken_X60_Brushless_Motor" content_type="model/stl" file="C:\RobotSimulation\RobotSim\xml\Intake\assembly_2\meshes\Kraken_X60_Brushless_Motor.stl" />
+    <mesh name="Part_2" content_type="model/stl" file="C:\RobotSimulation\RobotSim\xml\Intake\assembly_2\meshes\Part_2.stl" />
+    <mesh name="Part_5" content_type="model/stl" file="C:\RobotSimulation\RobotSim\xml\Intake\assembly_2\meshes\Part_5.stl" />
+    <mesh name="Roller_Endcap_HTD_24_Tooth_Square_Nut" content_type="model/stl" file="C:\RobotSimulation\RobotSim\xml\Intake\assembly_2\meshes\Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" />
+    <mesh name="Shooter__26_in__Rounded_Hex_Shaft" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/_26_in__Rounded_Hex_Shaft.stl" />
+    <mesh name="Shooter__4__Stealth_Wheel__40A__1_2__Hex_Bore_" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/_4__Stealth_Wheel__40A__1_2__Hex_Bore_.stl" />
+    <mesh name="Shooter_Flywheel__For_4__Stealth_Wheel_" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/Flywheel__For_4__Stealth_Wheel_.stl" />
+    <mesh name="Shooter_Kraken_X60_Brushless_Motor" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/Kraken_X60_Brushless_Motor.stl" />
+    <mesh name="Shooter_Track" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/Track.stl" />
+    <mesh name="Shooter_Track_c00" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-22f825642e79/p00.stl" />
+    <mesh name="Shooter_Track_c01" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-22f825642e79/p01.stl" />
+    <mesh name="Shooter_Track_c02" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-22f825642e79/p02.stl" />
+    <mesh name="Shooter_Track_c03" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-22f825642e79/p03.stl" />
+    <mesh name="Shooter_Track_c04" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-22f825642e79/p04.stl" />
+    <mesh name="Shooter_Track_c05" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-22f825642e79/p05.stl" />
+    <mesh name="Shooter_Track_c06" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-22f825642e79/p06.stl" />
+    <mesh name="Shooter_Track_c07" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-22f825642e79/p07.stl" />
+    <mesh name="Shooter_Track_c08" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-22f825642e79/p08.stl" />
+    <mesh name="Shooter_Track_c09" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-22f825642e79/p09.stl" />
+    <mesh name="Shooter_Track_c10" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-22f825642e79/p10.stl" />
+    <mesh name="Shooter_Track_c11" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-22f825642e79/p11.stl" />
+    <mesh name="shooter__26_in__Rounded_Hex_Shaft" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/_26_in__Rounded_Hex_Shaft.stl" />
+    <mesh name="shooter__4__Stealth_Wheel__40A__1_2__Hex_Bore_" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/_4__Stealth_Wheel__40A__1_2__Hex_Bore_.stl" />
+    <mesh name="shooter_Flywheel__For_4__Stealth_Wheel_" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/Flywheel__For_4__Stealth_Wheel_.stl" />
+    <mesh name="shooter_Kraken_X60_Brushless_Motor" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/Kraken_X60_Brushless_Motor.stl" />
+    <mesh name="shooter_Track" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Shooter/shooter/meshes/Track.stl" />
+    <mesh name="shooter_Track_c00" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-4c345a43d857/p00.stl" content_type="model/stl" />
+    <mesh name="shooter_Track_c01" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-4c345a43d857/p01.stl" content_type="model/stl" />
+    <mesh name="shooter_Track_c02" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-4c345a43d857/p02.stl" content_type="model/stl" />
+    <mesh name="shooter_Track_c03" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-4c345a43d857/p03.stl" content_type="model/stl" />
+    <mesh name="shooter_Track_c04" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-4c345a43d857/p04.stl" content_type="model/stl" />
+    <mesh name="shooter_Track_c05" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-4c345a43d857/p05.stl" content_type="model/stl" />
+    <mesh name="shooter_Track_c06" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-4c345a43d857/p06.stl" content_type="model/stl" />
+    <mesh name="shooter_Track_c07" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-4c345a43d857/p07.stl" content_type="model/stl" />
+    <mesh name="shooter_Track_c08" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-4c345a43d857/p08.stl" content_type="model/stl" />
+    <mesh name="shooter_Track_c09" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-4c345a43d857/p09.stl" content_type="model/stl" />
+    <mesh name="shooter_Track_c10" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-4c345a43d857/p10.stl" content_type="model/stl" />
+    <mesh name="shooter_Track_c11" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/Track-4c345a43d857/p11.stl" content_type="model/stl" />
+    <mesh name="hopper__0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" />
+    <mesh name="hopper__1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" />
+    <mesh name="hopper__1_2__Rounded_Hex__25_8__L__13_75mm_OD_" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__25_8__L__13_75mm_OD_.stl" />
+    <mesh name="hopper__10_32_Square_Nut" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" />
+    <mesh name="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" />
+    <mesh name="hopper_Backplate" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Backplate.stl" />
+    <mesh name="hopper_Deadaxle_Tube_24_05_in" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Deadaxle_Tube_24_05_in.stl" />
+    <mesh name="hopper_Leftplate" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Leftplate.stl" />
+    <mesh name="hopper_Rightplate" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Rightplate.stl" />
+    <mesh name="hopper_Roller_Endcap_HTD_24_Tooth_Square_Nut" content_type="model/stl" file="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" />
+  </asset>
+  <worldbody>
+    <body name="chassis" pos="8 2 1">
+      <freejoint />
+      <inertial pos="0 0 0.0703" mass="40" diaginertia="2.8 2.8 5.1" />
+      <geom name="bumper" type="box" size="0.35 0.35 0.05" pos="0 0 0.0254" />
+      <body name="steerFl" pos="0.28 0.275 0">
+        <joint name="steerFl" type="hinge" axis="0 0 1" damping="0.05" frictionloss="0.7" armature="0.021" />
+        <inertial pos="0 0 0" mass="2.335" diaginertia="0.0127 0.0127 0.0155" />
+        <body name="driveFl" pos="0 0 0">
+          <joint name="driveFl" type="hinge" axis="0 1 0 " damping="0.05" frictionloss="0.7" armature="0.0021" />
+          <geom class="Wheel" />
+        </body>
+      </body>
+      <body name="steerFr" pos="0.28 -0.275 0">
+        <joint name="steerFr" type="hinge" axis="0 0 1" damping="0.05" frictionloss="0.7" armature="0.021" />
+        <inertial pos="0 0 0" mass="2.335" diaginertia="0.0127 0.0127 0.0155" />
+        <body name="driveFr" pos="0 0 0">
+          <joint name="driveFr" type="hinge" axis="0 1 0" damping="0.05" frictionloss="0.7" armature="0.0021" />
+          <geom class="Wheel" />
+        </body>
+      </body>
+      <body name="steerBl" pos="-0.28 0.275 0">
+        <joint name="steerBl" type="hinge" axis="0 0 1" damping="0.05" frictionloss="0.7" armature="0.021" />
+        <inertial pos="0 0 0" mass="2.335" diaginertia="0.0127 0.0127 0.0155" />
+        <body name="driveBl" pos="0 0 0">
+          <joint name="driveBl" type="hinge" axis="0 1 0" damping="0.05" frictionloss="0.7" armature="0.0021" />
+          <geom class="Wheel" />
+        </body>
+      </body>
+      <body name="steerBr" pos="-0.28 -0.275 0">
+        <joint name="steerBr" type="hinge" axis="0 0 1" damping="0.05" frictionloss="0.7" armature="0.021" />
+        <inertial pos="0 0 0" mass="2.335" diaginertia="0.0127 0.0127 0.0155" />
+        <body name="driveBr" pos="0 0 0">
+          <joint name="driveBr" type="hinge" axis="0 1 0" damping="0.05" frictionloss="0.7" armature="0.0021" />
+          <geom class="Wheel" />
+        </body>
+      </body>
+      <body name="intake" pos="-0.0127 0 -0.0762">
+        <geom type="mesh" mesh="Part_5" />
+        <geom type="mesh" mesh="Part_2" />
+        <geom pos="0.2667 -0.33528 0.24765" quat="9.38184e-07 9.38187e-07 0.707108 0.707105" type="mesh" mesh="Kraken_X60_Brushless_Motor" />
+        <geom pos="0.2667 -0.330518 0.24765" quat="-0.707105 0.707108 0 1.87637e-06" type="mesh" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_3__L_" contype="0" conaffinity="0" />
+        <geom pos="0.2667 -0.313373 0.24765" quat="3.67321e-06 1 -1.32679e-06 1.32679e-06" type="mesh" mesh="_12t_Aluminum_Pulley__HTD_5mm__9mm_Wide__Falcon_Spline_Bore_" contype="0" conaffinity="0" />
+        <geom pos="0.2667 -0.296228 0.24765" quat="0.707111 0.707103 -1.87637e-06 -6.89232e-12" type="mesh" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_3__L_" contype="0" conaffinity="0" />
+        <body name="0_541__id_custom_spacer__0_75__od_0_25__l__3" pos="0.513985 0.32766 0.1524" quat="0.707105 -0.707108 0 0">
+          <inertial pos="0 0 -0.32" mass="0.569457" diaginertia="0.018 0.018 0.0002" />
+          <joint name="intake2_joint" pos="0 0 0" axis="0 0 1" />
+          <geom pos="0 0 -0.00635" quat="1 0 0 0" type="mesh" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" contype="0" conaffinity="0" />
+          <geom pos="0 0 0" quat="0.707105 -0.707108 0 0" type="mesh" mesh="_1_2__Rounded_Hex__25_8__L__13_75mm_OD_" contype="0" conaffinity="0" />
+          <geom pos="0 0 -0.00635" quat="0.707105 0 0 -0.707108" type="mesh" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut" contype="0" conaffinity="0" />
+          <geom pos="0 0 -0.32766" quat="0.707105 0 -0.707108 0" type="mesh" mesh="Deadaxle_Tube_24_05_in" />
+          <geom pos="2.36048e-06 1.18024e-06 -0.64897" quat="-3.89602e-06 0.707107 -0.707107 1.29867e-06" type="mesh" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut" contype="0" conaffinity="0" />
+          <geom pos="2.30217e-06 1.15108e-06 -0.641033" quat="-1.8366e-06 1 1.8366e-06 3.67321e-06" type="mesh" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" contype="0" conaffinity="0" />
+          <geom pos="2.36048e-06 1.18024e-06 -0.64897" quat="-3.6732e-06 -1.8366e-06 -1 -1.83661e-06" type="mesh" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" contype="0" conaffinity="0" />
+          <geom pos="0 0 -0.0142875" quat="1 0 0 0" type="mesh" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" contype="0" conaffinity="0" />
+        </body>
+        <body name="0_541__id_custom_spacer__0_75__od_0_25__l__1" pos="0.471663 0.32766 0.24765" quat="0.707105 -0.707108 0 0">
+          <inertial pos="0 0 -0.32" mass="0.586688" diaginertia="0.018 0.018 0.0002" />
+          <joint name="intake_joint" pos="0 0 0" axis="0 0 1" />
+          <geom pos="0 0 -0.00635" quat="1 0 0 0" type="mesh" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" contype="0" conaffinity="0" />
+          <geom pos="0 0 0" quat="0.707105 -0.707108 0 0" type="mesh" mesh="_1_2__Rounded_Hex__25_8__L__13_75mm_OD_" contype="0" conaffinity="0" />
+          <geom pos="0 0 -0.00635" quat="0.707105 0 0 -0.707108" type="mesh" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut" contype="0" conaffinity="0" />
+          <geom pos="0 0 -0.32766" quat="0.707105 0 -0.707108 0" type="mesh" mesh="Deadaxle_Tube_24_05_in" />
+          <geom pos="2.36048e-06 1.18024e-06 -0.64897" quat="-3.89602e-06 0.707107 -0.707107 1.29867e-06" type="mesh" mesh="Roller_Endcap_HTD_24_Tooth_Square_Nut" contype="0" conaffinity="0" />
+          <geom pos="2.30217e-06 1.15108e-06 -0.641033" quat="-1.8366e-06 1 1.8366e-06 3.67321e-06" type="mesh" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" contype="0" conaffinity="0" />
+          <geom pos="2.36048e-06 1.18024e-06 -0.64897" quat="-3.6732e-06 -1.8366e-06 -1 -1.83661e-06" type="mesh" mesh="_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" contype="0" conaffinity="0" />
+          <geom pos="0 0 -0.0142875" quat="1 0 0 0" type="mesh" mesh="_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" contype="0" conaffinity="0" />
+        </body>
+      </body>
+      <body name="shooter" pos="0 0 0">
+        <body name="shooter_track" pos="-0.164309 -0.303385 0.253254">
+          <inertial pos="-0.118334 0.330675 -0.108753" quat="0.70663 0.707452 0.0094251 -0.00986802" mass="9.72125" diaginertia="0.441732 0.424192 0.0662367" />
+          <geom pos="0.127 0.3302 -0.27305" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0 0 0 1" density="0" mesh="shooter_Track" />
+          <geom pos="0.127 0.3302 -0.27305" quat="1 0 0 0" type="mesh" density="0" mesh="shooter_Track_c00" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+          <geom pos="0.127 0.3302 -0.27305" quat="1 0 0 0" type="mesh" density="0" mesh="shooter_Track_c01" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+          <geom pos="0.127 0.3302 -0.27305" quat="1 0 0 0" type="mesh" density="0" mesh="shooter_Track_c02" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+          <geom pos="0.127 0.3302 -0.27305" quat="1 0 0 0" type="mesh" density="0" mesh="shooter_Track_c03" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+          <geom pos="0.127 0.3302 -0.27305" quat="1 0 0 0" type="mesh" density="0" mesh="shooter_Track_c04" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+          <geom pos="0.127 0.3302 -0.27305" quat="1 0 0 0" type="mesh" density="0" mesh="shooter_Track_c05" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+          <geom pos="0.127 0.3302 -0.27305" quat="1 0 0 0" type="mesh" density="0" mesh="shooter_Track_c06" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+          <geom pos="0.127 0.3302 -0.27305" quat="1 0 0 0" type="mesh" density="0" mesh="shooter_Track_c07" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+          <geom pos="0.127 0.3302 -0.27305" quat="1 0 0 0" type="mesh" density="0" mesh="shooter_Track_c08" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+          <geom pos="0.127 0.3302 -0.27305" quat="1 0 0 0" type="mesh" density="0" mesh="shooter_Track_c09" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+          <geom pos="0.127 0.3302 -0.27305" quat="1 0 0 0" type="mesh" density="0" mesh="shooter_Track_c10" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+          <geom pos="0.127 0.3302 -0.27305" quat="1 0 0 0" type="mesh" density="0" mesh="shooter_Track_c11" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+          <geom pos="0 -0.0110225 1.71631e-08" quat="0.707105 -0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="shooter_Kraken_X60_Brushless_Motor" />
+        </body>
+        <body name="shooter_base" pos="0 0 0">
+          <inertial pos="-0.1643094573 0.04123489778 0.2532545891" mass="6.623263253" fullinertia="0.2551450291 0.01092584468 0.2551451355 1.522178627e-09 1.404385455e-14 -3.995761753e-07" />
+          <geom pos="-0.164309 0.110635 0.253255" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.823529 0.352941 0.254902 1" density="0" mesh="shooter__4__Stealth_Wheel__40A__1_2__Hex_Bore_" />
+          <geom pos="-0.164309 -0.049385 0.253255" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="shooter_Flywheel__For_4__Stealth_Wheel_" />
+          <geom pos="-0.164309 0.123335 0.253255" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="shooter_Flywheel__For_4__Stealth_Wheel_" />
+          <geom pos="-0.164309 0.296055 0.253255" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="shooter_Flywheel__For_4__Stealth_Wheel_" />
+          <geom pos="-0.164309 -0.222105 0.253254" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="shooter_Flywheel__For_4__Stealth_Wheel_" />
+          <geom pos="-0.164309 -0.02716 0.253255" quat="-1 -2.65359e-06 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.823529 0.352941 0.254902 1" density="0" mesh="shooter__4__Stealth_Wheel__40A__1_2__Hex_Bore_" />
+          <geom pos="-0.164309 0.31828 0.253256" quat="-1 -2.65359e-06 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.823529 0.352941 0.254902 1" density="0" mesh="shooter__4__Stealth_Wheel__40A__1_2__Hex_Bore_" />
+          <geom pos="-0.164309 0.14556 0.253255" quat="-1 -2.65359e-06 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.823529 0.352941 0.254902 1" density="0" mesh="shooter__4__Stealth_Wheel__40A__1_2__Hex_Bore_" />
+          <geom pos="-0.164309 -0.19988 0.253254" quat="-1 -2.65359e-06 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.823529 0.352941 0.254902 1" density="0" mesh="shooter__4__Stealth_Wheel__40A__1_2__Hex_Bore_" />
+          <geom pos="-0.037309 0.026815 -0.019796" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="shooter__26_in__Rounded_Hex_Shaft" />
+          <geom pos="-0.164309 0.283355 0.253254" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.823529 0.352941 0.254902 1" density="0" mesh="shooter__4__Stealth_Wheel__40A__1_2__Hex_Bore_" />
+          <geom pos="-0.164309 -0.062085 0.253254" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.823529 0.352941 0.254902 1" density="0" mesh="shooter__4__Stealth_Wheel__40A__1_2__Hex_Bore_" />
+          <geom pos="-0.164309 -0.234805 0.253254" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.823529 0.352941 0.254902 1" density="0" mesh="shooter__4__Stealth_Wheel__40A__1_2__Hex_Bore_" />
+          <joint name="shooter_joint" axis="0 1 0" pos="-0.164309 -0.303385 0.253254" />
+        </body>
+      </body>
+      <body name="hopper" pos="0 0 0">
+        <inertial pos="-0.1199260778 -0.003174995909 0.2268580704" mass="3.5457" fullinertia="0.3034494939 0.1836185274 0.4500808215 -1.148050186e-06 -0.003619455335 3.795196946e-09" />
+        <geom pos="0 0 0" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0 0 0 1" density="0" mesh="hopper_Leftplate" />
+        <geom pos="-0.323851 -0.003175 0" quat="0.707105 0 0 -0.707108" type="mesh" contype="2" conaffinity="1" group="1" rgba="0 0 0 1" density="0" mesh="hopper_Backplate" />
+        <geom pos="-2.37913e-06 -0.00635 0" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0 0 0 1" density="0" mesh="hopper_Rightplate" />
+        <body name="hopper_roller_endcap_htd_24_tooth_square_nut_4" pos="0.130808 -0.3302 0.13335" quat="0.499998 0.500002 -0.5 0.5">
+          <inertial pos="6.3631e-07 -0.000177189 -0.32131" quat="1 -2.36884e-06 -4.61527e-07 -7.77682e-06" mass="0.568729" diaginertia="0.0285031 0.0284994 0.00015557" />
+          <joint name="hopper_revolute_2" />
+          <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper_Roller_Endcap_HTD_24_Tooth_Square_Nut" />
+          <geom pos="0 0 -0.32131" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="1 1 1 1" density="0" mesh="hopper_Deadaxle_Tube_24_05_in" />
+          <geom pos="-9.32983e-08 -0.0253989 -0.0285749" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="-9.33005e-08 -0.0254011 -0.614045" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="3.67321e-06 1 -5.09808e-07 1.8366e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper_Roller_Endcap_HTD_24_Tooth_Square_Nut" />
+          <geom pos="1.15108e-06 -2.30217e-06 -0.634683" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="hopper__1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" />
+          <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper__0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" />
+          <geom pos="1.20356e-06 -2.40713e-06 -0.64897" quat="0.500001 0.499997 -0.500003 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__1_2__Rounded_Hex__25_8__L__13_75mm_OD_" />
+          <geom pos="1.05909e-06 -0.0158772 -0.614045" quat="-0.707105 0.707108 9.38187e-07 1.65916e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+          <geom pos="1.09146e-06 0.0158728 -0.614045" quat="0.707111 0.707103 -1.65916e-06 9.38181e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+          <geom pos="-0.301625 -0.133351 -0.42672" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="0.283845 -0.13335 -0.42672" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="0 0 -0.0079375" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="hopper__1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" />
+          <geom quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper__0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" />
+          <geom pos="0 0.015875 -0.028575" quat="0.707105 0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+          <geom pos="0 -0.015875 -0.028575" quat="0.707105 -0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+        </body>
+        <body name="hopper_roller_endcap_htd_24_tooth_square_nut" pos="0.0723876 -0.3302 0.13335" quat="0.499998 0.500002 -0.5 0.5">
+          <inertial pos="6.3631e-07 -0.000177189 -0.32131" quat="1 -2.36884e-06 -4.61527e-07 -7.77682e-06" mass="0.568729" diaginertia="0.0285031 0.0284994 0.00015557" />
+          <joint name="hopper_revolute_3" />
+          <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper_Roller_Endcap_HTD_24_Tooth_Square_Nut" />
+          <geom pos="0 0 -0.32131" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="1 1 1 1" density="0" mesh="hopper_Deadaxle_Tube_24_05_in" />
+          <geom pos="-9.32983e-08 -0.0253989 -0.0285749" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="-9.33005e-08 -0.0254011 -0.614045" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="3.67321e-06 1 -5.09808e-07 1.8366e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper_Roller_Endcap_HTD_24_Tooth_Square_Nut" />
+          <geom pos="1.15108e-06 -2.30217e-06 -0.634683" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="hopper__1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" />
+          <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper__0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" />
+          <geom pos="1.20356e-06 -2.40713e-06 -0.64897" quat="0.500001 0.499997 -0.500003 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__1_2__Rounded_Hex__25_8__L__13_75mm_OD_" />
+          <geom pos="1.05909e-06 -0.0158772 -0.614045" quat="-0.707105 0.707108 9.38187e-07 1.65916e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+          <geom pos="1.09146e-06 0.0158728 -0.614045" quat="0.707111 0.707103 -1.65916e-06 9.38181e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+          <geom pos="0.283845 -0.13335 -0.3683" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="-0.301625 -0.133351 -0.3683" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="0 0 -0.0079375" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="hopper__1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" />
+          <geom quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper__0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" />
+          <geom pos="0 0.015875 -0.028575" quat="0.707105 0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+          <geom pos="0 -0.015875 -0.028575" quat="0.707105 -0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+        </body>
+        <body name="hopper_roller_endcap_htd_24_tooth_square_nut_2" pos="0.0139676 -0.3302 0.13335" quat="0.499998 0.500002 -0.5 0.5">
+          <inertial pos="6.3631e-07 -0.000177189 -0.32131" quat="1 -2.36884e-06 -4.61527e-07 -7.77682e-06" mass="0.568729" diaginertia="0.0285031 0.0284994 0.00015557" />
+          <joint name="hopper_revolute_4" />
+          <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper_Roller_Endcap_HTD_24_Tooth_Square_Nut" />
+          <geom pos="0 0 -0.32131" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="1 1 1 1" density="0" mesh="hopper_Deadaxle_Tube_24_05_in" />
+          <geom pos="-9.32983e-08 -0.0253989 -0.0285749" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="-9.33005e-08 -0.0254011 -0.614045" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="3.67321e-06 1 -5.09808e-07 1.8366e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper_Roller_Endcap_HTD_24_Tooth_Square_Nut" />
+          <geom pos="1.15108e-06 -2.30217e-06 -0.634683" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="hopper__1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" />
+          <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper__0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" />
+          <geom pos="1.20356e-06 -2.40713e-06 -0.64897" quat="0.500001 0.499997 -0.500003 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__1_2__Rounded_Hex__25_8__L__13_75mm_OD_" />
+          <geom pos="1.05909e-06 -0.0158772 -0.614045" quat="-0.707105 0.707108 9.38187e-07 1.65916e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+          <geom pos="1.09146e-06 0.0158728 -0.614045" quat="0.707111 0.707103 -1.65916e-06 9.38181e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+          <geom pos="-0.301625 -0.13335 -0.30988" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="0.283845 -0.133349 -0.30988" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="0 0 -0.0079375" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="hopper__1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" />
+          <geom quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper__0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" />
+          <geom pos="0 0.015875 -0.028575" quat="0.707105 0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+          <geom pos="0 -0.015875 -0.028575" quat="0.707105 -0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+        </body>
+        <body name="hopper_roller_endcap_htd_24_tooth_square_nut_6" pos="-0.0444524 -0.3302 0.13335" quat="0.499998 0.500002 -0.5 0.5">
+          <inertial pos="6.3631e-07 -0.000177189 -0.32131" quat="1 -2.36884e-06 -4.61527e-07 -7.77682e-06" mass="0.568729" diaginertia="0.0285031 0.0284994 0.00015557" />
+          <joint name="roller_joint" />
+          <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper_Roller_Endcap_HTD_24_Tooth_Square_Nut" />
+          <geom pos="0 0 -0.32131" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="1 1 1 1" density="0" mesh="hopper_Deadaxle_Tube_24_05_in" />
+          <geom pos="-9.32983e-08 -0.0253989 -0.0285749" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="-9.33005e-08 -0.0254011 -0.614045" quat="0.5 0.5 0.499998 -0.500002" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="3.67321e-06 1 -5.09808e-07 1.8366e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper_Roller_Endcap_HTD_24_Tooth_Square_Nut" />
+          <geom pos="1.15108e-06 -2.30217e-06 -0.634683" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="hopper__1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" />
+          <geom pos="1.18024e-06 -2.36048e-06 -0.64262" quat="1.29867e-06 0.707105 -0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper__0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" />
+          <geom pos="1.20356e-06 -2.40713e-06 -0.64897" quat="0.500001 0.499997 -0.500003 -0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__1_2__Rounded_Hex__25_8__L__13_75mm_OD_" />
+          <geom pos="1.09146e-06 0.0158728 -0.614045" quat="0.707111 0.707103 -1.65916e-06 9.38181e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+          <geom pos="1.05909e-06 -0.0158772 -0.614045" quat="-0.707105 0.707108 9.38187e-07 1.65916e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+          <geom pos="0.283845 -0.133349 -0.25146" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="-0.301625 -0.13335 -0.25146" quat="-1 3.6732e-06 1.8366e-06 -8.16987e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_" />
+          <geom pos="0 0 -0.0079375" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.776471 0.776471 1" density="0" mesh="hopper__1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_" />
+          <geom quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="hopper__0_541__ID_Custom_Spacer__0_75__OD_0_25__L_" />
+          <geom pos="0 -0.015875 -0.028575" quat="0.707105 -0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+          <geom pos="0 0.015875 -0.028575" quat="0.707105 0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.882353 0.905882 0.92549 1" density="0" mesh="hopper__10_32_Square_Nut" />
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="steerFl" joint="steerFl" gear="21.4286" />
+    <motor name="driveFl" joint="driveFl" gear="6.75" />
+    <motor name="steerFr" joint="steerFr" gear="21.4286" />
+    <motor name="driveFr" joint="driveFr" gear="6.75" />
+    <motor name="steerBl" joint="steerBl" gear="21.4286" />
+    <motor name="driveBl" joint="driveBl" gear="6.75" />
+    <motor name="steerBr" joint="steerBr" gear="21.4286" />
+    <motor name="driveBr" joint="driveBr" gear="6.75" />
+    <motor name="intake_joint" joint="intake_joint" gear="1" />
+    <motor name="shooter_joint" joint="shooter_joint" gear="1" />
+    <motor name="roller_joint" joint="roller_joint" gear="1" />
+  </actuator>
+  <equality>
+    <joint joint1="intake_joint" joint2="intake2_joint" polycoef="0 1 0 0 0" solref="0.02 1" solimp="0.9 0.95 0.001" />
+    <joint name="hopper_revolute_2_follows_roller_joint" joint1="hopper_revolute_2" joint2="roller_joint" polycoef="0 1 0 0 0" solref="0.02 1" solimp="0.9 0.95 0.001" />
+    <joint name="hopper_revolute_4_follows_roller_joint" joint1="hopper_revolute_4" joint2="roller_joint" polycoef="0 1 0 0 0" solref="0.02 1" solimp="0.9 0.95 0.001" />
+    <joint name="hopper_revolute_3_follows_roller_joint" joint1="hopper_revolute_3" joint2="roller_joint" polycoef="0 1 0 0 0" solref="0.02 1" solimp="0.9 0.95 0.001" />
+  </equality>
+  <contact>
+    <exclude body1="chassis" body2="driveFl" />
+    <exclude body1="chassis" body2="driveFr" />
+    <exclude body1="chassis" body2="driveBl" />
+    <exclude body1="chassis" body2="driveBr" />
+    <exclude name="shooter_base_vs_shooter_track" body1="shooter_track" body2="shooter_base" />
+  </contact>
+</mujoco>

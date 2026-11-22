@@ -8,6 +8,7 @@ import java.util.function.DoubleSupplier;
 
 import com.ctre.phoenix6.hardware.TalonFX;
 
+import edu.wpi.first.math.system.plant.DCMotor;
 import edu.wpi.first.networktables.DoublePublisher;
 import edu.wpi.first.networktables.DoubleSubscriber;
 import edu.wpi.first.networktables.NetworkTable;
@@ -18,7 +19,7 @@ import frc.robot.Robot;
 public class MotorSim {
 
     private String name;
-    private TalonFX motor;
+    private DCMotor motor;
 
     DoublePublisher motorVoltage;
     DoubleSubscriber motorPosition;
@@ -35,7 +36,7 @@ public class MotorSim {
     NetworkTableInstance inst = NetworkTableInstance.getDefault();
     NetworkTable table = inst.getTable("Sim Logging Table");
 
-    public MotorSim(String name, TalonFX motor, double gearRatio) {
+    public MotorSim(String name, DCMotor motor, double gearRatio, double numberOfMotors) {
         this.name = name;
         this.motor = motor;
         this.gearRatio = gearRatio;
@@ -43,7 +44,6 @@ public class MotorSim {
         posTopic = name + "Position";
         voltTopic = name + "Voltage";
         velTopic = name + "Velocity";
-
 
         motorPosition = table.getDoubleTopic(posTopic).subscribe(0);
         motorVelocity = table.getDoubleTopic(velTopic).subscribe(0);

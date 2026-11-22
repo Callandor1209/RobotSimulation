@@ -1,0 +1,59 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 7.674821683309556,
+        "y": 0.975
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 8.011226818830243,
+        "y": 0.9879386590584875
+      },
+      "isLocked": false,
+      "linkedName": "Right-Pickup-Shoot 2"
+    },
+    {
+      "anchor": {
+        "x": 7.674821683309556,
+        "y": 7.193
+      },
+      "prevControl": {
+        "x": 7.713637660485022,
+        "y": 7.969319543509273
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Right-Pickup-Shoot 3"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.8,
+      "rotationDegrees": 92.70939145681508
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 1.0,
+    "rotation": 177.78381583741063
+  },
+  "reversed": false,
+  "folder": "Right-Pickup-Shoot",
+  "idealStartingState": {
+    "velocity": 1.0,
+    "rotation": 89.95398070324316
+  },
+  "useDefaultConstraints": true
+}

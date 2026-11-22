@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 4.050655555555556,
+        "y": 0.545
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.680366666666666,
+        "y": 0.6147000000000004
+      },
+      "isLocked": false,
+      "linkedName": "Right-Orbit-Auto 4"
+    },
+    {
+      "anchor": {
+        "x": 1.140798858773181,
+        "y": 0.545
+      },
+      "prevControl": {
+        "x": 1.4233877476620698,
+        "y": 0.5659777777777777
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Right-Orbit-Auto 5"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 1.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 178.89829388479384
+  },
+  "reversed": false,
+  "folder": "Orbit-Auto-Right",
+  "idealStartingState": {
+    "velocity": 2.5,
+    "rotation": 178.89829388479384
+  },
+  "useDefaultConstraints": false
+}

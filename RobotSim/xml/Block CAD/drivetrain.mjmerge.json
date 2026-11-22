@@ -6,27 +6,19 @@
     "assets": [
       [
         "mesh",
-        "shooter__0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"
+        "shooter__26_in__Rounded_Hex_Shaft"
       ],
       [
         "mesh",
-        "shooter__1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"
+        "shooter__4__Stealth_Wheel__40A__1_2__Hex_Bore_"
       ],
       [
         "mesh",
-        "shooter__1_2__Rounded_Hex__26__L__13_75mm_OD_"
+        "shooter_Flywheel__For_4__Stealth_Wheel_"
       ],
       [
         "mesh",
-        "shooter__10_32_Square_Nut"
-      ],
-      [
-        "mesh",
-        "shooter_Deadaxle_Tube_25_in"
-      ],
-      [
-        "mesh",
-        "shooter_Roller_Endcap_None_24_Tooth_Square_Nut"
+        "shooter_Kraken_X60_Brushless_Motor"
       ],
       [
         "mesh",
@@ -59,15 +51,176 @@
       [
         "mesh",
         "shooter_Track_c06"
+      ],
+      [
+        "mesh",
+        "shooter_Track_c07"
+      ],
+      [
+        "mesh",
+        "shooter_Track_c08"
+      ],
+      [
+        "mesh",
+        "shooter_Track_c09"
+      ],
+      [
+        "mesh",
+        "shooter_Track_c10"
+      ],
+      [
+        "mesh",
+        "shooter_Track_c11"
+      ]
+    ],
+    "sections": {},
+    "actuators": [
+      "shooter_joint"
+    ],
+    "keyframe": {}
+  },
+  "hopper": {
+    "body": "hopper",
+    "parent": "chassis",
+    "default_class": null,
+    "assets": [
+      [
+        "mesh",
+        "hopper__0_541__ID_Custom_Spacer__0_75__OD_0_25__L_"
+      ],
+      [
+        "mesh",
+        "hopper__1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_"
+      ],
+      [
+        "mesh",
+        "hopper__1_2__Rounded_Hex__25_8__L__13_75mm_OD_"
+      ],
+      [
+        "mesh",
+        "hopper__10_32_Square_Nut"
+      ],
+      [
+        "mesh",
+        "hopper__10_32_x_0_375__L_BHCS__Steel__Black_Oxide_"
+      ],
+      [
+        "mesh",
+        "hopper_Backplate"
+      ],
+      [
+        "mesh",
+        "hopper_Deadaxle_Tube_24_05_in"
+      ],
+      [
+        "mesh",
+        "hopper_Leftplate"
+      ],
+      [
+        "mesh",
+        "hopper_Rightplate"
+      ],
+      [
+        "mesh",
+        "hopper_Roller_Endcap_HTD_24_Tooth_Square_Nut"
+      ]
+    ],
+    "sections": {
+      "equality": [
+        "hopper_revolute_2_follows_roller_joint",
+        "hopper_revolute_6_follows_roller_joint",
+        "hopper_revolute_7_follows_roller_joint",
+        "hopper_revolute_8_follows_roller_joint",
+        "hopper_revolute_12_follows_roller_joint",
+        "hopper_revolute_9_follows_roller_joint"
+      ]
+    },
+    "actuators": [
+      "roller_joint"
+    ],
+    "keyframe": {}
+  },
+  "Shooter": {
+    "body": "Shooter",
+    "parent": "chassis",
+    "default_class": null,
+    "assets": [
+      [
+        "mesh",
+        "Shooter__26_in__Rounded_Hex_Shaft"
+      ],
+      [
+        "mesh",
+        "Shooter__4__Stealth_Wheel__40A__1_2__Hex_Bore_"
+      ],
+      [
+        "mesh",
+        "Shooter_Flywheel__For_4__Stealth_Wheel_"
+      ],
+      [
+        "mesh",
+        "Shooter_Kraken_X60_Brushless_Motor"
+      ],
+      [
+        "mesh",
+        "Shooter_Track"
+      ],
+      [
+        "mesh",
+        "Shooter_Track_c00"
+      ],
+      [
+        "mesh",
+        "Shooter_Track_c01"
+      ],
+      [
+        "mesh",
+        "Shooter_Track_c02"
+      ],
+      [
+        "mesh",
+        "Shooter_Track_c03"
+      ],
+      [
+        "mesh",
+        "Shooter_Track_c04"
+      ],
+      [
+        "mesh",
+        "Shooter_Track_c05"
+      ],
+      [
+        "mesh",
+        "Shooter_Track_c06"
+      ],
+      [
+        "mesh",
+        "Shooter_Track_c07"
+      ],
+      [
+        "mesh",
+        "Shooter_Track_c08"
+      ],
+      [
+        "mesh",
+        "Shooter_Track_c09"
+      ],
+      [
+        "mesh",
+        "Shooter_Track_c10"
+      ],
+      [
+        "mesh",
+        "Shooter_Track_c11"
       ]
     ],
     "sections": {
       "contact": [
-        "shooter_base_vs_shooter_track"
+        "Shooter_base_vs_Shooter_track"
       ]
     },
     "actuators": [
-      "shooter_joint"
+      "Shooter_shooter_joint"
     ],
     "keyframe": {}
   }

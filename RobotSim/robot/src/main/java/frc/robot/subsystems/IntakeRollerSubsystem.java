@@ -14,19 +14,20 @@ import com.ctre.phoenix6.controls.MotionMagicVoltage;
 import com.ctre.phoenix6.hardware.TalonFX;
 import com.ctre.phoenix6.signals.NeutralModeValue;
 
+import edu.wpi.first.math.system.plant.DCMotor;
 import edu.wpi.first.wpilibj.motorcontrol.Talon;
 import edu.wpi.first.wpilibj2.command.SubsystemBase;
 import frc.robot.Robot;
 import frc.robot.RobotMap;
 import frc.robot.util.IntakeConstants;
-import frc.robot.util.MotorSim;
+import frc.robot.util.MotorSimTalonFX;
 
 public class IntakeRollerSubsystem extends SubsystemBase {
   /** Creates a new IntakeRollerSubsystem. */
 
   private TalonFX _intakeRollerMotor = new TalonFX(RobotMap.intakeMotorID, Robot.CAN);
 
-  private MotorSim intakeSim;
+  private MotorSimTalonFX intakeSim;
 
   private Slot0Configs slot0ConfigsIntakeRoller = IntakeConstants.getSlot0ConfigsIntake();
 
@@ -36,18 +37,8 @@ public class IntakeRollerSubsystem extends SubsystemBase {
   public IntakeRollerSubsystem() {
     _intakeRollerMotor.getConfigurator().apply(createTalonFXConfigurationObjectForIntake());
 
-    var status = _intakeRollerMotor.getConfigurator().apply(createTalonFXConfigurationObjectForIntake());
-System.out.println("intake apply status: " + status);
-
-
-var readback = new TalonFXConfiguration();
-_intakeRollerMotor.getConfigurator().refresh(readback);
-System.out.println("intake peakFwd=" + readback.MotorOutput.PeakForwardDutyCycle
-    + " peakRev=" + readback.MotorOutput.PeakReverseDutyCycle);
-System.out.println("intake device id=" + _intakeRollerMotor.getDeviceID());
-
     if(!Robot.isReal()){
-      intakeSim = new MotorSim("intake", _intakeRollerMotor, 2);
+      intakeSim = new MotorSimTalonFX("intake", _intakeRollerMotor, 2, 1, DCMotor.getKrakenX60(1));
     }
 
   }

@@ -1,0 +1,469 @@
+<mujoco>
+  <!-- Drivetrain -->
+  <asset>
+    <mesh name="_105T_HTD_Belt" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_105T_HTD_Belt.stl" />
+    <mesh name="_10_32_Nylock_Nut" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_10_32_Nylock_Nut.stl" />
+    <mesh name="_10_32x0500_shcs_HX_SHCS_0_19_32x1_375x1_C" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_10_32x0500_shcs_HX_SHCS_0_19_32x1_375x1_C.stl" />
+    <mesh name="_10_32x1500_shcs_HX_SHCS_0_19_32x1_375x1_C" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_10_32x1500_shcs_HX_SHCS_0_19_32x1_375x1_C.stl" />
+    <mesh name="_10t_Steel_Spur_Gear__20_DP__12t_Center_Distance__8mm_Key_Bore___WCP_0899_" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_10t_Steel_Spur_Gear__20_DP__12t_Center_Distance__8mm_Key_Bore___WCP_0899_.stl" />
+    <mesh name="_120A_Main_Breaker" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_120A_Main_Breaker.stl" />
+    <mesh name="_1_2__Hex_x_1_1_8__OD__Flanged_" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_1_2__Hex_x_1_1_8__OD__Flanged_.stl" />
+    <mesh name="_375_16_Lock_Nut_91831A127" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_375_16_Lock_Nut_91831A127.stl" />
+    <mesh name="_375_16_Lock_Nut_91831A127_1" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_375_16_Lock_Nut_91831A127_1.stl" />
+    <mesh name="_375_16_x_4_25_Hex_Bolt_HFBOLT_0_375_16x2_5x1_C" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_375_16_x_4_25_Hex_Bolt_HFBOLT_0_375_16x2_5x1_C.stl" />
+    <mesh name="_3_375in_Churro" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_3_375in_Churro.stl" />
+    <mesh name="_4__OD_1_2__Hex_ID_Stealth_Wheel_40A__am_2647_" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_4__OD_1_2__Hex_ID_Stealth_Wheel_40A__am_2647_.stl" />
+    <mesh name="_6_32_Nylock_Jam_Nut" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_6_32_Nylock_Jam_Nut.stl" />
+    <mesh name="_6_32_x_0750_HHCS_93075A151" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_6_32_x_0750_HHCS_93075A151.stl" />
+    <mesh name="_6_32_x_0750_HHCS_93075A151_1" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_6_32_x_0750_HHCS_93075A151_1.stl" />
+    <mesh name="_8mm_to_1_2__Hex_Adapter__TTB_0044_" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_8mm_to_1_2__Hex_Adapter__TTB_0044_.stl" />
+    <mesh name="AM14U3_Battery_Floor_Plate" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/AM14U3_Battery_Floor_Plate.stl" />
+    <mesh name="AM14U3_Battery_Strap_Clamp" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/AM14U3_Battery_Strap_Clamp.stl" />
+    <mesh name="AM14U3_BR19_Battery_C_Plate" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/AM14U3_BR19_Battery_C_Plate.stl" />
+    <mesh name="am_2571_655_5M_15_Timing_Belt" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/am_2571_655_5M_15_Timing_Belt.stl" />
+    <mesh name="am_3876_1000long__192ID_Aluminum_Spacer" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/am_3876_1000long__192ID_Aluminum_Spacer.stl" />
+    <mesh name="am_3920_AM14U_Family_End_Plate_Frame_Opening" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/am_3920_AM14U_Family_End_Plate_Frame_Opening.stl" />
+    <mesh name="Anderson_SB50" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/Anderson_SB50.stl" />
+    <mesh name="battery" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/battery.stl" />
+    <mesh name="Battery_Strap_V2" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/Battery_Strap_V2.stl" />
+    <mesh name="CIM_Motor" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/CIM_Motor.stl" />
+    <mesh name="Core" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/Core.stl" />
+    <mesh name="Flap" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/Flap.stl" />
+    <mesh name="FHTS_0_25_20_0_75_FHTS_0_25_20_G_0_75_C" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/FHTS_0_25_20_0_75_FHTS_0_25_20_G_0_75_C.stl" />
+    <mesh name="Front_Bumper" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/Front_Bumper.stl" />
+    <mesh name="KB_26001__Side_Plate" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26001__Side_Plate.stl" />
+    <mesh name="KB_26002__Roller_Shaft" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26002__Roller_Shaft.stl" />
+    <mesh name="KB_26003__Intake_Baseplate" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26003__Intake_Baseplate.stl" />
+    <mesh name="KB_26004__Bottom_Hopper_Panel" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26004__Bottom_Hopper_Panel.stl" />
+    <mesh name="KB_26005__Side_Hopper_Panel" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26005__Side_Hopper_Panel.stl" />
+    <mesh name="KB_26006__Back_Hopper_Panel" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26006__Back_Hopper_Panel.stl" />
+    <mesh name="KB_26007__Brace_Shaft" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26007__Brace_Shaft.stl" />
+    <mesh name="KB_26008__Hood" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26008__Hood.stl" />
+    <mesh name="KB_26009__Panel_Lock" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26009__Panel_Lock.stl" />
+    <mesh name="KB_26010__Launcher_GearPulley" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26010__Launcher_GearPulley.stl" />
+    <mesh name="KB_26011__Intake_Shaft_Long_Spacer" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26011__Intake_Shaft_Long_Spacer.stl" />
+    <mesh name="KB_26012__Launcher_Flywheel" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26012__Launcher_Flywheel.stl" />
+    <mesh name="KB_26013__Intake_Guide" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26013__Intake_Guide.stl" />
+    <mesh name="KB_26015__Electronics_Panel" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26015__Electronics_Panel.stl" />
+    <mesh name="KB_26016__Transition_Pulley" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26016__Transition_Pulley.stl" />
+    <mesh name="KB_26017__Dead_Zone_Noodle" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26017__Dead_Zone_Noodle.stl" />
+    <mesh name="KB_26018__Intake_Shaft_Small_Spacer" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26018__Intake_Shaft_Small_Spacer.stl" />
+    <mesh name="KB_26019__Hood_Plate_Spacer" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26019__Hood_Plate_Spacer.stl" />
+    <mesh name="KB_26020__1_4__Long_Hex_Spacer" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26020__1_4__Long_Hex_Spacer.stl" />
+    <mesh name="Left_Bumper" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/Left_Bumper.stl" />
+    <mesh name="REV_21_2029" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/REV_21_2029.stl" />
+    <mesh name="REV_21_2029_1" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/REV_21_2029_1.stl" />
+    <mesh name="Right_Bumper" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/Right_Bumper.stl" />
+    <mesh name="_" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_.stl" />
+    <mesh name="Robot_Battery" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/Robot_Battery.stl" />
+    <mesh name="Robot_Radio__VH_109_" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/Robot_Radio__VH_109_.stl" />
+    <mesh name="Robot_Signal_Light__RSL___Allen_Bradley_" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/Robot_Signal_Light__RSL___Allen_Bradley_.stl" />
+    <mesh name="KB_26014__Battery_Access_Panel" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/KB_26014__Battery_Access_Panel.stl" />
+    <mesh name="am_1307_850_long_380_id" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/am_1307_850_long_380_id.stl" />
+    <mesh name="_1614Z_Bearing" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_1614Z_Bearing.stl" />
+    <mesh name="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247.stl" />
+    <mesh name="_42_tooth_HTD_Pulley_half_2020" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/_42_tooth_HTD_Pulley_half_2020.stl" />
+    <mesh name="am_1306_spacer_0280_WashersUSA_13RS052001" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/am_1306_spacer_0280_WashersUSA_13RS052001.stl" />
+    <mesh name="_6_wheel_Rev_4" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/mujoco_meshes/22007584-1793656135/_6_wheel_Rev_4.stl" />
+    <mesh name="_6_wheel_tread_II_80A" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/mujoco_meshes/14202084-1793656135/_6_wheel_tread_II_80A.stl" />
+    <mesh name="am_4124_500Hex_Hub" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/am_4124_500Hex_Hub.stl" />
+    <mesh name="am_1305_500_Hex_Spacer" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/am_1305_500_Hex_Spacer.stl" />
+    <mesh name="Simplified_PDH" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/Simplified_PDH.stl" />
+    <mesh name="__1" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/__1.stl" />
+    <mesh name="WCP_1439_Rev2" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/WCP_1439_Rev2.stl" />
+    <mesh name="WCP_1444_Rev1" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/mujoco_meshes/11384484-1793656136/WCP_1444_Rev1.stl" />
+    <mesh name="WCP_1444_Rev1_1" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/WCP_1444_Rev1_1.stl" />
+    <mesh name="WCP_1444_Rev1_4" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/WCP_1444_Rev1_4.stl" />
+    <mesh name="WCP_1444_Rev1_3" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/WCP_1444_Rev1_3.stl" />
+    <mesh name="WCP_1444_Rev1_7" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/WCP_1444_Rev1_7.stl" />
+    <mesh name="WCP_1444_Rev1_2" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/mujoco_meshes/11385484-1793656136/WCP_1444_Rev1_2.stl" />
+    <mesh name="WCP_1444_Rev1_6" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/mujoco_meshes/16121284-1793656136/WCP_1444_Rev1_6.stl" />
+    <mesh name="WCP_1444_Rev1_8" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/WCP_1444_Rev1_8.stl" />
+    <mesh name="WCP_1444_Rev1_5" content_type="model/stl" file="C:/Users/veale/Downloads/Kitbot 2026/kitbot_2026/meshes/WCP_1444_Rev1_5.stl" />
+    <mesh name="KB_26003__Intake_Baseplate_c00" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/KB_26003__Intake_Baseplate-ddf697e10e1a/p00.stl" content_type="model/stl" />
+    <mesh name="KB_26003__Intake_Baseplate_c01" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/KB_26003__Intake_Baseplate-ddf697e10e1a/p01.stl" content_type="model/stl" />
+    <mesh name="KB_26003__Intake_Baseplate_c02" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/KB_26003__Intake_Baseplate-ddf697e10e1a/p02.stl" content_type="model/stl" />
+    <mesh name="KB_26003__Intake_Baseplate_c03" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/KB_26003__Intake_Baseplate-ddf697e10e1a/p03.stl" content_type="model/stl" />
+    <mesh name="KB_26003__Intake_Baseplate_c04" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/KB_26003__Intake_Baseplate-ddf697e10e1a/p04.stl" content_type="model/stl" />
+    <mesh name="KB_26003__Intake_Baseplate_c05" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/KB_26003__Intake_Baseplate-ddf697e10e1a/p05.stl" content_type="model/stl" />
+    <mesh name="KB_26003__Intake_Baseplate_c06" file="C:/RobotSimulation/RobotSim/xml/Block CAD/mjmerge_collision/KB_26003__Intake_Baseplate-ddf697e10e1a/p06.stl" content_type="model/stl" />
+  </asset>
+  <worldbody>
+    <body name="chassis" pos="1 2 4">
+      <inertial pos="0.02771814389 -0.2116100631 0.1094145785" mass="37.52724522" fullinertia="2.253904527 2.338339699 3.827593286 -0.1956520171 0.04589584397 0.2016152954" />
+      <freejoint name="chassis_base" />
+      <geom pos="0 -0.29481 -0.055604" quat="0.999926 0.0121291 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.8 0.8 0.8 1" density="0" mesh="KB_26014__Battery_Access_Panel" />
+      <geom pos="-0.192784 -0.212157 -0.0384716" quat="0.575594 -0.198193 -0.458292 0.647595" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="KB_26013__Intake_Guide" />
+      <geom pos="0.295745 -0.523166 0.0315936" quat="0.611973 -0.354243 -0.354242 -0.611975" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="am_1307_850_long_380_id" />
+      <geom pos="0.290982 -0.523166 0.0315936" quat="0.611973 -0.354241 0.611976 -0.354241" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.65098 0.619608 0.588235 1" density="0" mesh="_1614Z_Bearing" />
+      <geom pos="0.243015 -0.546458 0.0365513" quat="0.704483 -0.0608582 -0.704483 0.0608582" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.243015 -0.507227 0.0492858" quat="0.299535 -0.640529 -0.299539 0.640529" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.243015 -0.539105 0.0139014" quat="0.640528 0.299537 -0.64053 -0.299537" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.258661 -0.523166 0.0315936" quat="1.07326e-06 7.8006e-07 0.587928 0.808913" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="0.243015 -0.499874 0.0266358" quat="0.0608557 0.704483 -0.0608608 -0.704483" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.231775 -0.523166 0.0315936" quat="0.707105 0 0.707108 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="am_1306_spacer_0280_WashersUSA_13RS052001" />
+      <geom pos="0.243015 -0.530518 0.0542435" quat="0.57967 -0.404946 -0.579673 0.404946" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.241999 -0.523166 0.0315936" quat="0.80894 -0.587892 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="0.24365 -0.523166 0.0315936" quat="0.0337123 -0.706303 0.0337175 -0.706303" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.65098 0.619608 0.588235 1" density="0" mesh="_1614Z_Bearing" />
+      <geom pos="0.243015 -0.515814 0.00894361" quat="0.404944 0.579671 -0.404948 -0.579671" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.238112 -0.322521 0.0204663" quat="0.267612 -0.654509 -0.267617 0.654509" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.238112 -0.319661 0.0441064" quat="0.0425453 0.705826 -0.0425505 -0.705826" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.258521 -0.300618 0.0298092" quat="9.92973e-07 -8.79994e-07 -0.663248 0.7484" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="0.307061 -0.303479 0.00616908" quat="0.360141 -0.60852 0.360146 -0.60852" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.238112 -0.278715 0.039152" quat="0.0425453 0.705826 -0.0425505 -0.705826" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.307061 -0.29776 0.0534495" quat="0.360141 -0.60852 0.360146 -0.60852" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.291414 -0.300618 0.0298092" quat="0.748344 0.663311 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="0.238112 -0.303479 0.00616908" quat="0.267612 -0.654509 -0.267617 0.654509" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.242875 -0.27824 -0.00238553" quat="0.0425453 0.705826 0.0425505 0.705826" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="am_4124_500Hex_Hub" />
+      <geom pos="0.307061 -0.281576 0.0155129" quat="0.360141 -0.60852 0.360146 -0.60852" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.307061 -0.278717 0.0391531" quat="0.360141 -0.60852 0.360146 -0.60852" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.308077 -0.300618 0.0298092" quat="9.92938e-07 -8.80033e-07 -0.663278 0.748373" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="0.241859 -0.300618 0.0298092" quat="0.748373 0.663278 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="0.307061 -0.322522 0.0204655" quat="0.360141 -0.60852 0.360146 -0.60852" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.301663 -0.300618 0.0298092" quat="0.670762 -0.223778 -0.223777 -0.670765" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="am_1305_500_Hex_Spacer" />
+      <geom pos="0.238112 -0.281576 0.0155119" quat="0.267612 -0.654509 -0.267617 0.654509" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.238112 -0.297758 0.0534492" quat="0.272464 -0.652505 -0.272468 0.652505" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.307061 -0.319663 0.0441057" quat="0.360141 -0.60852 0.360146 -0.60852" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.306095 -0.0603426 0.0474931" quat="0.240368 -0.664998 0.240373 -0.664998" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.306095 -0.0554372 0.0241905" quat="0.124328 0.696091 0.124333 0.696091" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.306095 -0.082976 0.0548962" quat="0.540664 -0.45572 0.540668 -0.45572" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.258128 -0.0780706 0.0315936" quat="0.415301 0.572297 -0.415305 -0.572297" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.65098 0.619608 0.588235 1" density="0" mesh="_1614Z_Bearing" />
+      <geom pos="0.306095 -0.0731652 0.00829093" quat="0.455718 0.540666 0.455721 0.540666" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.290449 -0.0780706 0.0315936" quat="0.77655 -0.630056 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="0.30546 -0.0780706 0.0315936" quat="0.14946 -0.69113 -0.149465 0.69113" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.65098 0.619608 0.588235 1" density="0" mesh="_1614Z_Bearing" />
+      <geom pos="0.307111 -0.0780706 0.0315936" quat="1.03028e-06 8.36001e-07 0.630091 0.776522" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="0.306095 -0.100704 0.0389967" quat="0.69609 -0.12433 0.696091 -0.12433" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.306095 -0.0957986 0.0156941" quat="0.664997 0.240371 0.664999 0.240371" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="0.253365 -0.0780706 0.0315936" quat="0.499998 -0.500002 0.5 0.5" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="am_1307_850_long_380_id" />
+      <geom pos="0.317335 -0.0780706 0.0315936" quat="0.683218 0.182243 -0.683219 -0.182243" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="am_1306_spacer_0280_WashersUSA_13RS052001" />
+      <geom pos="-0.307111 -0.0780706 0.0315936" quat="0.994363 -0.106034 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="-0.306095 -0.0940587 0.0139455" quat="0.556185 0.436642 -0.556188 -0.436642" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.306095 -0.0620825 0.0492417" quat="0.43664 -0.556186 -0.436645 0.556186" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.253365 -0.0780706 0.0315936" quat="0.499998 0.500002 0.5 -0.5" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="am_1307_850_long_380_id" />
+      <geom pos="-0.317335 -0.0780706 0.0315936" quat="0.329579 -0.625601 0.329583 -0.625601" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="am_1306_spacer_0280_WashersUSA_13RS052001" />
+      <geom pos="-0.30546 -0.0780706 0.0315936" quat="0.520038 0.479122 0.520042 0.479122" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.65098 0.619608 0.588235 1" density="0" mesh="_1614Z_Bearing" />
+      <geom pos="-0.306095 -0.0547928 0.0265715" quat="0.100047 -0.699993 -0.100052 0.699993" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.258128 -0.0780706 0.0315936" quat="0.58853 0.391957 0.588533 0.391957" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.65098 0.619608 0.588235 1" density="0" mesh="_1614Z_Bearing" />
+      <geom pos="-0.290449 -0.0780706 0.0315936" quat="1.31931e-06 1.40741e-07 0.106076 0.994358" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="-0.306095 -0.0853602 0.0542638" quat="0.656236 -0.263351 -0.656238 0.263351" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.306095 -0.0707809 0.00892339" quat="0.263348 0.656237 -0.263353 -0.656237" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.306095 -0.101348 0.0366157" quat="0.699993 0.10005 -0.699993 -0.10005" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.243015 -0.502521 0.0197251" quat="0.302775 0.639004 0.30278 0.639004" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.258661 -0.523166 0.0315936" quat="0.257894 0.966173 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="-0.243015 -0.52321 0.0554069" quat="0.402002 -0.581715 0.402006 -0.581715" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.295745 -0.523166 0.0315936" quat="0.6256 0.329582 -0.32958 0.625602" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="am_1307_850_long_380_id" />
+      <geom pos="-0.243015 -0.543811 0.0434621" quat="0.639002 -0.302778 0.639005 -0.302778" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.290982 -0.523166 0.0315936" quat="0.446126 -0.548607 -0.44613 0.548607" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.65098 0.619608 0.588235 1" density="0" mesh="_1614Z_Bearing" />
+      <geom pos="-0.243015 -0.543767 0.0196487" quat="0.704782 0.0572893 0.704782 0.0572893" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.243015 -0.523122 0.00778025" quat="0.581714 0.402004 0.581717 0.402004" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.243015 -0.502565 0.0435384" quat="0.0572867 -0.704782 0.0572919 -0.704782" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.241999 -0.523166 0.0315936" quat="3.42229e-07 -1.2819e-06 -0.966162 0.257937" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="-0.24365 -0.523166 0.0315936" quat="0.354901 -0.611591 -0.354906 0.611591" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.65098 0.619608 0.588235 1" density="0" mesh="_1614Z_Bearing" />
+      <geom pos="-0.231775 -0.523166 0.0315936" quat="0.499998 0.5 -0.500002 -0.5" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="am_1306_spacer_0280_WashersUSA_13RS052001" />
+      <geom pos="-0.238112 -0.319661 0.0155119" quat="0.0912722 -0.701191 0.0912773 -0.701191" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.238112 -0.303479 0.0534492" quat="0.22169 0.671455 0.221695 0.671455" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.238112 -0.278715 0.0204663" quat="0.0912722 -0.701191 0.0912773 -0.701191" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.258521 -0.300618 0.0298092" quat="0.663249 0.748399 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="-0.307061 -0.29776 0.00616884" quat="0.317179 0.631978 -0.317184 -0.631978" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.307061 -0.303479 0.0534492" quat="0.317179 0.631978 -0.317184 -0.631978" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.301663 -0.300618 0.0298092" quat="0.223779 -0.670762 0.670765 0.223777" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="am_1305_500_Hex_Spacer" />
+      <geom pos="-0.307061 -0.319663 0.0155126" quat="0.317179 0.631978 -0.317184 -0.631978" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.307061 -0.322522 0.0391528" quat="0.317179 0.631978 -0.317184 -0.631978" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.238112 -0.281576 0.0441064" quat="0.22169 0.671455 0.221695 0.671455" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.291414 -0.300618 0.0298092" quat="8.80079e-07 -9.92897e-07 -0.748343 0.663312" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="-0.238112 -0.297758 0.00616908" quat="0.226669 0.669791 0.226674 0.669791" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.308077 -0.300618 0.0298092" quat="0.663279 0.748373 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="-0.307061 -0.278717 0.0204653" quat="0.317179 0.631978 -0.317184 -0.631978" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.307061 -0.281576 0.0441055" quat="0.317179 0.631978 -0.317184 -0.631978" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.241859 -0.300618 0.0298092" quat="8.80035e-07 -9.92937e-07 -0.748373 0.663279" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_42_tooth_HTD_Pulley_half_2020" />
+      <geom pos="-0.238112 -0.322521 0.039152" quat="0.22169 0.671455 0.221695 0.671455" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="am_1654_HHCS_10_12_x_1500_Self_Piercing_90197A247" />
+      <geom pos="-0.242875 -0.27824 0.0620039" quat="0.0425453 -0.705826 -0.0425505 0.705826" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="am_4124_500Hex_Hub" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.803922 0.65098 0.470588 1" density="0" mesh="KB_26015__Electronics_Panel" />
+      <geom pos="-0.05715 -0.207137 0.096488" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.294118 0.294118 0.294118 1" density="0" mesh="Simplified_PDH" />
+      <geom pos="-0.126174 -0.073025 0.096488" quat="1.32679e-06 0 0 -1" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="_" />
+      <geom pos="0.132969 -0.23749 0.096488" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="__1" />
+      <geom pos="0.132969 -0.20193 0.096488" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="__1" />
+      <geom pos="0.132969 -0.16637 0.096488" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="__1" />
+      <geom pos="0.132969 -0.27305 0.096488" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="__1" />
+      <geom pos="-0.284416 -0.19431 0.096488" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.294118 0.294118 0.294118 1" density="0" mesh="_120A_Main_Breaker" />
+      <geom pos="0.0753627 -0.221903 0.096488" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="__1" />
+      <geom pos="-0.204037 -0.196503 0.096488" quat="0.707105 0 0 -0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="__1" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.647059 0.647059 0.647059 1" density="0" mesh="KB_26001__Side_Plate" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="KB_26007__Brace_Shaft" />
+      <geom pos="-0.22606 -0.406242 0.319222" quat="9.38184e-07 0.707108 9.38187e-07 -0.707105" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.647059 0.647059 0.647059 1" density="0" mesh="CIM_Motor" />
+      <geom pos="-0.239585 -0.406242 0.319222" quat="1.29867e-06 0.707106 0.707108 3.89602e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.65098 0.619608 0.588235 1" density="0" mesh="_10t_Steel_Spur_Gear__20_DP__12t_Center_Distance__8mm_Key_Bore___WCP_0899_" />
+      <geom pos="-0.228599 -0.525596 0.312683" quat="9.38184e-07 0.707108 9.38187e-07 -0.707105" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.254902 0.254902 0.254902 1" density="0" mesh="Robot_Radio__VH_109_" />
+      <geom pos="-0.230188 -0.549298 0.176464" quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.701961 0.701961 0.701961 1" density="0" mesh="_1_2__Hex_x_1_1_8__OD__Flanged_" />
+      <geom pos="-0.2286 -0.525596 0.417839" quat="0.499998 0.5 -0.500002 -0.5" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.215686 0.215686 0.215686 1" density="0" mesh="Robot_Signal_Light__RSL___Allen_Bradley_" />
+      <geom pos="0 -0.0821467 0.010509" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="KB_26007__Brace_Shaft" />
+      <geom pos="-0.230188 -0.594537 0.113538" quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.701961 0.701961 0.701961 1" density="0" mesh="_1_2__Hex_x_1_1_8__OD__Flanged_" />
+      <geom pos="-0.230188 -0.396085 0.259037" quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.701961 0.701961 0.701961 1" density="0" mesh="_1_2__Hex_x_1_1_8__OD__Flanged_" />
+      <geom pos="-0.230188 -0.433521 0.376564" quat="0.707105 0 0 0.707108" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.701961 0.701961 0.701961 1" density="0" mesh="_1_2__Hex_x_1_1_8__OD__Flanged_" />
+      <geom pos="-0.028575 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.901961 0.901961 0.901961 1" density="0" mesh="KB_26008__Hood" />
+      <geom pos="0.20066 -0.576883 0.874284" quat="0.382686 0.923879 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26019__Hood_Plate_Spacer" />
+      <geom pos="0.20066 -0.737921 0.789776" quat="0.21644 0.976296 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26019__Hood_Plate_Spacer" />
+      <geom pos="0.028575 -0.299211 -0.0515617" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.901961 0.901961 0.901961 1" density="0" mesh="KB_26008__Hood" />
+      <geom pos="0.20066 -0.299212 -0.051561" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26019__Hood_Plate_Spacer" />
+      <geom pos="0 -0.273362 0.650599" quat="0.707105 0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="KB_26007__Brace_Shaft" />
+      <geom pos="0 -0.236407 0.170669" quat="0.991445 0.130526 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="KB_26007__Brace_Shaft" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.8 0.8 0.8 1" density="0" mesh="KB_26005__Side_Hopper_Panel" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.8 0.8 0.8 1" density="0" mesh="KB_26006__Back_Hopper_Panel" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="KB_26003__Intake_Baseplate" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" density="0" mesh="KB_26003__Intake_Baseplate_c00" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" density="0" mesh="KB_26003__Intake_Baseplate_c01" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" density="0" mesh="KB_26003__Intake_Baseplate_c02" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" density="0" mesh="KB_26003__Intake_Baseplate_c03" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" density="0" mesh="KB_26003__Intake_Baseplate_c04" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" density="0" mesh="KB_26003__Intake_Baseplate_c05" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" density="0" mesh="KB_26003__Intake_Baseplate_c06" contype="2" conaffinity="1" group="3" rgba="1 0.45 0.2 0.35" />
+      <geom pos="0 -0.273599 -0.0244252" quat="0.994522 0.104529 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="KB_26017__Dead_Zone_Noodle" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.8 0.8 0.8 1" density="0" mesh="KB_26004__Bottom_Hopper_Panel" />
+      <geom pos="0.272412 -0.311765 -0.0675735" quat="0.945519 -0.325568 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="KB_26013__Intake_Guide" />
+      <geom pos="0 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="KB_26013__Intake_Guide" />
+      <geom pos="0.162194 -0.39389 -0.183254" quat="0.707106 1.05445e-06 0.574132 -0.412764" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="KB_26013__Intake_Guide" />
+      <geom pos="-0.45085 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.8 0.8 0.8 1" density="0" mesh="KB_26005__Side_Hopper_Panel" />
+      <geom pos="-0.061912 -0.299035 -0.052077" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.301961 0.301961 0.301961 1" density="0" mesh="KB_26009__Panel_Lock" />
+      <geom pos="0.192088 -0.299035 -0.052077" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.301961 0.301961 0.301961 1" density="0" mesh="KB_26009__Panel_Lock" />
+      <geom pos="0.065088 -0.299035 -0.052077" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.301961 0.301961 0.301961 1" density="0" mesh="KB_26009__Panel_Lock" />
+      <geom pos="-0.188912 -0.299035 -0.052077" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.301961 0.301961 0.301961 1" density="0" mesh="KB_26009__Panel_Lock" />
+      <geom pos="0.454972 -0.299212 -0.051562" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.647059 0.647059 0.647059 1" density="0" mesh="KB_26001__Side_Plate" />
+      <geom pos="0.226372 -0.406242 0.319222" quat="9.38184e-07 0.707108 -9.38187e-07 0.707105" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.647059 0.647059 0.647059 1" density="0" mesh="CIM_Motor" />
+      <geom pos="0.229991 -0.406242 0.319222" quat="-0.499999 0.499999 -0.500002 0.499999" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.811765 0.858824 0.898039 1" density="0" mesh="_8mm_to_1_2__Hex_Adapter__TTB_0044_" />
+      <geom pos="0.488961 -0.51567 -0.0539255" quat="-1.3268e-06 3.11196e-12 2.34641e-06 -1" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.4 0.388235 0.34902 1" density="0" mesh="KB_26010__Launcher_GearPulley" />
+      <geom pos="0.230499 -0.396085 0.259037" quat="9.38184e-07 0.707105 0.707108 9.38187e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.701961 0.701961 0.701961 1" density="0" mesh="_1_2__Hex_x_1_1_8__OD__Flanged_" />
+      <geom pos="0.230499 -0.433521 0.376564" quat="9.38184e-07 0.707105 0.707108 9.38187e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.701961 0.701961 0.701961 1" density="0" mesh="_1_2__Hex_x_1_1_8__OD__Flanged_" />
+      <geom pos="0.230499 -0.594537 0.113538" quat="9.38184e-07 0.707105 0.707108 9.38187e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.701961 0.701961 0.701961 1" density="0" mesh="_1_2__Hex_x_1_1_8__OD__Flanged_" />
+      <geom pos="0.230499 -0.549298 0.176464" quat="9.38184e-07 0.707105 0.707108 9.38187e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.701961 0.701961 0.701961 1" density="0" mesh="_1_2__Hex_x_1_1_8__OD__Flanged_" />
+      <geom pos="0.1016 -0.097424 0.088744" quat="1.32679e-06 0 0 -1" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.901961 0.901961 0.901961 1" density="0" mesh="Robot_Battery" />
+      <geom pos="0.0888999 -0.100878 0.0897599" quat="0.707105 0.707108 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.25098 0.25098 0.25098 1" density="0" mesh="Battery_Strap_V2" />
+      <geom pos="0.0507999 -0.110117 0.00517783" quat="1 0 0 -3.02913e-08" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.866667 0.909804 1 1" density="0" mesh="_3_375in_Churro" />
+      <geom pos="0.1524 -0.110117 0.00517783" quat="0.866025 0 0 0.500001" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.866667 0.909804 1 1" density="0" mesh="_3_375in_Churro" />
+      <geom pos="0.157387 -0.0858436 0.00517783" quat="-3.64291e-06 0 0 1" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.792157 0.819608 0.933333 1" density="0" mesh="battery" />
+      <geom pos="0.0698494 -0.014868 0.11516" quat="0.707105 0.707108 3.51412e-06 3.51411e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="AM14U3_Battery_Strap_Clamp" />
+      <geom pos="0.126999 -0.00851747 0.123161" quat="0.500001 0.499998 0.500004 -0.499998" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.756863 0.737255 1" density="0" mesh="_10_32x1500_shcs_HX_SHCS_0_19_32x1_375x1_C" />
+      <geom pos="0.0761993 -0.00851798 0.123161" quat="0.500001 0.499998 0.500004 -0.499998" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.756863 0.737255 1" density="0" mesh="_10_32x1500_shcs_HX_SHCS_0_19_32x1_375x1_C" />
+      <geom pos="0.0508002 -0.110118 0.0929348" quat="0.323691 0.628667 0.323694 -0.628668" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="FHTS_0_25_20_0_75_FHTS_0_25_20_G_0_75_C" />
+      <geom pos="0.0507999 -0.110118 0.00200276" quat="0.337985 -0.621103 -0.337979 -0.621102" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="FHTS_0_25_20_0_75_FHTS_0_25_20_G_0_75_C" />
+      <geom pos="0.1524 -0.110117 0.00200216" quat="0.337985 -0.621103 -0.337979 -0.621102" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="FHTS_0_25_20_0_75_FHTS_0_25_20_G_0_75_C" />
+      <geom pos="0.1524 -0.110118 0.0929342" quat="-0.323691 -0.628667 -0.323694 0.628668" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="FHTS_0_25_20_0_75_FHTS_0_25_20_G_0_75_C" />
+      <geom pos="0.0761998 -0.00851867 0.11516" quat="-0.677713 0.677711 -0.201758 0.201758" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="am_3876_1000long__192ID_Aluminum_Spacer" />
+      <geom pos="0.127 -0.00851815 0.11516" quat="-0.677713 0.677711 -0.201758 0.201758" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="am_3876_1000long__192ID_Aluminum_Spacer" />
+      <geom pos="-0.0127006 -0.00851919 0.0977607" quat="0.323691 0.628668 0.323695 -0.628667" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.756863 0.737255 1" density="0" mesh="_10_32x0500_shcs_HX_SHCS_0_19_32x1_375x1_C" />
+      <geom pos="0.2159 -0.00851655 0.0977602" quat="0.323691 0.628668 0.323695 -0.628667" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.756863 0.737255 1" density="0" mesh="_10_32x0500_shcs_HX_SHCS_0_19_32x1_375x1_C" />
+      <geom pos="0.0761994 0.0168822 -0.0028233" quat="0.337986 -0.621102 -0.33798 -0.621102" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.756863 0.737255 1" density="0" mesh="_10_32x0500_shcs_HX_SHCS_0_19_32x1_375x1_C" />
+      <geom pos="0.126999 0.0168827 -0.00282353" quat="0.337986 -0.621102 -0.33798 -0.621102" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.756863 0.737255 1" density="0" mesh="_10_32x0500_shcs_HX_SHCS_0_19_32x1_375x1_C" />
+      <geom pos="8.93512e-08 -0.0085191 0.0977608" quat="-0.323691 -0.628668 -0.323695 0.628667" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.756863 0.737255 1" density="0" mesh="_10_32x0500_shcs_HX_SHCS_0_19_32x1_375x1_C" />
+      <geom pos="0.2032 -0.00851685 0.0977604" quat="-0.323691 -0.628668 -0.323695 0.628667" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.756863 0.737255 1" density="0" mesh="_10_32x0500_shcs_HX_SHCS_0_19_32x1_375x1_C" />
+      <geom pos="0.0253995 0.0168818 -0.00282306" quat="-0.337986 0.621102 0.33798 0.621102" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.756863 0.737255 1" density="0" mesh="_10_32x0500_shcs_HX_SHCS_0_19_32x1_375x1_C" />
+      <geom pos="0.1778 0.0168829 -0.00282372" quat="-0.337986 0.621102 0.33798 0.621102" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776471 0.756863 0.737255 1" density="0" mesh="_10_32x0500_shcs_HX_SHCS_0_19_32x1_375x1_C" />
+      <geom pos="0.101602 -0.148396 0.112822" quat="-3.55191e-06 0.965926 2.6183e-06 0.258817" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.796078 0.823529 0.937255 1" density="0" mesh="_6_32_Nylock_Jam_Nut" />
+      <geom pos="0.101602 -0.148396 0.131922" quat="-3.55191e-06 0.965926 2.6183e-06 0.258817" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.796078 0.823529 0.937255 1" density="0" mesh="_6_32_Nylock_Jam_Nut" />
+      <geom pos="0.1778 0.0168821 0.00835168" quat="-0.959085 -4.37472e-06 -1.72393e-06 0.28312" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="_10_32_Nylock_Nut" />
+      <geom pos="0.127 0.0168818 0.00835172" quat="-0.959085 -4.37472e-06 -1.72393e-06 0.28312" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="_10_32_Nylock_Nut" />
+      <geom pos="0.0254004 0.016881 0.00835181" quat="-0.0280371 2.83346e-07 -4.69359e-06 0.999607" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="_10_32_Nylock_Nut" />
+      <geom pos="-0.0126994 -0.0085199 0.0865836" quat="-6.01154e-06 0.999997 0.00230941 -4.07076e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="_10_32_Nylock_Nut" />
+      <geom pos="0.127001 -0.00851886 0.0865835" quat="-6.01154e-06 0.999997 0.00230941 -4.07076e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="_10_32_Nylock_Nut" />
+      <geom pos="0.076201 -0.00851924 0.0865835" quat="-6.01154e-06 0.999997 0.00230941 -4.07076e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="_10_32_Nylock_Nut" />
+      <geom pos="0.215902 -0.0085182 0.0865834" quat="-6.01154e-06 0.999997 0.00230941 -4.07076e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="_10_32_Nylock_Nut" />
+      <geom pos="0.0762016 0.0168817 0.00835183" quat="0.959085 6.91799e-06 1.72981e-06 -0.28312" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="_10_32_Nylock_Nut" />
+      <geom pos="0.203202 -0.0085186 0.0865835" quat="-5.79717e-06 0.999997 0.00230941 3.19104e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="_10_32_Nylock_Nut" />
+      <geom pos="1.78132e-06 -0.00852011 0.0865834" quat="-5.79717e-06 0.999997 0.00230941 3.19104e-07" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="_10_32_Nylock_Nut" />
+      <geom pos="0.101603 -0.129995 0.112871" quat="0.138086 -0.138089 0.693487 0.693498" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.752941 0.752941 0.752941 1" density="0" mesh="_6_32_x_0750_HHCS_93075A151_1" />
+      <geom pos="0.101603 -0.129996 0.131921" quat="0.138086 -0.138089 0.693487 0.693498" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.752941 0.752941 0.752941 1" density="0" mesh="_6_32_x_0750_HHCS_93075A151_1" />
+      <geom pos="0.101603 -0.162948 0.140421" quat="1.3214e-06 -0.707107 -9.2773e-06 0.707107" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0 0 1" density="0" mesh="Anderson_SB50" />
+      <geom pos="0.101603 -0.129995 0.112871" quat="0.138085 -0.13809 0.693488 0.693497" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.752941 0.752941 0.752941 1" density="0" mesh="_6_32_x_0750_HHCS_93075A151" />
+      <geom pos="0.101603 -0.129996 0.131921" quat="0.138085 -0.13809 0.693488 0.693497" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.752941 0.752941 0.752941 1" density="0" mesh="_6_32_x_0750_HHCS_93075A151" />
+      <geom pos="-0.0190501 0.00418229 0.0929352" quat="0.707109 -0.707105 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="AM14U3_BR19_Battery_C_Plate" />
+      <geom pos="0.1905 0.0295828 0.00517841" quat="9.38189e-07 -9.38183e-07 -0.707105 -0.707109" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="AM14U3_Battery_Floor_Plate" />
+      <geom pos="0 -0.299212 -0.055499" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.0862745 0.317647 0.690196 1" density="0" mesh="Front_Bumper" />
+      <geom pos="0 -0.299212 -0.055499" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.0862745 0.317647 0.690196 1" density="0" mesh="Right_Bumper" />
+      <geom pos="0 -0.299212 -0.055499" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.0862745 0.317647 0.690196 1" density="0" mesh="Left_Bumper" />
+      <geom pos="-0.326847 -0.523166 0.0315936" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="_375_16_x_4_25_Hex_Bolt_HFBOLT_0_375_16x2_5x1_C" />
+      <geom pos="0.14605 -0.634755 0.0083526" quat="1.75887e-12 -1.32679e-06 -1 1.32679e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="am_3920_AM14U_Family_End_Plate_Frame_Opening" />
+      <geom pos="0.69215 -0.634756 0.0083526" quat="1.75887e-12 -1.32679e-06 -1 1.32679e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="am_3920_AM14U_Family_End_Plate_Frame_Opening" />
+      <geom pos="-0.292244 -0.300617 0.0298147" quat="0.501995 -0.498 -0.50199 0.497999" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.113725 0.113725 0.113725 1" density="0" mesh="am_2571_655_5M_15_Timing_Belt" />
+      <geom pos="-0.326845 -0.0780687 0.0315923" quat="1.25199e-06 1 -3.14873e-06 5.95055e-11" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="_375_16_x_4_25_Hex_Bolt_HFBOLT_0_375_16x2_5x1_C" />
+      <geom pos="-0.228346 -0.523166 0.0315936" quat="0.683011 -0.183013 -0.183012 -0.683014" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="_375_16_Lock_Nut_91831A127_1" />
+      <geom pos="-0.228346 -0.523166 0.0315936" quat="0.683011 -0.183013 -0.183012 -0.683014" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="_375_16_Lock_Nut_91831A127" />
+      <geom pos="-0.228344 -0.0780704 0.0315937" quat="0.683011 0.183014 0.183013 -0.683014" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="_375_16_Lock_Nut_91831A127" />
+      <geom pos="-0.228344 -0.0780704 0.0315937" quat="0.683011 0.183014 0.183013 -0.683014" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="_375_16_Lock_Nut_91831A127_1" />
+      <geom pos="-0.24269 -0.523166 0.0315936" quat="0.497997 -0.501993 -0.498001 0.501993" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.113725 0.113725 0.113725 1" density="0" mesh="am_2571_655_5M_15_Timing_Belt" />
+      <geom pos="0.326847 -0.523164 0.0315957" quat="3.67315e-06 -1.85128e-06 1 -7.48009e-08" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="_375_16_x_4_25_Hex_Bolt_HFBOLT_0_375_16x2_5x1_C" />
+      <geom pos="0.228346 -0.523164 0.031595" quat="-0.683013 0.183016 -0.183009 -0.683012" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="_375_16_Lock_Nut_91831A127_1" />
+      <geom pos="0.228346 -0.523164 0.031595" quat="-0.683013 0.183016 -0.183009 -0.683012" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="_375_16_Lock_Nut_91831A127" />
+      <geom pos="0.25769 -0.523164 0.0315953" quat="-0.497995 0.501996 0.498002 -0.50199" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.113725 0.113725 0.113725 1" density="0" mesh="am_2571_655_5M_15_Timing_Belt" />
+      <geom pos="0.307245 -0.300616 0.0298179" quat="-0.50199 0.498002 0.501997 -0.497996" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.113725 0.113725 0.113725 1" density="0" mesh="am_2571_655_5M_15_Timing_Belt" />
+      <geom pos="0.326846 -0.0780683 0.0315962" quat="6.92724e-07 4.82213e-06 -2.2614e-06 -1" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0.94902 0.909804 1" density="0" mesh="_375_16_x_4_25_Hex_Bolt_HFBOLT_0_375_16x2_5x1_C" />
+      <geom pos="0.228345 -0.0780685 0.0315952" quat="-0.683013 -0.183008 0.183015 -0.683013" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="_375_16_Lock_Nut_91831A127" />
+      <geom pos="0.228345 -0.0780685 0.0315952" quat="-0.683013 -0.183008 0.183015 -0.683013" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.956863 0.956863 0.956863 1" density="0" mesh="_375_16_Lock_Nut_91831A127_1" />
+      <body name="kb_26002__roller_shaft_3" pos="-0.2794 -0.549298 0.176464" quat="0.707105 -0.707108 0 0">
+        <inertial pos="0.29754 1.44201e-07 1.16078e-07" quat="-7.58325e-07 0.707107 -1.1224e-07 0.707107" mass="0.964085" diaginertia="0.0235663 0.0235663 8.66142e-05" />
+        <joint name="kicker_joint" axis="-1 0 0" />
+        <geom pos="0.27305 0.134309 -0.428126" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.701961 0.701961 0.701961 1" density="0" mesh="KB_26002__Roller_Shaft" />
+        <geom pos="0.275113 0.250086 -0.228026" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.8 0.8 0.8 1" density="0" mesh="KB_26016__Transition_Pulley" />
+        <geom pos="0.63246 -0.0968719 0.310599" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26020__1_4__Long_Hex_Spacer" />
+        <geom pos="0.55626 -0.0968719 0.310599" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.37846 -0.0968719 0.310599" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.46736 -0.0968719 0.310599" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.64516 -0.0968719 0.310599" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.23495 0 0" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029" />
+        <geom pos="0.23495 0 0" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029_1" />
+        <geom pos="0.10414 0.0968739 0.310599" quat="1.76037e-12 1.32679e-06 1 -1.32679e-06" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26018__Intake_Shaft_Small_Spacer" />
+        <geom pos="0.14605 0 0" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029" />
+        <geom pos="0.14605 0 0" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029_1" />
+        <geom pos="0.28956 -0.0968719 0.310599" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.19431 0.0968727 -0.310599" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26020__1_4__Long_Hex_Spacer" />
+        <geom pos="0.32385 0 0" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029" />
+        <geom pos="0.32385 0 0" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029_1" />
+        <geom pos="0.16764 0.0968739 0.310599" quat="1.76035e-12 1.32679e-06 1 -1.32679e-06" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26018__Intake_Shaft_Small_Spacer" />
+        <geom pos="0.27305 1.24427e-07 0" quat="-0.500001 0.499999 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.392157 0.392157 0.392157 1" density="0" mesh="Core" />
+        <geom pos="0.27305 1.24427e-07 0" quat="-0.500001 0.499999 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.6 0.6 0.6 1" density="0" mesh="Flap" />
+        <geom pos="0.29845 5.70254e-08 0" quat="-0.500001 0.499999 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.392157 0.392157 0.392157 1" density="0" mesh="Core" />
+        <geom pos="0.29845 5.70254e-08 0" quat="-0.500001 0.499999 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.6 0.6 0.6 1" density="0" mesh="Flap" />
+        <geom pos="0.26035 1.96975e-07 0" quat="-0.500001 0.499999 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.392157 0.392157 0.392157 1" density="0" mesh="Core" />
+        <geom pos="0.26035 1.96975e-07 0" quat="-0.500001 0.499999 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.6 0.6 0.6 1" density="0" mesh="Flap" />
+        <geom pos="0.28575 1.03675e-07 0" quat="-0.500001 0.499999 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.392157 0.392157 0.392157 1" density="0" mesh="Core" />
+        <geom pos="0.28575 1.03675e-07 0" quat="-0.500001 0.499999 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.6 0.6 0.6 1" density="0" mesh="Flap" />
+        <geom pos="0.41275 0 0" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029" />
+        <geom pos="0.41275 0 0" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029_1" />
+        <body name="wcp_1444_rev1_4" pos="0.0269875 0 0" quat="9.38184e-07 0.707108 9.38187e-07 -0.707105">
+          <inertial pos="-7.77114e-07 6.74708e-08 -0.0106306" quat="0.0001358 0.707116 0.000292515 0.707097" mass="0.0273223" diaginertia="4.89927e-06 3.59836e-06 3.59507e-06" />
+          <joint name="intake1_joint" />
+          <geom pos="0 0 -0.0111125" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1" />
+          <geom pos="0 0 -0.0111125" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_2" />
+          <geom pos="0 0 -0.0111125" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_7" />
+          <geom pos="0 0 -0.0111125" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_4" />
+          <geom pos="0 0 -0.0111125" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_5" />
+          <geom pos="0 0 -0.0111125" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_3" />
+          <geom pos="0 0 -0.0111125" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_8" />
+          <geom pos="0 0 -0.0111125" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_1" />
+          <geom pos="0 0 -0.0111125" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_6" />
+        </body>
+      </body>
+      <body name="kb_26002__roller_shaft" pos="-0.2794 -0.594537 0.113538" quat="0.707105 -0.707108 0 0">
+        <inertial pos="0.272041 2.72266e-07 1.18116e-07" quat="0.500033 0.499967 0.500033 0.499967" mass="0.897642" diaginertia="0.0211726 0.0211726 6.46491e-05" />
+        <joint name="shooter_joint_2" axis="-1 0 0" />
+        <geom pos="0.27305 0.134309 -0.428126" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.701961 0.701961 0.701961 1" density="0" mesh="KB_26002__Roller_Shaft" />
+        <geom pos="0.63246 -0.0968735 0.310599" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26020__1_4__Long_Hex_Spacer" />
+        <geom pos="0.55626 -0.0968735 0.310599" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.46736 -0.0968735 0.310599" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.37846 -0.0968735 0.310599" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.64516 -0.0968735 0.310599" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.14605 0 0" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029" />
+        <geom pos="0.14605 0 0" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029_1" />
+        <geom pos="0.28956 -0.0968735 0.310599" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.19431 0.0968727 -0.310599" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26020__1_4__Long_Hex_Spacer" />
+        <geom pos="0.23495 0 0" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029" />
+        <geom pos="0.23495 0 0" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029_1" />
+        <geom pos="0.41275 0 0" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029" />
+        <geom pos="0.41275 0 0" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029_1" />
+        <geom pos="0.32385 0 0" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029" />
+        <geom pos="0.32385 0 0" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029_1" />
+        <geom pos="0.0381 2.9488e-08 4.08185e-08" quat="9.38184e-07 0.707108 9.38187e-07 -0.707105" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1" />
+        <geom pos="0.0381 2.9488e-08 4.08185e-08" quat="9.38184e-07 0.707108 9.38187e-07 -0.707105" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_2" />
+        <geom pos="0.0381 2.9488e-08 4.08185e-08" quat="9.38184e-07 0.707108 9.38187e-07 -0.707105" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_6" />
+        <geom pos="0.0381 2.9488e-08 4.08185e-08" quat="9.38184e-07 0.707108 9.38187e-07 -0.707105" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_4" />
+        <geom pos="0.0381 2.9488e-08 4.08185e-08" quat="9.38184e-07 0.707108 9.38187e-07 -0.707105" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_7" />
+        <geom pos="0.0381 2.9488e-08 4.08185e-08" quat="9.38184e-07 0.707108 9.38187e-07 -0.707105" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_5" />
+        <geom pos="0.0381 2.9488e-08 4.08185e-08" quat="9.38184e-07 0.707108 9.38187e-07 -0.707105" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_3" />
+        <geom pos="0.0381 2.9488e-08 4.08185e-08" quat="9.38184e-07 0.707108 9.38187e-07 -0.707105" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_8" />
+        <geom pos="0.0381 2.9488e-08 4.08185e-08" quat="9.38184e-07 0.707108 9.38187e-07 -0.707105" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.298039 0.298039 0.298039 1" density="0" mesh="WCP_1444_Rev1_1" />
+      </body>
+      <body name="kb_26002__roller_shaft_2" pos="-0.2794 -0.396085 0.259037" quat="0.707105 -0.707108 0 0">
+        <inertial pos="0.268221 -4.07225e-07 6.62661e-08" quat="0.499922 0.500078 0.499922 0.500078" mass="0.935663" diaginertia="0.0220522 0.0220522 0.000137769" />
+        <joint name="shooter_joint_1" axis="-1 0 0" />
+        <geom pos="0.27305 0.134309 -0.428126" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.701961 0.701961 0.701961 1" density="0" mesh="KB_26002__Roller_Shaft" />
+        <geom pos="0.63246 -0.0968735 0.310599" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26020__1_4__Long_Hex_Spacer" />
+        <geom pos="0.18034 0.0968713 0.310599" quat="1.76062e-12 -1.32679e-06 1 1.32679e-06" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.0914397 0.0968713 0.310599" quat="1.76062e-12 -1.32679e-06 1 1.32679e-06" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.00253974 0.0968713 0.310599" quat="1.76062e-12 -1.32679e-06 1 1.32679e-06" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.26924 0.0968725 0.310599" quat="1.76015e-12 -1.32679e-06 -1 -1.32679e-06" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.23495 6.74012e-07 1.78807e-12" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029" />
+        <geom pos="0.23495 6.74012e-07 1.78807e-12" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029_1" />
+        <geom pos="0.10414 -0.0968724 -0.310599" quat="1.32679e-06 0 0 -1" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26018__Intake_Shaft_Small_Spacer" />
+        <geom pos="0.14605 9.09916e-07 2.41391e-12" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029" />
+        <geom pos="0.14605 9.09916e-07 2.41391e-12" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029_1" />
+        <geom pos="-0.0863592 0.310601 -0.0968716" quat="9.38184e-07 -9.38187e-07 -0.707108 0.707105" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26011__Intake_Shaft_Long_Spacer" />
+        <geom pos="0.194311 0.310599 0.0968735" quat="-0.707105 -0.707108 0 1.87637e-06" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26020__1_4__Long_Hex_Spacer" />
+        <geom pos="0.32385 4.38108e-07 1.16218e-12" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029" />
+        <geom pos="0.32385 4.38108e-07 1.16218e-12" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029_1" />
+        <geom pos="0.16764 -0.0968727 -0.310599" quat="1.32679e-06 0 0 -1" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.980392 0.796078 0.262745 1" density="0" mesh="KB_26018__Intake_Shaft_Small_Spacer" />
+        <geom pos="0.27305 3.4348e-07 1.16205e-12" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.392157 0.392157 0.392157 1" density="0" mesh="Core" />
+        <geom pos="0.27305 3.4348e-07 1.16205e-12" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.6 0.6 0.6 1" density="0" mesh="Flap" />
+        <geom pos="0.29845 4.10882e-07 1.16213e-12" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.392157 0.392157 0.392157 1" density="0" mesh="Core" />
+        <geom pos="0.29845 4.10882e-07 1.16213e-12" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.6 0.6 0.6 1" density="0" mesh="Flap" />
+        <geom pos="0.26035 4.49729e-07 1.16168e-12" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.392157 0.392157 0.392157 1" density="0" mesh="Core" />
+        <geom pos="0.26035 4.49729e-07 1.16168e-12" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.6 0.6 0.6 1" density="0" mesh="Flap" />
+        <geom pos="0.28575 4.23831e-07 1.16192e-12" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.392157 0.392157 0.392157 1" density="0" mesh="Core" />
+        <geom pos="0.28575 4.23831e-07 1.16192e-12" quat="-0.499999 0.500001 -0.500001 -0.499999" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.6 0.6 0.6 1" density="0" mesh="Flap" />
+        <geom pos="0.41275 2.02204e-07 0" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029" />
+        <geom pos="0.41275 2.02204e-07 0" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.91 0.91 0.91 1" density="0" mesh="REV_21_2029_1" />
+        <geom pos="0.0428371 0 -2.32316e-08" quat="0.707105 0 0.707108 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.301961 0.301961 0.301961 1" density="0" mesh="WCP_1439_Rev2" />
+      </body>
+      <body name="kb_26002__roller_shaft_1" pos="-0.2794 -0.433521 0.376564" quat="0.707105 -0.707108 0 0">
+        <inertial pos="0.295997 2.92915e-07 3.25494e-07" quat="0.0699828 0.703633 0.0699854 0.703637" mass="1.17847" diaginertia="0.0207031 0.020703 0.000691684" />
+        <joint name="shooter_joint" axis="-1 0 0" />
+        <geom pos="0.27305 0.134309 -0.428126" quat="1 0 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.701961 0.701961 0.701961 1" density="0" mesh="KB_26002__Roller_Shaft" />
+        <geom pos="0.264749 0 0" quat="1.32679e-06 -1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.494118 0.494118 0.494118 1" density="0" mesh="_4__OD_1_2__Hex_ID_Stealth_Wheel_40A__am_2647_" />
+        <geom pos="0.294051 -3.04523e-08 0" quat="-1.32679e-06 -3.51926e-12 0 -1" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.494118 0.494118 0.494118 1" density="0" mesh="_4__OD_1_2__Hex_ID_Stealth_Wheel_40A__am_2647_" />
+        <geom pos="0.502283 -0.428128 -0.134307" quat="0.707105 -0.707108 1.87638e-06 -1.87637e-06" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.498039 0.498039 0.498039 1" density="0" mesh="KB_26012__Launcher_Flywheel" />
+        <geom pos="0.768557 0.109431 0.373147" quat="1.76346e-12 -1.32679e-06 1 -1.32679e-06" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.4 0.388235 0.34902 1" density="0" mesh="KB_26010__Launcher_GearPulley" />
+      </body>
+      <body name="105t_htd_belt" pos="0.233839 -0.406242 0.319222" quat="-3.67321e-06 1 -8.61521e-12 6.22571e-12">
+        <inertial pos="0.0075 0.0782971 0.0781341" quat="0.383166 0.92368 0 0" mass="0.0543284" diaginertia="0.00031436 0.000297671 1.87262e-05" />
+        <joint name="intake_joint" axis="-1 0 0" />
+        <geom pos="-0.23888 -0.10703 0.370784" quat="1.32679e-06 1 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.4 0.4 0.4 1" density="0" mesh="_105T_HTD_Belt" />
+      </body>
+      <body name="wheel_left_front" pos="0.2751065509 -0.5231664094 0.03159334544">
+        <inertial pos="0 0 0" mass="0.1959115453" fullinertia="0.0005687821008 0.0003043048721 0.0003043048721 -1.018251879e-09 -5.881216828e-10 2.264300831e-15" />
+        <joint name="left_joint" type="hinge" axis="1 -3.850055009e-06 -2.223713874e-06" pos="0 0 0" />
+        <geom pos="4.490766798e-07 4.094086478e-07 2.545604027e-07" quat="1.23859e-06 4.75698e-07 0.358532 0.933518" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_6_wheel_Rev_4" />
+        <geom pos="0.01270044908 4.094086478e-07 2.545604027e-07" quat="0.253518 0.660097 -0.253522 -0.660097" type="mesh" contype="2" conaffinity="1" group="1" rgba="1 1 1 1" density="0" mesh="_6_wheel_tread_II_80A" />
+      </body>
+      <body name="wheel_left_middle" pos="0.2749684491 -0.3006180623 0.02980968989">
+        <inertial pos="0 0 0" mass="0.1959115453" fullinertia="0.0005687819956 0.0003043048195 0.0003043048195 -2.353801534e-10 -6.249928225e-10 5.562328991e-16" />
+        <joint name="wheel_left_middle" type="hinge" axis="1 -8.899828591e-07 -2.36312574e-06" pos="0 0 0" />
+        <geom pos="-4.490759977e-07 6.227784388e-08 -4.898880776e-07" quat="0.06017 0.998188 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_6_wheel_Rev_4" />
+        <geom pos="-0.01270044908 6.227784388e-08 -4.898880776e-07" quat="0.0425453 0.705826 0.0425505 0.705826" type="mesh" contype="2" conaffinity="1" group="1" rgba="1 1 1 1" density="0" mesh="_6_wheel_tread_II_80A" />
+      </body>
+      <body name="wheel_left_back" pos="0.2740034491 -0.07807113355 0.03159356788">
+        <inertial pos="0 0 0" mass="0.1959115453" fullinertia="0.0005687811943 0.0003043047927 0.0003043047926 2.497085815e-09 -1.55099494e-10 -1.464390562e-15" />
+        <joint name="wheel_left_back" type="hinge" axis="1 9.441620498e-06 -5.864398223e-07" pos="0 0 0" />
+        <geom pos="-0.01270044907 5.335482045e-07 3.212250214e-08" quat="0.415082 -0.572456 0.415086 -0.572456" type="mesh" contype="2" conaffinity="1" group="1" rgba="1 1 1 1" density="0" mesh="_6_wheel_tread_II_80A" />
+        <geom pos="-4.490731525e-07 5.335482045e-07 3.212250214e-08" quat="0.587019 -0.809573 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_6_wheel_Rev_4" />
+      </body>
+      <body name="wheel_right_front" pos="-0.2751065509 -0.523165641 0.0315939656">
+        <inertial pos="0 0 0" mass="0.1959115453" fullinertia="0.0005687816846 0.000304304664 0.000304304664 -6.407673833e-10 -1.882457984e-10 4.560765521e-16" />
+        <joint name="right_joint" type="hinge" axis="1 -2.422771483e-06 -7.117661791e-07" pos="0 0 0" />
+        <geom pos="-4.490750173e-07 -3.590195532e-07 -3.655975967e-07" quat="0.499171 0.866504 0 0" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_6_wheel_Rev_4" />
+        <geom pos="-0.01270044908 -3.590195532e-07 -3.655975967e-07" quat="0.352965 0.612711 0.352969 0.612711" type="mesh" contype="2" conaffinity="1" group="1" rgba="1 1 1 1" density="0" mesh="_6_wheel_tread_II_80A" />
+      </body>
+      <body name="wheel_right_middle" pos="-0.2749684491 -0.3006181555 0.02980870449">
+        <inertial pos="0 0 0" mass="0.1959115453" fullinertia="0.0005687814801 0.0003043051748 0.0003043051748 5.111902316e-10 -3.379944311e-09 -6.532889639e-15" />
+        <joint name="wheel_right_middle" type="hinge" axis="0.9999999999 1.932839431e-06 -1.277976228e-05" pos="0 0 0" />
+        <geom pos="0.01270044907 1.555040061e-07 4.955079231e-07" quat="0.0425453 -0.705826 -0.0425505 0.705826" type="mesh" contype="2" conaffinity="1" group="1" rgba="1 1 1 1" density="0" mesh="_6_wheel_tread_II_80A" />
+        <geom pos="4.49073416e-07 1.555040061e-07 4.955079231e-07" quat="1.32439e-06 -7.98328e-08 -0.0601696 0.998188" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_6_wheel_Rev_4" />
+      </body>
+      <body name="wheel_right_back" pos="-0.2740034491 -0.07807065792 0.03159308864">
+        <inertial pos="0 0 0" mass="0.1959115453" fullinertia="0.000568781542 0.0003043052643 0.0003043052643 1.10584555e-09 -3.414943462e-09 -1.427878546e-14" />
+        <joint name="wheel_right_back" type="hinge" axis="0.9999999999 4.181265553e-06 -1.291209741e-05" pos="0 0 0" />
+        <geom pos="0.01270044907 5.792210343e-08 5.113600987e-07" quat="0.109526 -0.698572 -0.109531 0.698572" type="mesh" contype="2" conaffinity="1" group="1" rgba="1 1 1 1" density="0" mesh="_6_wheel_tread_II_80A" />
+        <geom pos="4.490735512e-07 5.792210343e-08 5.113600987e-07" quat="1.31078e-06 -2.05517e-07 -0.154897 0.987931" type="mesh" contype="2" conaffinity="1" group="1" rgba="0.501961 0.501961 0.501961 1" density="0" mesh="_6_wheel_Rev_4" />
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="kicker_joint" joint="kicker_joint" gear="1" />
+    <motor name="shooter_joint" joint="shooter_joint" gear="1" />
+    <motor name="left_joint" joint="left_joint" gear="1" />
+    <motor name="right_joint" joint="right_joint" gear="1" />
+  </actuator>
+  <equality>
+    <joint name="shooter_joint_2_follows_kicker_joint" joint1="shooter_joint_2" joint2="kicker_joint" polycoef="0 1 0 0 0" solref="0.02 1" solimp="0.9 0.95 0.001" />
+    <joint name="shooter_joint_1_follows_shooter_joint" joint1="shooter_joint_1" joint2="shooter_joint" polycoef="0 1 0 0 0" solref="0.02 1" solimp="0.9 0.95 0.001" />
+    <joint name="wheel_left_middle_follows_left_joint" joint1="wheel_left_middle" joint2="left_joint" polycoef="0 1 0 0 0" solref="0.02 1" solimp="0.9 0.95 0.001" />
+    <joint name="wheel_left_back_follows_left_joint" joint1="wheel_left_back" joint2="left_joint" polycoef="0 1 0 0 0" solref="0.02 1" solimp="0.9 0.95 0.001" />
+    <joint name="wheel_right_middle_follows_right_joint" joint1="wheel_right_middle" joint2="right_joint" polycoef="0 1 0 0 0" solref="0.02 1" solimp="0.9 0.95 0.001" />
+    <joint name="wheel_right_back_follows_right_joint" joint1="wheel_right_back" joint2="right_joint" polycoef="0 1 0 0 0" solref="0.02 1" solimp="0.9 0.95 0.001" />
+  </equality>
+</mujoco>

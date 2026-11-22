@@ -4,10 +4,10 @@ import com.ctre.phoenix6.configs.Slot0Configs;
 
 public class ShooterConstants {
      
-    public static final double SHOOTER_FORWARD_SPEED = -1;
-    public static final double SHOOTER_REVERSE_SPEED = 1;
+    public static final double SHOOTER_FORWARD_SPEED = -.9;
+    public static final double SHOOTER_REVERSE_SPEED = .9;
 
-    public static final double GEAR_RATIO_SHOOTER = 1;
+    public static final double GEAR_RATIO_SHOOTER = 2;
 
         public static Slot0Configs getSlot0ConfigsShooter() {
         var slot0 = new Slot0Configs();

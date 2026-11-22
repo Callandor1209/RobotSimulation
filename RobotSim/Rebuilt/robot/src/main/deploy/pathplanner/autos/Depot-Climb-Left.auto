@@ -1,0 +1,25 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Depot-Climb-1-2"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Depot-Climb-2-3"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "Autos we don't use",
+  "choreoAuto": false
+}

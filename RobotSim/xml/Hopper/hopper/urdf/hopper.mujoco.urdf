@@ -1,0 +1,2443 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="hopper">
+    <mujoco><compiler discardvisual="false" strippath="false" /></mujoco><link name="0_541__id_custom_spacer__0_75__od_0_25__l_">
+        <inertial>
+            <mass value="3.8227e-05" />
+            <origin xyz="-2.42646e-19 1.79056e-19 0.003175" rpy="0 -0 0" />
+            <inertia ixx="1.45558e-09" ixy="0" ixz="0" iyy="1.45558e-09" iyz="0" izz="2.65426e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="0_541__id_custom_spacer__0_75__od_0_25__l__1">
+        <inertial>
+            <mass value="3.8227e-05" />
+            <origin xyz="-2.42646e-19 1.79056e-19 0.003175" rpy="0 -0 0" />
+            <inertia ixx="1.45558e-09" ixy="0" ixz="0" iyy="1.45558e-09" iyz="0" izz="2.65426e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="0_541__id_custom_spacer__0_75__od_0_25__l__10">
+        <inertial>
+            <mass value="3.8227e-05" />
+            <origin xyz="-2.42646e-19 1.79056e-19 0.003175" rpy="0 -0 0" />
+            <inertia ixx="1.45558e-09" ixy="0" ixz="0" iyy="1.45558e-09" iyz="0" izz="2.65426e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="0_541__id_custom_spacer__0_75__od_0_25__l__11">
+        <inertial>
+            <mass value="3.8227e-05" />
+            <origin xyz="-2.42646e-19 1.79056e-19 0.003175" rpy="0 -0 0" />
+            <inertia ixx="1.45558e-09" ixy="0" ixz="0" iyy="1.45558e-09" iyz="0" izz="2.65426e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="0_541__id_custom_spacer__0_75__od_0_25__l__12">
+        <inertial>
+            <mass value="3.8227e-05" />
+            <origin xyz="-2.42646e-19 1.79056e-19 0.003175" rpy="0 -0 0" />
+            <inertia ixx="1.45558e-09" ixy="0" ixz="0" iyy="1.45558e-09" iyz="0" izz="2.65426e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="0_541__id_custom_spacer__0_75__od_0_25__l__13">
+        <inertial>
+            <mass value="3.8227e-05" />
+            <origin xyz="-2.42646e-19 1.79056e-19 0.003175" rpy="0 -0 0" />
+            <inertia ixx="1.45558e-09" ixy="0" ixz="0" iyy="1.45558e-09" iyz="0" izz="2.65426e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="0_541__id_custom_spacer__0_75__od_0_25__l__2">
+        <inertial>
+            <mass value="3.8227e-05" />
+            <origin xyz="-2.42646e-19 1.79056e-19 0.003175" rpy="0 -0 0" />
+            <inertia ixx="1.45558e-09" ixy="0" ixz="0" iyy="1.45558e-09" iyz="0" izz="2.65426e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="0_541__id_custom_spacer__0_75__od_0_25__l__3">
+        <inertial>
+            <mass value="3.8227e-05" />
+            <origin xyz="-2.42646e-19 1.79056e-19 0.003175" rpy="0 -0 0" />
+            <inertia ixx="1.45558e-09" ixy="0" ixz="0" iyy="1.45558e-09" iyz="0" izz="2.65426e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="0_541__id_custom_spacer__0_75__od_0_25__l__4">
+        <inertial>
+            <mass value="3.8227e-05" />
+            <origin xyz="-2.42646e-19 1.79056e-19 0.003175" rpy="0 -0 0" />
+            <inertia ixx="1.45558e-09" ixy="0" ixz="0" iyy="1.45558e-09" iyz="0" izz="2.65426e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="0_541__id_custom_spacer__0_75__od_0_25__l__5">
+        <inertial>
+            <mass value="3.8227e-05" />
+            <origin xyz="-2.42646e-19 1.79056e-19 0.003175" rpy="0 -0 0" />
+            <inertia ixx="1.45558e-09" ixy="0" ixz="0" iyy="1.45558e-09" iyz="0" izz="2.65426e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="0_541__id_custom_spacer__0_75__od_0_25__l__6">
+        <inertial>
+            <mass value="3.8227e-05" />
+            <origin xyz="-2.42646e-19 1.79056e-19 0.003175" rpy="0 -0 0" />
+            <inertia ixx="1.45558e-09" ixy="0" ixz="0" iyy="1.45558e-09" iyz="0" izz="2.65426e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="0_541__id_custom_spacer__0_75__od_0_25__l__7">
+        <inertial>
+            <mass value="3.8227e-05" />
+            <origin xyz="-2.42646e-19 1.79056e-19 0.003175" rpy="0 -0 0" />
+            <inertia ixx="1.45558e-09" ixy="0" ixz="0" iyy="1.45558e-09" iyz="0" izz="2.65426e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="0_541__id_custom_spacer__0_75__od_0_25__l__8">
+        <inertial>
+            <mass value="3.8227e-05" />
+            <origin xyz="-2.42646e-19 1.79056e-19 0.003175" rpy="0 -0 0" />
+            <inertia ixx="1.45558e-09" ixy="0" ixz="0" iyy="1.45558e-09" iyz="0" izz="2.65426e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="0_541__id_custom_spacer__0_75__od_0_25__l__9">
+        <inertial>
+            <mass value="3.8227e-05" />
+            <origin xyz="-2.42646e-19 1.79056e-19 0.003175" rpy="0 -0 0" />
+            <inertia ixx="1.45558e-09" ixy="0" ixz="0" iyy="1.45558e-09" iyz="0" izz="2.65426e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_0_541__ID_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged_">
+        <inertial>
+            <mass value="0.0226796" />
+            <origin xyz="-4.54853e-19 -1.03597e-34 -0.00223123" rpy="0 -0 0" />
+            <inertia ixx="1.59767e-06" ixy="0" ixz="0" iyy="1.59767e-06" iyz="0" izz="2.95736e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+                <color rgba="0.776471 0.776471 0.776471 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__1">
+        <inertial>
+            <mass value="0.0226796" />
+            <origin xyz="-4.54853e-19 -1.03597e-34 -0.00223123" rpy="0 -0 0" />
+            <inertia ixx="1.59767e-06" ixy="0" ixz="0" iyy="1.59767e-06" iyz="0" izz="2.95736e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+                <color rgba="0.776471 0.776471 0.776471 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__10">
+        <inertial>
+            <mass value="0.0226796" />
+            <origin xyz="-4.54853e-19 -1.03597e-34 -0.00223123" rpy="0 -0 0" />
+            <inertia ixx="1.59767e-06" ixy="0" ixz="0" iyy="1.59767e-06" iyz="0" izz="2.95736e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+                <color rgba="0.776471 0.776471 0.776471 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__11">
+        <inertial>
+            <mass value="0.0226796" />
+            <origin xyz="-4.54853e-19 -1.03597e-34 -0.00223123" rpy="0 -0 0" />
+            <inertia ixx="1.59767e-06" ixy="0" ixz="0" iyy="1.59767e-06" iyz="0" izz="2.95736e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+                <color rgba="0.776471 0.776471 0.776471 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__12">
+        <inertial>
+            <mass value="0.0226796" />
+            <origin xyz="-4.54853e-19 -1.03597e-34 -0.00223123" rpy="0 -0 0" />
+            <inertia ixx="1.59767e-06" ixy="0" ixz="0" iyy="1.59767e-06" iyz="0" izz="2.95736e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+                <color rgba="0.776471 0.776471 0.776471 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__13">
+        <inertial>
+            <mass value="0.0226796" />
+            <origin xyz="-4.54853e-19 -1.03597e-34 -0.00223123" rpy="0 -0 0" />
+            <inertia ixx="1.59767e-06" ixy="0" ixz="0" iyy="1.59767e-06" iyz="0" izz="2.95736e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+                <color rgba="0.776471 0.776471 0.776471 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__2">
+        <inertial>
+            <mass value="0.0226796" />
+            <origin xyz="-4.54853e-19 -1.03597e-34 -0.00223123" rpy="0 -0 0" />
+            <inertia ixx="1.59767e-06" ixy="0" ixz="0" iyy="1.59767e-06" iyz="0" izz="2.95736e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+                <color rgba="0.776471 0.776471 0.776471 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__3">
+        <inertial>
+            <mass value="0.0226796" />
+            <origin xyz="-4.54853e-19 -1.03597e-34 -0.00223123" rpy="0 -0 0" />
+            <inertia ixx="1.59767e-06" ixy="0" ixz="0" iyy="1.59767e-06" iyz="0" izz="2.95736e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+                <color rgba="0.776471 0.776471 0.776471 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__4">
+        <inertial>
+            <mass value="0.0226796" />
+            <origin xyz="-4.54853e-19 -1.03597e-34 -0.00223123" rpy="0 -0 0" />
+            <inertia ixx="1.59767e-06" ixy="0" ixz="0" iyy="1.59767e-06" iyz="0" izz="2.95736e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+                <color rgba="0.776471 0.776471 0.776471 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__5">
+        <inertial>
+            <mass value="0.0226796" />
+            <origin xyz="-4.54853e-19 -1.03597e-34 -0.00223123" rpy="0 -0 0" />
+            <inertia ixx="1.59767e-06" ixy="0" ixz="0" iyy="1.59767e-06" iyz="0" izz="2.95736e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+                <color rgba="0.776471 0.776471 0.776471 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__6">
+        <inertial>
+            <mass value="0.0226796" />
+            <origin xyz="-4.54853e-19 -1.03597e-34 -0.00223123" rpy="0 -0 0" />
+            <inertia ixx="1.59767e-06" ixy="0" ixz="0" iyy="1.59767e-06" iyz="0" izz="2.95736e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+                <color rgba="0.776471 0.776471 0.776471 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__7">
+        <inertial>
+            <mass value="0.0226796" />
+            <origin xyz="-4.54853e-19 -1.03597e-34 -0.00223123" rpy="0 -0 0" />
+            <inertia ixx="1.59767e-06" ixy="0" ixz="0" iyy="1.59767e-06" iyz="0" izz="2.95736e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+                <color rgba="0.776471 0.776471 0.776471 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__8">
+        <inertial>
+            <mass value="0.0226796" />
+            <origin xyz="-4.54853e-19 -1.03597e-34 -0.00223123" rpy="0 -0 0" />
+            <inertia ixx="1.59767e-06" ixy="0" ixz="0" iyy="1.59767e-06" iyz="0" izz="2.95736e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+                <color rgba="0.776471 0.776471 0.776471 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__9">
+        <inertial>
+            <mass value="0.0226796" />
+            <origin xyz="-4.54853e-19 -1.03597e-34 -0.00223123" rpy="0 -0 0" />
+            <inertia ixx="1.59767e-06" ixy="0" ixz="0" iyy="1.59767e-06" iyz="0" izz="2.95736e-06" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+                <color rgba="0.776471 0.776471 0.776471 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__25_8__l__13_75mm_od_">
+        <inertial>
+            <mass value="0.229306" />
+            <origin xyz="1.01366e-20 0.32766 4.93239e-19" rpy="0 -0 0" />
+            <inertia ixx="0.00820894" ixy="0" ixz="0" iyy="5.50068e-06" iyz="0" izz="0.00820894" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__25_8__L__13_75mm_OD_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__25_8__l__13_75mm_od__1">
+        <inertial>
+            <mass value="0.229306" />
+            <origin xyz="1.01366e-20 0.32766 4.93239e-19" rpy="0 -0 0" />
+            <inertia ixx="0.00820894" ixy="0" ixz="0" iyy="5.50068e-06" iyz="0" izz="0.00820894" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__25_8__L__13_75mm_OD_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__25_8__l__13_75mm_od__2">
+        <inertial>
+            <mass value="0.229306" />
+            <origin xyz="1.01366e-20 0.32766 4.93239e-19" rpy="0 -0 0" />
+            <inertia ixx="0.00820894" ixy="0" ixz="0" iyy="5.50068e-06" iyz="0" izz="0.00820894" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__25_8__L__13_75mm_OD_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__25_8__l__13_75mm_od__3">
+        <inertial>
+            <mass value="0.229306" />
+            <origin xyz="1.01366e-20 0.32766 4.93239e-19" rpy="0 -0 0" />
+            <inertia ixx="0.00820894" ixy="0" ixz="0" iyy="5.50068e-06" iyz="0" izz="0.00820894" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__25_8__L__13_75mm_OD_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__25_8__l__13_75mm_od__4">
+        <inertial>
+            <mass value="0.229306" />
+            <origin xyz="1.01366e-20 0.32766 4.93239e-19" rpy="0 -0 0" />
+            <inertia ixx="0.00820894" ixy="0" ixz="0" iyy="5.50068e-06" iyz="0" izz="0.00820894" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__25_8__L__13_75mm_OD_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__25_8__l__13_75mm_od__5">
+        <inertial>
+            <mass value="0.229306" />
+            <origin xyz="1.01366e-20 0.32766 4.93239e-19" rpy="0 -0 0" />
+            <inertia ixx="0.00820894" ixy="0" ixz="0" iyy="5.50068e-06" iyz="0" izz="0.00820894" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__25_8__L__13_75mm_OD_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="1_2__rounded_hex__25_8__l__13_75mm_od__6">
+        <inertial>
+            <mass value="0.229306" />
+            <origin xyz="1.01366e-20 0.32766 4.93239e-19" rpy="0 -0 0" />
+            <inertia ixx="0.00820894" ixy="0" ixz="0" iyy="5.50068e-06" iyz="0" izz="0.00820894" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_1_2__Rounded_Hex__25_8__L__13_75mm_OD_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_1">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_10">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_11">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_12">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_13">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_14">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_15">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_16">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_17">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_18">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_19">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_2">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_20">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_21">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_22">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_23">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_24">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_25">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_26">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_27">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_3">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_4">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_5">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_6">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_7">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_8">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_square_nut_9">
+        <inertial>
+            <mass value="0.00193348" />
+            <origin xyz="-1.21622e-10 -6.74249e-11 -0.0015818" rpy="0 -0 0" />
+            <inertia ixx="1.8219e-08" ixy="0" ixz="0" iyy="1.82189e-08" iyz="0" izz="3.3206e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+                <color rgba="0.882353 0.905882 0.92549 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_x_0_375__l_bhcs__steel__black_oxide__1">
+        <inertial>
+            <mass value="0.00220127" />
+            <origin xyz="-8.78444e-20 -4.0633e-19 0.0228504" rpy="0 -0 0" />
+            <inertia ixx="3.32321e-08" ixy="0" ixz="0" iyy="3.32321e-08" iyz="0" izz="1.19146e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -2.80732e-19 0.0254" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_x_0_375__l_bhcs__steel__black_oxide__11">
+        <inertial>
+            <mass value="0.00220127" />
+            <origin xyz="-8.78444e-20 -4.0633e-19 0.0228504" rpy="0 -0 0" />
+            <inertia ixx="3.32321e-08" ixy="0" ixz="0" iyy="3.32321e-08" iyz="0" izz="1.19146e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -2.80732e-19 0.0254" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_x_0_375__l_bhcs__steel__black_oxide__13">
+        <inertial>
+            <mass value="0.00220127" />
+            <origin xyz="-8.78444e-20 -4.0633e-19 0.0228504" rpy="0 -0 0" />
+            <inertia ixx="3.32321e-08" ixy="0" ixz="0" iyy="3.32321e-08" iyz="0" izz="1.19146e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -2.80732e-19 0.0254" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_x_0_375__l_bhcs__steel__black_oxide__14">
+        <inertial>
+            <mass value="0.00220127" />
+            <origin xyz="-8.78444e-20 -4.0633e-19 0.0228504" rpy="0 -0 0" />
+            <inertia ixx="3.32321e-08" ixy="0" ixz="0" iyy="3.32321e-08" iyz="0" izz="1.19146e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -2.80732e-19 0.0254" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_x_0_375__l_bhcs__steel__black_oxide__16">
+        <inertial>
+            <mass value="0.00220127" />
+            <origin xyz="-8.78444e-20 -4.0633e-19 0.0228504" rpy="0 -0 0" />
+            <inertia ixx="3.32321e-08" ixy="0" ixz="0" iyy="3.32321e-08" iyz="0" izz="1.19146e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -2.80732e-19 0.0254" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_x_0_375__l_bhcs__steel__black_oxide__18">
+        <inertial>
+            <mass value="0.00220127" />
+            <origin xyz="-8.78444e-20 -4.0633e-19 0.0228504" rpy="0 -0 0" />
+            <inertia ixx="3.32321e-08" ixy="0" ixz="0" iyy="3.32321e-08" iyz="0" izz="1.19146e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -2.80732e-19 0.0254" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_x_0_375__l_bhcs__steel__black_oxide__2">
+        <inertial>
+            <mass value="0.00220127" />
+            <origin xyz="-8.78444e-20 -4.0633e-19 0.0228504" rpy="0 -0 0" />
+            <inertia ixx="3.32321e-08" ixy="0" ixz="0" iyy="3.32321e-08" iyz="0" izz="1.19146e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -2.80732e-19 0.0254" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_x_0_375__l_bhcs__steel__black_oxide__22">
+        <inertial>
+            <mass value="0.00220127" />
+            <origin xyz="-8.78444e-20 -4.0633e-19 0.0228504" rpy="0 -0 0" />
+            <inertia ixx="3.32321e-08" ixy="0" ixz="0" iyy="3.32321e-08" iyz="0" izz="1.19146e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -2.80732e-19 0.0254" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_x_0_375__l_bhcs__steel__black_oxide__23">
+        <inertial>
+            <mass value="0.00220127" />
+            <origin xyz="-8.78444e-20 -4.0633e-19 0.0228504" rpy="0 -0 0" />
+            <inertia ixx="3.32321e-08" ixy="0" ixz="0" iyy="3.32321e-08" iyz="0" izz="1.19146e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -2.80732e-19 0.0254" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_x_0_375__l_bhcs__steel__black_oxide__25">
+        <inertial>
+            <mass value="0.00220127" />
+            <origin xyz="-8.78444e-20 -4.0633e-19 0.0228504" rpy="0 -0 0" />
+            <inertia ixx="3.32321e-08" ixy="0" ixz="0" iyy="3.32321e-08" iyz="0" izz="1.19146e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -2.80732e-19 0.0254" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_x_0_375__l_bhcs__steel__black_oxide__27">
+        <inertial>
+            <mass value="0.00220127" />
+            <origin xyz="-8.78444e-20 -4.0633e-19 0.0228504" rpy="0 -0 0" />
+            <inertia ixx="3.32321e-08" ixy="0" ixz="0" iyy="3.32321e-08" iyz="0" izz="1.19146e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -2.80732e-19 0.0254" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_x_0_375__l_bhcs__steel__black_oxide__4">
+        <inertial>
+            <mass value="0.00220127" />
+            <origin xyz="-8.78444e-20 -4.0633e-19 0.0228504" rpy="0 -0 0" />
+            <inertia ixx="3.32321e-08" ixy="0" ixz="0" iyy="3.32321e-08" iyz="0" izz="1.19146e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -2.80732e-19 0.0254" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_x_0_375__l_bhcs__steel__black_oxide__7">
+        <inertial>
+            <mass value="0.00220127" />
+            <origin xyz="-8.78444e-20 -4.0633e-19 0.0228504" rpy="0 -0 0" />
+            <inertia ixx="3.32321e-08" ixy="0" ixz="0" iyy="3.32321e-08" iyz="0" izz="1.19146e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -2.80732e-19 0.0254" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="_10_32_x_0_375__l_bhcs__steel__black_oxide__9">
+        <inertial>
+            <mass value="0.00220127" />
+            <origin xyz="-8.78444e-20 -4.0633e-19 0.0228504" rpy="0 -0 0" />
+            <inertia ixx="3.32321e-08" ixy="0" ixz="0" iyy="3.32321e-08" iyz="0" izz="1.19146e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -2.80732e-19 0.0254" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="backplate">
+        <inertial>
+            <mass value="0.994531" />
+            <origin xyz="0.32385 -0.003175 2.77556e-17" rpy="0 -0 0" />
+            <inertia ixx="0.00342538" ixy="0" ixz="0" iyy="0.0381904" iyz="0" izz="0.0347718" />
+        </inertial>
+        <visual>
+            <origin xyz="0.32385 0 -0.19685" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Backplate.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.000000_0.000000_0.000000_0.000000_0.000000">
+                <color rgba="0 0 0 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="deadaxle_tube_24_05_in">
+        <inertial>
+            <mass value="0.179541" />
+            <origin xyz="-1.46849e-08 2.74642e-16 1.22732e-14" rpy="0 -0 0" />
+            <inertia ixx="0.000108819" ixy="-5.36349e-15" ixz="-2.01153e-14" iyy="0.005629" iyz="-1.70468e-11" izz="0.00562909" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Deadaxle_Tube_24_05_in.stl" scale="1 1 1" />
+            </geometry>
+            <material name="1.000000_1.000000_1.000000_0.000000_0.000000">
+                <color rgba="1 1 1 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="deadaxle_tube_24_05_in_1">
+        <inertial>
+            <mass value="0.179541" />
+            <origin xyz="-1.46849e-08 2.74642e-16 1.22732e-14" rpy="0 -0 0" />
+            <inertia ixx="0.000108819" ixy="-5.36349e-15" ixz="-2.01153e-14" iyy="0.005629" iyz="-1.70468e-11" izz="0.00562909" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Deadaxle_Tube_24_05_in.stl" scale="1 1 1" />
+            </geometry>
+            <material name="1.000000_1.000000_1.000000_0.000000_0.000000">
+                <color rgba="1 1 1 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="deadaxle_tube_24_05_in_2">
+        <inertial>
+            <mass value="0.179541" />
+            <origin xyz="-1.46849e-08 2.74642e-16 1.22732e-14" rpy="0 -0 0" />
+            <inertia ixx="0.000108819" ixy="-5.36349e-15" ixz="-2.01153e-14" iyy="0.005629" iyz="-1.70468e-11" izz="0.00562909" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Deadaxle_Tube_24_05_in.stl" scale="1 1 1" />
+            </geometry>
+            <material name="1.000000_1.000000_1.000000_0.000000_0.000000">
+                <color rgba="1 1 1 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="deadaxle_tube_24_05_in_3">
+        <inertial>
+            <mass value="0.179541" />
+            <origin xyz="-1.46849e-08 2.74642e-16 1.22732e-14" rpy="0 -0 0" />
+            <inertia ixx="0.000108819" ixy="-5.36349e-15" ixz="-2.01153e-14" iyy="0.005629" iyz="-1.70468e-11" izz="0.00562909" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Deadaxle_Tube_24_05_in.stl" scale="1 1 1" />
+            </geometry>
+            <material name="1.000000_1.000000_1.000000_0.000000_0.000000">
+                <color rgba="1 1 1 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="deadaxle_tube_24_05_in_4">
+        <inertial>
+            <mass value="0.179541" />
+            <origin xyz="-1.46849e-08 2.74642e-16 1.22732e-14" rpy="0 -0 0" />
+            <inertia ixx="0.000108819" ixy="-5.36349e-15" ixz="-2.01153e-14" iyy="0.005629" iyz="-1.70468e-11" izz="0.00562909" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Deadaxle_Tube_24_05_in.stl" scale="1 1 1" />
+            </geometry>
+            <material name="1.000000_1.000000_1.000000_0.000000_0.000000">
+                <color rgba="1 1 1 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="deadaxle_tube_24_05_in_5">
+        <inertial>
+            <mass value="0.179541" />
+            <origin xyz="-1.46849e-08 2.74642e-16 1.22732e-14" rpy="0 -0 0" />
+            <inertia ixx="0.000108819" ixy="-5.36349e-15" ixz="-2.01153e-14" iyy="0.005629" iyz="-1.70468e-11" izz="0.00562909" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Deadaxle_Tube_24_05_in.stl" scale="1 1 1" />
+            </geometry>
+            <material name="1.000000_1.000000_1.000000_0.000000_0.000000">
+                <color rgba="1 1 1 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="deadaxle_tube_24_05_in_6">
+        <inertial>
+            <mass value="0.179541" />
+            <origin xyz="-1.46849e-08 2.74642e-16 1.22732e-14" rpy="0 -0 0" />
+            <inertia ixx="0.000108819" ixy="-5.36349e-15" ixz="-2.01153e-14" iyy="0.005629" iyz="-1.70468e-11" izz="0.00562909" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Deadaxle_Tube_24_05_in.stl" scale="1 1 1" />
+            </geometry>
+            <material name="1.000000_1.000000_1.000000_0.000000_0.000000">
+                <color rgba="1 1 1 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="leftplate">
+        <inertial>
+            <mass value="0.887321" />
+            <origin xyz="-0.0127361 0.320675 0.191633" rpy="0 -0 0" />
+            <inertia ixx="0.00318368" ixy="0" ixz="0.000546938" iyy="0.0351331" iyz="0" izz="0.0319553" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Leftplate.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.000000_0.000000_0.000000_0.000000_0.000000">
+                <color rgba="0 0 0 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="rightplate">
+        <inertial>
+            <mass value="0.887321" />
+            <origin xyz="0.311114 0 -0.00521721" rpy="0 -0 0" />
+            <inertia ixx="0.00318368" ixy="0" ixz="0.000546938" iyy="0.0351331" iyz="0" izz="0.0319553" />
+        </inertial>
+        <visual>
+            <origin xyz="0.32385 0.320675 -0.19685" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Rightplate.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.000000_0.000000_0.000000_0.000000_0.000000">
+                <color rgba="0 0 0 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="roller_endcap_htd_24_tooth_square_nut">
+        <inertial>
+            <mass value="0.0511549" />
+            <origin xyz="-1.40059e-09 1.3746e-09 -0.0245331" rpy="0 -0 0" />
+            <inertia ixx="1.28684e-05" ixy="-2.41135e-13" ixz="-1.92568e-13" iyy="1.33263e-05" iyz="1.77403e-13" izz="1.52765e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="roller_endcap_htd_24_tooth_square_nut_1">
+        <inertial>
+            <mass value="0.0511549" />
+            <origin xyz="-1.40059e-09 1.3746e-09 0.296777" rpy="0 -0 0" />
+            <inertia ixx="1.28684e-05" ixy="-2.41135e-13" ixz="-1.92568e-13" iyy="1.33263e-05" iyz="1.77403e-13" izz="1.52765e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0.32131" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="roller_endcap_htd_24_tooth_square_nut_10">
+        <inertial>
+            <mass value="0.0511549" />
+            <origin xyz="-1.40059e-09 1.3746e-09 0.296777" rpy="0 -0 0" />
+            <inertia ixx="1.28684e-05" ixy="-2.41135e-13" ixz="-1.92568e-13" iyy="1.33263e-05" iyz="1.77403e-13" izz="1.52765e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0.32131" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="roller_endcap_htd_24_tooth_square_nut_11">
+        <inertial>
+            <mass value="0.0511549" />
+            <origin xyz="-1.40059e-09 1.3746e-09 -0.0245331" rpy="0 -0 0" />
+            <inertia ixx="1.28684e-05" ixy="-2.41135e-13" ixz="-1.92568e-13" iyy="1.33263e-05" iyz="1.77403e-13" izz="1.52765e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="roller_endcap_htd_24_tooth_square_nut_12">
+        <inertial>
+            <mass value="0.0511549" />
+            <origin xyz="-1.40059e-09 1.3746e-09 0.296777" rpy="0 -0 0" />
+            <inertia ixx="1.28684e-05" ixy="-2.41135e-13" ixz="-1.92568e-13" iyy="1.33263e-05" iyz="1.77403e-13" izz="1.52765e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0.32131" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="roller_endcap_htd_24_tooth_square_nut_13">
+        <inertial>
+            <mass value="0.0511549" />
+            <origin xyz="-1.40059e-09 1.3746e-09 -0.0245331" rpy="0 -0 0" />
+            <inertia ixx="1.28684e-05" ixy="-2.41135e-13" ixz="-1.92568e-13" iyy="1.33263e-05" iyz="1.77403e-13" izz="1.52765e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="roller_endcap_htd_24_tooth_square_nut_2">
+        <inertial>
+            <mass value="0.0511549" />
+            <origin xyz="-1.40059e-09 1.3746e-09 0.296777" rpy="0 -0 0" />
+            <inertia ixx="1.28684e-05" ixy="-2.41135e-13" ixz="-1.92568e-13" iyy="1.33263e-05" iyz="1.77403e-13" izz="1.52765e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0.32131" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="roller_endcap_htd_24_tooth_square_nut_3">
+        <inertial>
+            <mass value="0.0511549" />
+            <origin xyz="-1.40059e-09 1.3746e-09 -0.0245331" rpy="0 -0 0" />
+            <inertia ixx="1.28684e-05" ixy="-2.41135e-13" ixz="-1.92568e-13" iyy="1.33263e-05" iyz="1.77403e-13" izz="1.52765e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="roller_endcap_htd_24_tooth_square_nut_4">
+        <inertial>
+            <mass value="0.0511549" />
+            <origin xyz="-1.40059e-09 1.3746e-09 0.296777" rpy="0 -0 0" />
+            <inertia ixx="1.28684e-05" ixy="-2.41135e-13" ixz="-1.92568e-13" iyy="1.33263e-05" iyz="1.77403e-13" izz="1.52765e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0.32131" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="roller_endcap_htd_24_tooth_square_nut_5">
+        <inertial>
+            <mass value="0.0511549" />
+            <origin xyz="-1.40059e-09 1.3746e-09 -0.0245331" rpy="0 -0 0" />
+            <inertia ixx="1.28684e-05" ixy="-2.41135e-13" ixz="-1.92568e-13" iyy="1.33263e-05" iyz="1.77403e-13" izz="1.52765e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="roller_endcap_htd_24_tooth_square_nut_6">
+        <inertial>
+            <mass value="0.0511549" />
+            <origin xyz="-1.40059e-09 1.3746e-09 -0.0245331" rpy="0 -0 0" />
+            <inertia ixx="1.28684e-05" ixy="-2.41135e-13" ixz="-1.92568e-13" iyy="1.33263e-05" iyz="1.77403e-13" izz="1.52765e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="roller_endcap_htd_24_tooth_square_nut_7">
+        <inertial>
+            <mass value="0.0511549" />
+            <origin xyz="-1.40059e-09 1.3746e-09 0.296777" rpy="0 -0 0" />
+            <inertia ixx="1.28684e-05" ixy="-2.41135e-13" ixz="-1.92568e-13" iyy="1.33263e-05" iyz="1.77403e-13" izz="1.52765e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0.32131" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="roller_endcap_htd_24_tooth_square_nut_8">
+        <inertial>
+            <mass value="0.0511549" />
+            <origin xyz="-1.40059e-09 1.3746e-09 0.296777" rpy="0 -0 0" />
+            <inertia ixx="1.28684e-05" ixy="-2.41135e-13" ixz="-1.92568e-13" iyy="1.33263e-05" iyz="1.77403e-13" izz="1.52765e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0.32131" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="roller_endcap_htd_24_tooth_square_nut_9">
+        <inertial>
+            <mass value="0.0511549" />
+            <origin xyz="-1.40059e-09 1.3746e-09 -0.0245331" rpy="0 -0 0" />
+            <inertia ixx="1.28684e-05" ixy="-2.41135e-13" ixz="-1.92568e-13" iyy="1.33263e-05" iyz="1.77403e-13" izz="1.52765e-05" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/Roller_Endcap_HTD_24_Tooth_Square_Nut.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                <color rgba="0.25098 0.25098 0.25098 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="root" />
+    <link name="tube_roller_system__custom__latheless___11_">
+        <inertial>
+            <mass value="0.00440254" />
+            <origin xyz="0.1994 -0.00889 0.24003" rpy="0 -0 0" />
+            <inertia ixx="0.000377294" ixy="0" ixz="0" iyy="6.64642e-08" iyz="0" izz="0.000377336" />
+        </inertial>
+        <visual>
+            <origin xyz="0.19685 -0.301625 0.24003" rpy="-1.5708 2.498e-15 1.5708" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+        <visual>
+            <origin xyz="0.19685 0.283845 0.24003" rpy="-1.5708 2.498e-15 1.5708" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="tube_roller_system__custom__latheless___1_">
+        <inertial>
+            <mass value="0.00440254" />
+            <origin xyz="0.25782 -0.00889 0.24003" rpy="0 -0 0" />
+            <inertia ixx="0.000377294" ixy="0" ixz="0" iyy="6.64642e-08" iyz="0" izz="0.000377336" />
+        </inertial>
+        <visual>
+            <origin xyz="0.25527 -0.301625 0.24003" rpy="-1.5708 2.498e-15 1.5708" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+        <visual>
+            <origin xyz="0.25527 0.283845 0.24003" rpy="-1.5708 2.498e-15 1.5708" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="tube_roller_system__custom__latheless___2_">
+        <inertial>
+            <mass value="0.00440254" />
+            <origin xyz="0.0241396 -0.00889 0.24003" rpy="0 -0 0" />
+            <inertia ixx="0.000377294" ixy="0" ixz="0" iyy="6.64642e-08" iyz="0" izz="0.000377336" />
+        </inertial>
+        <visual>
+            <origin xyz="0.02159 0.283845 0.24003" rpy="-1.5708 2.498e-15 1.5708" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+        <visual>
+            <origin xyz="0.02159 -0.301625 0.24003" rpy="-1.5708 2.498e-15 1.5708" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="tube_roller_system__custom__latheless___4_">
+        <inertial>
+            <mass value="0.00440254" />
+            <origin xyz="0.0825596 -0.00889 0.24003" rpy="0 -0 0" />
+            <inertia ixx="0.000377294" ixy="0" ixz="0" iyy="6.64642e-08" iyz="0" izz="0.000377336" />
+        </inertial>
+        <visual>
+            <origin xyz="0.08001 -0.301625 0.24003" rpy="-1.5708 2.498e-15 1.5708" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+        <visual>
+            <origin xyz="0.08001 0.283845 0.24003" rpy="-1.5708 2.498e-15 1.5708" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="tube_roller_system__custom__latheless___7_">
+        <inertial>
+            <mass value="0.00440254" />
+            <origin xyz="-0.0927004 -0.00889 0.24003" rpy="0 -0 0" />
+            <inertia ixx="0.000377294" ixy="0" ixz="0" iyy="6.64642e-08" iyz="0" izz="0.000377336" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.09525 -0.301625 0.24003" rpy="-1.5708 2.498e-15 1.5708" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+        <visual>
+            <origin xyz="-0.09525 0.283845 0.24003" rpy="-1.5708 2.498e-15 1.5708" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="tube_roller_system__custom__latheless___8_">
+        <inertial>
+            <mass value="0.00440254" />
+            <origin xyz="-0.0342804 -0.00889 0.24003" rpy="0 -0 0" />
+            <inertia ixx="0.000377294" ixy="0" ixz="0" iyy="6.64642e-08" iyz="0" izz="0.000377336" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.03683 -0.301625 0.24003" rpy="-1.5708 2.498e-15 1.5708" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+        <visual>
+            <origin xyz="-0.03683 0.283845 0.24003" rpy="-1.5708 2.498e-15 1.5708" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="tube_roller_system__custom__latheless___9_">
+        <inertial>
+            <mass value="0.00440254" />
+            <origin xyz="0.14098 -0.00889 0.24003" rpy="0 -0 0" />
+            <inertia ixx="0.000377294" ixy="0" ixz="0" iyy="6.64642e-08" iyz="0" izz="0.000377336" />
+        </inertial>
+        <visual>
+            <origin xyz="0.13843 0.283845 0.24003" rpy="-1.5708 2.498e-15 1.5708" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+        <visual>
+            <origin xyz="0.13843 -0.301625 0.24003" rpy="-1.5708 2.498e-15 1.5708" />
+            <geometry>
+                <mesh filename="C:/RobotSimulation/RobotSim/xml/Hopper/hopper/meshes/_10_32_x_0_375__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+                <color rgba="0.215686 0.215686 0.215686 1" />
+            </material>
+        </visual>
+    </link>
+    <joint name="fastened_2" type="fixed">
+        <origin xyz="-0.32385 0.320675 0.19685" rpy="2.18548e-16 -1.2326e-32 -1.5708" />
+        <axis xyz="0 1 0" />
+        <parent link="leftplate" />
+        <child link="backplate" />
+    </joint>
+    <joint name="fastened_3" type="fixed">
+        <origin xyz="0.6477 5.55112e-17 8.32667e-17" rpy="-1.2326e-32 2.18548e-16 1.5708" />
+        <axis xyz="-1 0 -2.73185e-16" />
+        <parent link="backplate" />
+        <child link="rightplate" />
+    </joint>
+    <joint name="fixed_node_to_root_joint" type="fixed">
+        <origin xyz="0 0 0" rpy="0 -0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="root" />
+        <child link="leftplate" />
+    </joint>
+    <joint name="hex_cross_shaft" type="fixed">
+        <origin xyz="0 0 0.00635" rpy="-1.5708 3.03858e-64 -4.2989e-48" />
+        <axis xyz="0 -1 0" />
+        <parent link="0_541__id_custom_spacer__0_75__od_0_25__l__13" />
+        <child link="1_2__rounded_hex__25_8__l__13_75mm_od__6" />
+    </joint>
+    <joint name="hex_cross_shaft_1" type="fixed">
+        <origin xyz="0 0 0.00635" rpy="-1.5708 3.03858e-64 -4.2989e-48" />
+        <axis xyz="0 -1 0" />
+        <parent link="0_541__id_custom_spacer__0_75__od_0_25__l__11" />
+        <child link="1_2__rounded_hex__25_8__l__13_75mm_od__5" />
+    </joint>
+    <joint name="hex_cross_shaft_2" type="fixed">
+        <origin xyz="0 0 0.00635" rpy="-1.5708 3.03858e-64 -4.2989e-48" />
+        <axis xyz="0 -1 0" />
+        <parent link="0_541__id_custom_spacer__0_75__od_0_25__l__2" />
+        <child link="1_2__rounded_hex__25_8__l__13_75mm_od__1" />
+    </joint>
+    <joint name="hex_cross_shaft_3" type="fixed">
+        <origin xyz="0 0 0.00635" rpy="-1.5708 3.03858e-64 -4.2989e-48" />
+        <axis xyz="0 -1 0" />
+        <parent link="0_541__id_custom_spacer__0_75__od_0_25__l__6" />
+        <child link="1_2__rounded_hex__25_8__l__13_75mm_od__3" />
+    </joint>
+    <joint name="hex_cross_shaft_4" type="fixed">
+        <origin xyz="0 0 0.00635" rpy="-1.5708 3.03858e-64 -4.2989e-48" />
+        <axis xyz="0 -1 0" />
+        <parent link="0_541__id_custom_spacer__0_75__od_0_25__l__4" />
+        <child link="1_2__rounded_hex__25_8__l__13_75mm_od__2" />
+    </joint>
+    <joint name="hex_cross_shaft_5" type="fixed">
+        <origin xyz="0 0 0.00635" rpy="-1.5708 3.03858e-64 -4.2989e-48" />
+        <axis xyz="0 -1 0" />
+        <parent link="0_541__id_custom_spacer__0_75__od_0_25__l__8" />
+        <child link="1_2__rounded_hex__25_8__l__13_75mm_od__4" />
+    </joint>
+    <joint name="hex_cross_shaft_6" type="fixed">
+        <origin xyz="0 0 0.00635" rpy="-1.5708 3.03858e-64 -4.2989e-48" />
+        <axis xyz="0 -1 0" />
+        <parent link="0_541__id_custom_spacer__0_75__od_0_25__l__1" />
+        <child link="1_2__rounded_hex__25_8__l__13_75mm_od_" />
+    </joint>
+    <joint name="left_bolt" type="fixed">
+        <origin xyz="-0.292735 5.55112e-17 -8.32667e-17" rpy="-3.14159 -5.55112e-17 -9.14161e-16" />
+        <axis xyz="-0 -0 1" />
+        <parent link="deadaxle_tube_24_05_in_6" />
+        <child link="_10_32_x_0_375__l_bhcs__steel__black_oxide__25" />
+    </joint>
+    <joint name="left_bolt_1" type="fixed">
+        <origin xyz="-0.292735 0 -8.32667e-17" rpy="-3.14159 -5.55112e-17 -9.14161e-16" />
+        <axis xyz="-0 -0 1" />
+        <parent link="deadaxle_tube_24_05_in_5" />
+        <child link="_10_32_x_0_375__l_bhcs__steel__black_oxide__23" />
+    </joint>
+    <joint name="left_bolt_2" type="fixed">
+        <origin xyz="-0.292735 0 -8.32667e-17" rpy="-3.14159 -5.55112e-17 -9.14161e-16" />
+        <axis xyz="-0 -0 1" />
+        <parent link="deadaxle_tube_24_05_in_1" />
+        <child link="_10_32_x_0_375__l_bhcs__steel__black_oxide__7" />
+    </joint>
+    <joint name="left_bolt_3" type="fixed">
+        <origin xyz="-0.292735 0 -8.67362e-17" rpy="-3.14159 -5.55112e-17 -9.14161e-16" />
+        <axis xyz="-0 -0 1" />
+        <parent link="deadaxle_tube_24_05_in_3" />
+        <child link="_10_32_x_0_375__l_bhcs__steel__black_oxide__13" />
+    </joint>
+    <joint name="left_bolt_4" type="fixed">
+        <origin xyz="-0.292735 0 -8.32667e-17" rpy="-3.14159 -5.55112e-17 -9.14161e-16" />
+        <axis xyz="-0 -0 1" />
+        <parent link="deadaxle_tube_24_05_in_2" />
+        <child link="_10_32_x_0_375__l_bhcs__steel__black_oxide__9" />
+    </joint>
+    <joint name="left_bolt_5" type="fixed">
+        <origin xyz="-0.292735 5.55112e-17 -1.66533e-16" rpy="-3.14159 -5.55112e-17 -9.14161e-16" />
+        <axis xyz="-0 -0 1" />
+        <parent link="deadaxle_tube_24_05_in_4" />
+        <child link="_10_32_x_0_375__l_bhcs__steel__black_oxide__16" />
+    </joint>
+    <joint name="left_bolt_6" type="fixed">
+        <origin xyz="-0.292735 5.55112e-17 -1.11022e-16" rpy="-3.14159 -5.55112e-17 -9.14161e-16" />
+        <axis xyz="-0 -0 1" />
+        <parent link="deadaxle_tube_24_05_in" />
+        <child link="_10_32_x_0_375__l_bhcs__steel__black_oxide__2" />
+    </joint>
+    <joint name="left_cap" type="fixed">
+        <origin xyz="5.55112e-17 0 -0.32131" rpy="0 1.5708 -4.71239" />
+        <axis xyz="-1 -0 -0" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_13" />
+        <child link="deadaxle_tube_24_05_in_6" />
+    </joint>
+    <joint name="left_cap_1" type="fixed">
+        <origin xyz="0 0 -0.32131" rpy="0 1.5708 -4.71239" />
+        <axis xyz="-1 -0 -0" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_11" />
+        <child link="deadaxle_tube_24_05_in_5" />
+    </joint>
+    <joint name="left_cap_2" type="fixed">
+        <origin xyz="0 0 -0.32131" rpy="0 1.5708 -4.71239" />
+        <axis xyz="-1 -0 -0" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_3" />
+        <child link="deadaxle_tube_24_05_in_1" />
+    </joint>
+    <joint name="left_cap_3" type="fixed">
+        <origin xyz="0 0 -0.32131" rpy="0 1.5708 -4.71239" />
+        <axis xyz="-1 -0 -0" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_6" />
+        <child link="deadaxle_tube_24_05_in_3" />
+    </joint>
+    <joint name="left_cap_4" type="fixed">
+        <origin xyz="0 0 -0.32131" rpy="0 1.5708 -4.71239" />
+        <axis xyz="-1 -0 -0" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_5" />
+        <child link="deadaxle_tube_24_05_in_2" />
+    </joint>
+    <joint name="left_cap_5" type="fixed">
+        <origin xyz="5.55112e-17 0 -0.32131" rpy="0 1.5708 -4.71239" />
+        <axis xyz="-1 -0 -0" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_9" />
+        <child link="deadaxle_tube_24_05_in_4" />
+    </joint>
+    <joint name="left_cap_6" type="fixed">
+        <origin xyz="5.55112e-17 0 -0.32131" rpy="0 1.5708 -4.71239" />
+        <axis xyz="-1 -0 -0" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut" />
+        <child link="deadaxle_tube_24_05_in" />
+    </joint>
+    <joint name="left_outer_bearing" type="fixed">
+        <origin xyz="0 0 -0.0015875" rpy="0 0 -1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_13" />
+        <child link="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__12" />
+    </joint>
+    <joint name="left_outer_bearing_1" type="fixed">
+        <origin xyz="0 0 -0.0015875" rpy="0 0 -1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_11" />
+        <child link="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__10" />
+    </joint>
+    <joint name="left_outer_bearing_2" type="fixed">
+        <origin xyz="0 0 -0.0015875" rpy="0 0 -1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_3" />
+        <child link="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__3" />
+    </joint>
+    <joint name="left_outer_bearing_3" type="fixed">
+        <origin xyz="0 0 -0.0015875" rpy="0 0 -1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_6" />
+        <child link="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__7" />
+    </joint>
+    <joint name="left_outer_bearing_4" type="fixed">
+        <origin xyz="0 0 -0.0015875" rpy="0 0 -1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_5" />
+        <child link="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__5" />
+    </joint>
+    <joint name="left_outer_bearing_5" type="fixed">
+        <origin xyz="0 0 -0.0015875" rpy="0 0 -1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_9" />
+        <child link="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__8" />
+    </joint>
+    <joint name="left_outer_bearing_6" type="fixed">
+        <origin xyz="0 0 -0.0015875" rpy="0 0 -1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut" />
+        <child link="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged_" />
+    </joint>
+    <joint name="left_spacer_stack" type="fixed">
+        <origin xyz="0 0 0" rpy="-1.11022e-16 -3.08149e-32 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_13" />
+        <child link="0_541__id_custom_spacer__0_75__od_0_25__l__12" />
+    </joint>
+    <joint name="left_spacer_stack_1" type="fixed">
+        <origin xyz="0 0 0" rpy="-1.11022e-16 -3.08149e-32 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_11" />
+        <child link="0_541__id_custom_spacer__0_75__od_0_25__l__10" />
+    </joint>
+    <joint name="left_spacer_stack_2" type="fixed">
+        <origin xyz="0 0 0" rpy="-1.11022e-16 -3.08149e-32 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_3" />
+        <child link="0_541__id_custom_spacer__0_75__od_0_25__l__3" />
+    </joint>
+    <joint name="left_spacer_stack_3" type="fixed">
+        <origin xyz="0 0 0" rpy="-1.11022e-16 -3.08149e-32 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_6" />
+        <child link="0_541__id_custom_spacer__0_75__od_0_25__l__7" />
+    </joint>
+    <joint name="left_spacer_stack_4" type="fixed">
+        <origin xyz="0 0 0" rpy="-1.11022e-16 -3.08149e-32 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_5" />
+        <child link="0_541__id_custom_spacer__0_75__od_0_25__l__5" />
+    </joint>
+    <joint name="left_spacer_stack_5" type="fixed">
+        <origin xyz="0 0 0" rpy="-1.11022e-16 -3.08149e-32 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_9" />
+        <child link="0_541__id_custom_spacer__0_75__od_0_25__l__9" />
+    </joint>
+    <joint name="left_spacer_stack_6" type="fixed">
+        <origin xyz="0 0 0" rpy="-1.11022e-16 -3.08149e-32 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut" />
+        <child link="0_541__id_custom_spacer__0_75__od_0_25__l_" />
+    </joint>
+    <joint name="revolute_1" type="continuous">
+        <origin xyz="0.42926 -0.003175 0.04318" rpy="0 -1.5708 1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="rightplate" />
+        <child link="roller_endcap_htd_24_tooth_square_nut_11" />
+    </joint>
+    <joint name="revolute_12" type="continuous">
+        <origin xyz="0.5461 -0.003175 0.04318" rpy="0 -1.5708 1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="rightplate" />
+        <child link="roller_endcap_htd_24_tooth_square_nut" />
+    </joint>
+    <joint name="revolute_2" type="continuous">
+        <origin xyz="0.60452 -0.003175 0.04318" rpy="0 -1.5708 1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="rightplate" />
+        <child link="roller_endcap_htd_24_tooth_square_nut_9" />
+    </joint>
+    <joint name="revolute_6" type="continuous">
+        <origin xyz="0.37084 -0.003175 0.04318" rpy="0 -1.5708 1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="rightplate" />
+        <child link="roller_endcap_htd_24_tooth_square_nut_3" />
+    </joint>
+    <joint name="revolute_7" type="continuous">
+        <origin xyz="0.31242 -0.003175 0.04318" rpy="0 -1.5708 1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="rightplate" />
+        <child link="roller_endcap_htd_24_tooth_square_nut_6" />
+    </joint>
+    <joint name="revolute_8" type="continuous">
+        <origin xyz="0.254 -0.003175 0.04318" rpy="0 -1.5708 1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="rightplate" />
+        <child link="roller_endcap_htd_24_tooth_square_nut_5" />
+    </joint>
+    <joint name="revolute_9" type="continuous">
+        <origin xyz="0.48768 -0.003175 0.04318" rpy="0 -1.5708 1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="rightplate" />
+        <child link="roller_endcap_htd_24_tooth_square_nut_13" />
+    </joint>
+    <joint name="right_bolt" type="fixed">
+        <origin xyz="0.292735 8.32667e-17 -8.32667e-17" rpy="-3.14159 -4.07461e-31 -1.04476e-15" />
+        <axis xyz="-0 -0 1" />
+        <parent link="deadaxle_tube_24_05_in_6" />
+        <child link="_10_32_x_0_375__l_bhcs__steel__black_oxide__27" />
+    </joint>
+    <joint name="right_bolt_1" type="fixed">
+        <origin xyz="0.292735 2.77556e-17 2.77556e-17" rpy="-3.14159 -4.07461e-31 -1.04476e-15" />
+        <axis xyz="-0 -0 1" />
+        <parent link="deadaxle_tube_24_05_in_5" />
+        <child link="_10_32_x_0_375__l_bhcs__steel__black_oxide__22" />
+    </joint>
+    <joint name="right_bolt_2" type="fixed">
+        <origin xyz="0.292735 2.77556e-17 2.77556e-17" rpy="-3.14159 -4.07461e-31 -1.04476e-15" />
+        <axis xyz="-0 -0 1" />
+        <parent link="deadaxle_tube_24_05_in_1" />
+        <child link="_10_32_x_0_375__l_bhcs__steel__black_oxide__4" />
+    </joint>
+    <joint name="right_bolt_3" type="fixed">
+        <origin xyz="0.292735 2.77556e-17 2.42861e-17" rpy="-3.14159 -4.07461e-31 -1.04476e-15" />
+        <axis xyz="-0 -0 1" />
+        <parent link="deadaxle_tube_24_05_in_3" />
+        <child link="_10_32_x_0_375__l_bhcs__steel__black_oxide__14" />
+    </joint>
+    <joint name="right_bolt_4" type="fixed">
+        <origin xyz="0.292735 2.77556e-17 2.77556e-17" rpy="-3.14159 -4.07461e-31 -1.04476e-15" />
+        <axis xyz="-0 -0 1" />
+        <parent link="deadaxle_tube_24_05_in_2" />
+        <child link="_10_32_x_0_375__l_bhcs__steel__black_oxide__11" />
+    </joint>
+    <joint name="right_bolt_5" type="fixed">
+        <origin xyz="0.292735 8.32667e-17 -1.66533e-16" rpy="-3.14159 -4.07461e-31 -1.04476e-15" />
+        <axis xyz="-0 -0 1" />
+        <parent link="deadaxle_tube_24_05_in_4" />
+        <child link="_10_32_x_0_375__l_bhcs__steel__black_oxide__18" />
+    </joint>
+    <joint name="right_bolt_6" type="fixed">
+        <origin xyz="0.292735 8.32667e-17 -1.11022e-16" rpy="-3.14159 -4.07461e-31 -1.04476e-15" />
+        <axis xyz="-0 -0 1" />
+        <parent link="deadaxle_tube_24_05_in" />
+        <child link="_10_32_x_0_375__l_bhcs__steel__black_oxide__1" />
+    </joint>
+    <joint name="right_cap" type="fixed">
+        <origin xyz="0 2.77556e-17 -2.77556e-17" rpy="-1.5708 -0 -1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="deadaxle_tube_24_05_in_6" />
+        <child link="roller_endcap_htd_24_tooth_square_nut_12" />
+    </joint>
+    <joint name="right_cap_1" type="fixed">
+        <origin xyz="-5.55112e-17 -2.77556e-17 -1.38778e-17" rpy="-1.5708 -0 -1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="deadaxle_tube_24_05_in_5" />
+        <child link="roller_endcap_htd_24_tooth_square_nut_10" />
+    </joint>
+    <joint name="right_cap_2" type="fixed">
+        <origin xyz="-5.55112e-17 -2.77556e-17 -2.08167e-17" rpy="-1.5708 -0 -1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="deadaxle_tube_24_05_in_1" />
+        <child link="roller_endcap_htd_24_tooth_square_nut_2" />
+    </joint>
+    <joint name="right_cap_3" type="fixed">
+        <origin xyz="-5.55112e-17 -2.77556e-17 -1.9082e-17" rpy="-1.5708 -0 -1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="deadaxle_tube_24_05_in_3" />
+        <child link="roller_endcap_htd_24_tooth_square_nut_7" />
+    </joint>
+    <joint name="right_cap_4" type="fixed">
+        <origin xyz="-5.55112e-17 -2.77556e-17 -1.38778e-17" rpy="-1.5708 -0 -1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="deadaxle_tube_24_05_in_2" />
+        <child link="roller_endcap_htd_24_tooth_square_nut_4" />
+    </joint>
+    <joint name="right_cap_5" type="fixed">
+        <origin xyz="0 2.77556e-17 0" rpy="-1.5708 -0 -1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="deadaxle_tube_24_05_in_4" />
+        <child link="roller_endcap_htd_24_tooth_square_nut_8" />
+    </joint>
+    <joint name="right_cap_6" type="fixed">
+        <origin xyz="0 2.77556e-17 -2.77556e-17" rpy="-1.5708 -0 -1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="deadaxle_tube_24_05_in" />
+        <child link="roller_endcap_htd_24_tooth_square_nut_1" />
+    </joint>
+    <joint name="right_outer_bearing" type="fixed">
+        <origin xyz="0 0 0.319723" rpy="4.2989e-48 3.03858e-64 1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_12" />
+        <child link="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__13" />
+    </joint>
+    <joint name="right_outer_bearing_1" type="fixed">
+        <origin xyz="0 0 0.319723" rpy="4.2989e-48 3.03858e-64 1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_10" />
+        <child link="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__11" />
+    </joint>
+    <joint name="right_outer_bearing_2" type="fixed">
+        <origin xyz="0 0 0.319723" rpy="4.2989e-48 3.03858e-64 1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_2" />
+        <child link="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__2" />
+    </joint>
+    <joint name="right_outer_bearing_3" type="fixed">
+        <origin xyz="0 0 0.319723" rpy="4.2989e-48 3.03858e-64 1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_7" />
+        <child link="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__6" />
+    </joint>
+    <joint name="right_outer_bearing_4" type="fixed">
+        <origin xyz="0 0 0.319723" rpy="4.2989e-48 3.03858e-64 1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_4" />
+        <child link="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__4" />
+    </joint>
+    <joint name="right_outer_bearing_5" type="fixed">
+        <origin xyz="0 0 0.319723" rpy="4.2989e-48 3.03858e-64 1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_8" />
+        <child link="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__9" />
+    </joint>
+    <joint name="right_outer_bearing_6" type="fixed">
+        <origin xyz="0 0 0.319723" rpy="4.2989e-48 3.03858e-64 1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_1" />
+        <child link="1_2__rounded_hex__13_75mm__id_bearing__1_125__od__0_313__wd__shielded__flanged__1" />
+    </joint>
+    <joint name="right_spacer_stack" type="fixed">
+        <origin xyz="0 0 0.32131" rpy="4.2989e-48 3.03858e-64 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_12" />
+        <child link="0_541__id_custom_spacer__0_75__od_0_25__l__13" />
+    </joint>
+    <joint name="right_spacer_stack_1" type="fixed">
+        <origin xyz="0 0 0.32131" rpy="4.2989e-48 3.03858e-64 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_10" />
+        <child link="0_541__id_custom_spacer__0_75__od_0_25__l__11" />
+    </joint>
+    <joint name="right_spacer_stack_2" type="fixed">
+        <origin xyz="0 0 0.32131" rpy="4.2989e-48 3.03858e-64 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_2" />
+        <child link="0_541__id_custom_spacer__0_75__od_0_25__l__2" />
+    </joint>
+    <joint name="right_spacer_stack_3" type="fixed">
+        <origin xyz="0 0 0.32131" rpy="4.2989e-48 3.03858e-64 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_7" />
+        <child link="0_541__id_custom_spacer__0_75__od_0_25__l__6" />
+    </joint>
+    <joint name="right_spacer_stack_4" type="fixed">
+        <origin xyz="0 0 0.32131" rpy="4.2989e-48 3.03858e-64 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_4" />
+        <child link="0_541__id_custom_spacer__0_75__od_0_25__l__4" />
+    </joint>
+    <joint name="right_spacer_stack_5" type="fixed">
+        <origin xyz="0 0 0.32131" rpy="4.2989e-48 3.03858e-64 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_8" />
+        <child link="0_541__id_custom_spacer__0_75__od_0_25__l__8" />
+    </joint>
+    <joint name="right_spacer_stack_6" type="fixed">
+        <origin xyz="0 0 0.32131" rpy="4.2989e-48 3.03858e-64 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_1" />
+        <child link="0_541__id_custom_spacer__0_75__od_0_25__l__1" />
+    </joint>
+    <joint name="square_nut" type="fixed">
+        <origin xyz="5.55112e-17 0.015875 0.292735" rpy="1.5708 6.12323e-17 -6.16298e-33" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_12" />
+        <child link="_10_32_square_nut_25" />
+    </joint>
+    <joint name="square_nut_1" type="fixed">
+        <origin xyz="5.55112e-17 0.015875 -0.028575" rpy="1.5708 -0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_13" />
+        <child link="_10_32_square_nut_27" />
+    </joint>
+    <joint name="square_nut_10" type="fixed">
+        <origin xyz="0 -0.015875 0.292735" rpy="-1.5708 -6.12323e-17 -6.16298e-33" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_2" />
+        <child link="_10_32_square_nut_7" />
+    </joint>
+    <joint name="square_nut_11" type="fixed">
+        <origin xyz="0 -0.015875 -0.028575" rpy="-1.5708 0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_3" />
+        <child link="_10_32_square_nut_5" />
+    </joint>
+    <joint name="square_nut_12" type="fixed">
+        <origin xyz="0 0.015875 0.292735" rpy="1.5708 6.12323e-17 -6.16298e-33" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_7" />
+        <child link="_10_32_square_nut_12" />
+    </joint>
+    <joint name="square_nut_13" type="fixed">
+        <origin xyz="0 0.015875 -0.028575" rpy="1.5708 -0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_6" />
+        <child link="_10_32_square_nut_14" />
+    </joint>
+    <joint name="square_nut_14" type="fixed">
+        <origin xyz="0 -0.015875 0.292735" rpy="-1.5708 -6.12323e-17 -6.16298e-33" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_7" />
+        <child link="_10_32_square_nut_13" />
+    </joint>
+    <joint name="square_nut_15" type="fixed">
+        <origin xyz="0 -0.015875 -0.028575" rpy="-1.5708 0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_6" />
+        <child link="_10_32_square_nut_15" />
+    </joint>
+    <joint name="square_nut_16" type="fixed">
+        <origin xyz="0 0.015875 0.292735" rpy="1.5708 6.12323e-17 -6.16298e-33" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_4" />
+        <child link="_10_32_square_nut_8" />
+    </joint>
+    <joint name="square_nut_17" type="fixed">
+        <origin xyz="0 0.015875 -0.028575" rpy="1.5708 -0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_5" />
+        <child link="_10_32_square_nut_9" />
+    </joint>
+    <joint name="square_nut_18" type="fixed">
+        <origin xyz="0 -0.015875 0.292735" rpy="-1.5708 -6.12323e-17 -6.16298e-33" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_4" />
+        <child link="_10_32_square_nut_11" />
+    </joint>
+    <joint name="square_nut_19" type="fixed">
+        <origin xyz="0 -0.015875 -0.028575" rpy="-1.5708 0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_5" />
+        <child link="_10_32_square_nut_10" />
+    </joint>
+    <joint name="square_nut_2" type="fixed">
+        <origin xyz="5.55112e-17 -0.015875 0.292735" rpy="-1.5708 -6.12323e-17 -6.16298e-33" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_12" />
+        <child link="_10_32_square_nut_24" />
+    </joint>
+    <joint name="square_nut_20" type="fixed">
+        <origin xyz="5.55112e-17 0.015875 0.292735" rpy="1.5708 6.12323e-17 -6.16298e-33" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_8" />
+        <child link="_10_32_square_nut_16" />
+    </joint>
+    <joint name="square_nut_21" type="fixed">
+        <origin xyz="5.55112e-17 0.015875 -0.028575" rpy="1.5708 -0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_9" />
+        <child link="_10_32_square_nut_18" />
+    </joint>
+    <joint name="square_nut_22" type="fixed">
+        <origin xyz="5.55112e-17 -0.015875 0.292735" rpy="-1.5708 -6.12323e-17 -6.16298e-33" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_8" />
+        <child link="_10_32_square_nut_17" />
+    </joint>
+    <joint name="square_nut_23" type="fixed">
+        <origin xyz="5.55112e-17 -0.015875 -0.028575" rpy="-1.5708 0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_9" />
+        <child link="_10_32_square_nut_19" />
+    </joint>
+    <joint name="square_nut_24" type="fixed">
+        <origin xyz="5.55112e-17 0.015875 0.292735" rpy="1.5708 6.12323e-17 -6.16298e-33" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_1" />
+        <child link="_10_32_square_nut" />
+    </joint>
+    <joint name="square_nut_25" type="fixed">
+        <origin xyz="5.55112e-17 0.015875 -0.028575" rpy="1.5708 -0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut" />
+        <child link="_10_32_square_nut_3" />
+    </joint>
+    <joint name="square_nut_26" type="fixed">
+        <origin xyz="5.55112e-17 -0.015875 0.292735" rpy="-1.5708 -6.12323e-17 -6.16298e-33" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_1" />
+        <child link="_10_32_square_nut_1" />
+    </joint>
+    <joint name="square_nut_27" type="fixed">
+        <origin xyz="5.55112e-17 -0.015875 -0.028575" rpy="-1.5708 0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut" />
+        <child link="_10_32_square_nut_2" />
+    </joint>
+    <joint name="square_nut_3" type="fixed">
+        <origin xyz="5.55112e-17 -0.015875 -0.028575" rpy="-1.5708 0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_13" />
+        <child link="_10_32_square_nut_26" />
+    </joint>
+    <joint name="square_nut_4" type="fixed">
+        <origin xyz="0 0.015875 0.292735" rpy="1.5708 6.12323e-17 -6.16298e-33" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_10" />
+        <child link="_10_32_square_nut_20" />
+    </joint>
+    <joint name="square_nut_5" type="fixed">
+        <origin xyz="0 0.015875 -0.028575" rpy="1.5708 -0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_11" />
+        <child link="_10_32_square_nut_21" />
+    </joint>
+    <joint name="square_nut_6" type="fixed">
+        <origin xyz="0 -0.015875 0.292735" rpy="-1.5708 -6.12323e-17 -6.16298e-33" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_10" />
+        <child link="_10_32_square_nut_23" />
+    </joint>
+    <joint name="square_nut_7" type="fixed">
+        <origin xyz="0 -0.015875 -0.028575" rpy="-1.5708 0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_11" />
+        <child link="_10_32_square_nut_22" />
+    </joint>
+    <joint name="square_nut_8" type="fixed">
+        <origin xyz="0 0.015875 0.292735" rpy="1.5708 6.12323e-17 -6.16298e-33" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_2" />
+        <child link="_10_32_square_nut_6" />
+    </joint>
+    <joint name="square_nut_9" type="fixed">
+        <origin xyz="0 0.015875 -0.028575" rpy="1.5708 -0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="roller_endcap_htd_24_tooth_square_nut_3" />
+        <child link="_10_32_square_nut_4" />
+    </joint>
+    <joint name="tube" type="fixed">
+        <origin xyz="0 0 0" rpy="3.14159 -0 6.12323e-17" />
+        <axis xyz="-1 -2.22045e-16 -0" />
+        <parent link="deadaxle_tube_24_05_in_6" />
+        <child link="tube_roller_system__custom__latheless___9_" />
+    </joint>
+    <joint name="tube_1" type="fixed">
+        <origin xyz="0 0 0" rpy="3.14159 -0 6.12323e-17" />
+        <axis xyz="-1 -2.22045e-16 -0" />
+        <parent link="deadaxle_tube_24_05_in_5" />
+        <child link="tube_roller_system__custom__latheless___4_" />
+    </joint>
+    <joint name="tube_2" type="fixed">
+        <origin xyz="0 0 0" rpy="3.14159 -0 6.12323e-17" />
+        <axis xyz="-1 -2.22045e-16 -0" />
+        <parent link="deadaxle_tube_24_05_in_1" />
+        <child link="tube_roller_system__custom__latheless___2_" />
+    </joint>
+    <joint name="tube_3" type="fixed">
+        <origin xyz="0 0 0" rpy="3.14159 -0 6.12323e-17" />
+        <axis xyz="-1 -2.22045e-16 -0" />
+        <parent link="deadaxle_tube_24_05_in_3" />
+        <child link="tube_roller_system__custom__latheless___8_" />
+    </joint>
+    <joint name="tube_4" type="fixed">
+        <origin xyz="0 0 0" rpy="3.14159 -0 6.12323e-17" />
+        <axis xyz="-1 -2.22045e-16 -0" />
+        <parent link="deadaxle_tube_24_05_in_2" />
+        <child link="tube_roller_system__custom__latheless___7_" />
+    </joint>
+    <joint name="tube_5" type="fixed">
+        <origin xyz="0 0 0" rpy="3.14159 -0 6.12323e-17" />
+        <axis xyz="-1 -2.22045e-16 -0" />
+        <parent link="deadaxle_tube_24_05_in_4" />
+        <child link="tube_roller_system__custom__latheless___1_" />
+    </joint>
+    <joint name="tube_6" type="fixed">
+        <origin xyz="0 0 0" rpy="3.14159 -0 6.12323e-17" />
+        <axis xyz="-1 -2.22045e-16 -0" />
+        <parent link="deadaxle_tube_24_05_in" />
+        <child link="tube_roller_system__custom__latheless___11_" />
+    </joint>
+</robot>

@@ -1,0 +1,59 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 7.920656205420826,
+        "y": 7.356
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 8.04731646703849,
+        "y": 4.6860213912267525
+      },
+      "isLocked": false,
+      "linkedName": "Agressive-2-Cycle-Left 2"
+    },
+    {
+      "anchor": {
+        "x": 6.290385164051354,
+        "y": 5.296519258202568
+      },
+      "prevControl": {
+        "x": 8.288003906206676,
+        "y": 3.435338559735105
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Agressive-2-Cycle-Left 3"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.7593360995850614,
+      "rotationDegrees": 164.68
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 2.0,
+    "rotation": 177.138
+  },
+  "reversed": false,
+  "folder": "Agressive-2-Cycle-Left",
+  "idealStartingState": {
+    "velocity": 3.0,
+    "rotation": -90.29199546406859
+  },
+  "useDefaultConstraints": true
+}

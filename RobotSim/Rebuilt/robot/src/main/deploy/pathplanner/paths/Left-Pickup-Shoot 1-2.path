@@ -1,0 +1,59 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 3.7290888888888887,
+        "y": 7.357855555555556
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 6.16155679188461,
+        "y": 7.797769963544144
+      },
+      "isLocked": false,
+      "linkedName": "Left-Pickup-Shoot 1"
+    },
+    {
+      "anchor": {
+        "x": 7.674821683309556,
+        "y": 7.043238231098431
+      },
+      "prevControl": {
+        "x": 6.674821683309556,
+        "y": 7.043238231098431
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Left-Pickup-Shoot 2"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.05726141078838247,
+      "rotationDegrees": 0.6107550237269485
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 1.0,
+    "rotation": -89.19307054489751
+  },
+  "reversed": false,
+  "folder": "Left-Pickup-Shoot",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 1.8183029644517752
+  },
+  "useDefaultConstraints": true
+}

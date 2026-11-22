@@ -5,6 +5,7 @@
 package frc.robot.subsystems;
 
 import org.littletonrobotics.junction.AutoLogOutput;
+import org.littletonrobotics.junction.Logger;
 
 import com.ctre.phoenix6.configs.Slot0Configs;
 import com.ctre.phoenix6.configs.TalonFXConfiguration;
@@ -14,19 +15,20 @@ import com.ctre.phoenix6.controls.MotionMagicVoltage;
 import com.ctre.phoenix6.hardware.TalonFX;
 import com.ctre.phoenix6.signals.NeutralModeValue;
 
+import edu.wpi.first.math.system.plant.DCMotor;
 import edu.wpi.first.wpilibj.motorcontrol.Talon;
 import edu.wpi.first.wpilibj2.command.SubsystemBase;
 import frc.robot.Robot;
 import frc.robot.RobotMap;
 import frc.robot.util.ShooterConstants;
-import frc.robot.util.MotorSim;
+import frc.robot.util.MotorSimTalonFX;
 
 public class ShooterSubsystem extends SubsystemBase {
   /** Creates a new shooterSubsystem. */
 
   private TalonFX _shooterMotor = new TalonFX(RobotMap.shooterMotorID, Robot.CAN);
 
-  private MotorSim shooterSim;
+  private MotorSimTalonFX shooterSim;
 
   private Slot0Configs slot0ConfigsShooter = ShooterConstants.getSlot0ConfigsShooter();
 
@@ -36,11 +38,8 @@ public class ShooterSubsystem extends SubsystemBase {
   public ShooterSubsystem() {
     _shooterMotor.getConfigurator().apply(createTalonFXConfigurationObjectForshooter());
 
-    var status = _shooterMotor.getConfigurator().apply(createTalonFXConfigurationObjectForshooter());
-System.out.println("shooter apply status: " + status);
-
     if(!Robot.isReal()){
-      shooterSim = new MotorSim("shooter", _shooterMotor, 1);
+      shooterSim = new MotorSimTalonFX("shooter", _shooterMotor, 1, 2, DCMotor.getKrakenX44(2));
     }
 
   }
@@ -66,6 +65,8 @@ System.out.println("shooter apply status: " + status);
   public void periodic() {
     // This method will be called once per scheduler run
     shooterSim.updateMotor();
+    Logger.recordOutput("Shooter/StatorCurrent", _shooterMotor.getStatorCurrent().getValueAsDouble());
+Logger.recordOutput("Shooter/SupplyVoltage", _shooterMotor.getSupplyVoltage().getValueAsDouble());
   }
 
 public void setShooterMotorSpeed(double speed) {
@@ -73,7 +74,7 @@ public void setShooterMotorSpeed(double speed) {
 }
 
 public void shooterMotorVelPID(double speed){
-  _shooterMotor.setControl(_velocityMotionMagicVoltage.withVelocity(speed));
+  //_shooterMotor.setControl(_velocityMotionMagicVoltage.withVelocity(speed));
 }
   public void stopShooterMotor() {
     _shooterMotor.set(0);

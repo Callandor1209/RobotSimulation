@@ -7,6 +7,7 @@ import org.littletonrobotics.junction.AutoLogOutput;
 
 import com.ctre.phoenix6.SignalLogger;
 import com.ctre.phoenix6.Utils;
+import com.ctre.phoenix6.sim.ChassisReference;
 import com.ctre.phoenix6.swerve.SwerveDrivetrainConstants;
 import com.ctre.phoenix6.swerve.SwerveModuleConstants;
 import com.ctre.phoenix6.swerve.SwerveRequest;
@@ -25,6 +26,7 @@ import edu.wpi.first.math.kinematics.SwerveDriveKinematics;
 import edu.wpi.first.math.kinematics.SwerveModulePosition;
 import edu.wpi.first.math.numbers.N1;
 import edu.wpi.first.math.numbers.N3;
+import edu.wpi.first.math.system.plant.DCMotor;
 import edu.wpi.first.math.util.Units;
 import static edu.wpi.first.units.Units.MetersPerSecond;
 import static edu.wpi.first.units.Units.RadiansPerSecond;
@@ -37,6 +39,7 @@ import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.Subsystem;
 import edu.wpi.first.wpilibj2.command.sysid.SysIdRoutine;
 import frc.robot.Robot;
+import frc.robot.util.MotorSimTalonFX;
 import frc.robot.util.TunerConstants;
 import frc.robot.util.TunerConstants.TunerSwerveDrivetrain;
 
@@ -51,6 +54,15 @@ public class DrivetrainSubsystem extends TunerSwerveDrivetrain implements Subsys
 
     public static final double DRIVETRAIN_TRACKWIDTH_METERS = Units.inchesToMeters(19.75); // Roughly accurate
     public static final double DRIVETRAIN_WHEELBASE_METERS = Units.inchesToMeters(20.75);
+
+    public MotorSimTalonFX frontLeftDriveSim;
+    public MotorSimTalonFX frontLeftSteerSim;
+    public MotorSimTalonFX frontRightDriveSim;
+    public MotorSimTalonFX frontRightSteerSim;
+    public MotorSimTalonFX backLeftDriveSim;
+    public MotorSimTalonFX backLeftSteerSim;
+    public MotorSimTalonFX backRightDriveSim;
+    public MotorSimTalonFX backRightSteerSim;
 
     private final SwerveDriveKinematics m_kinematics = new SwerveDriveKinematics(
             new Translation2d(DRIVETRAIN_TRACKWIDTH_METERS / 2.0, DRIVETRAIN_WHEELBASE_METERS / 2.0), // Front left
@@ -174,6 +186,10 @@ public class DrivetrainSubsystem extends TunerSwerveDrivetrain implements Subsys
             SwerveDrivetrainConstants drivetrainConstants,
             SwerveModuleConstants<?, ?, ?>... modules) {
         super(drivetrainConstants, modules);
+        if (Utils.isSimulation()) {
+           startSimThread();
+           registerSwerveMotors();
+        }
         // configureAutoBuilder();
     }
 
@@ -198,7 +214,8 @@ public class DrivetrainSubsystem extends TunerSwerveDrivetrain implements Subsys
             SwerveModuleConstants<?, ?, ?>... modules) {
         super(drivetrainConstants, odometryUpdateFrequency, modules);
         if (Utils.isSimulation()) {
-            startSimThread();
+           startSimThread();
+           registerSwerveMotors();
         }
         // configureAutoBuilder();
     }
@@ -240,6 +257,7 @@ public class DrivetrainSubsystem extends TunerSwerveDrivetrain implements Subsys
                 modules);
         if (Utils.isSimulation()) {
            startSimThread();
+           registerSwerveMotors();
         }
         // configureAutoBuilder();
     }
@@ -322,6 +340,15 @@ public class DrivetrainSubsystem extends TunerSwerveDrivetrain implements Subsys
          * occurs during testing.
          */
         m_poseEstimator.update(getState().Pose.getRotation(), getState().ModulePositions);
+
+        frontLeftDriveSim.updateMotor();
+        frontLeftSteerSim.updateMotor();
+        frontRightDriveSim.updateMotor();
+        frontRightSteerSim.updateMotor();
+        backLeftDriveSim.updateMotor();
+        backLeftSteerSim.updateMotor();
+        backRightDriveSim.updateMotor();
+        backRightSteerSim.updateMotor();
     }
 
     @AutoLogOutput
@@ -366,7 +393,9 @@ public class DrivetrainSubsystem extends TunerSwerveDrivetrain implements Subsys
             /* use the measured time delta, get battery voltage from WPILib */
             //updateSimState(deltaTime, RobotController.getBatteryVoltage());  
 
+        if(Robot.NETWORK_TABLES != null){
         Robot.NETWORK_TABLES.periodic();
+        }
         });
         m_simNotifier.startPeriodic(kSimLoopPeriod);
     }
@@ -466,5 +495,16 @@ public class DrivetrainSubsystem extends TunerSwerveDrivetrain implements Subsys
 
     public void holdPosition() {
         setControl(Robot.SWERVE_REQUEST_BRAKE);
+    }
+
+    public void registerSwerveMotors(){
+        frontLeftDriveSim = new MotorSimTalonFX("frontLeftDrive",this.getModules()[0].getDriveMotor(), 6.75,1, DCMotor.getKrakenX60(1));
+        frontLeftSteerSim = new MotorSimTalonFX("frontLeftSteer",this.getModules()[0].getSteerMotor(), 21.4286,1, DCMotor.getKrakenX60(1)).withCANcoder(this.getModules()[0].getEncoder(), ChassisReference.CounterClockwise_Positive);
+        frontRightDriveSim = new MotorSimTalonFX("frontRightDrive",this.getModules()[1].getDriveMotor(), 6.75,1, DCMotor.getKrakenX60(1), ChassisReference.Clockwise_Positive);
+        frontRightSteerSim = new MotorSimTalonFX("frontRightSteer",this.getModules()[1].getSteerMotor(), 21.4286,1, DCMotor.getKrakenX60(1)).withCANcoder(this.getModules()[1].getEncoder(), ChassisReference.CounterClockwise_Positive);
+        backLeftDriveSim = new MotorSimTalonFX("backLeftDrive",this.getModules()[2].getDriveMotor(), 6.75,1, DCMotor.getKrakenX60(1));
+        backLeftSteerSim = new MotorSimTalonFX("backLeftSteer",this.getModules()[2].getSteerMotor(), 21.4286,1, DCMotor.getKrakenX60(1)).withCANcoder(this.getModules()[2].getEncoder(), ChassisReference.CounterClockwise_Positive);
+        backRightDriveSim = new MotorSimTalonFX("backRightDrive",this.getModules()[3].getDriveMotor(), 6.75,1, DCMotor.getKrakenX60(1), ChassisReference.Clockwise_Positive);
+        backRightSteerSim = new MotorSimTalonFX("backRightSteer",this.getModules()[3].getSteerMotor(), 21.4286,1, DCMotor.getKrakenX60(1)).withCANcoder(this.getModules()[3].getEncoder(), ChassisReference.CounterClockwise_Positive);
     }
 }
