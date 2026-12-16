@@ -60,7 +60,6 @@ public class IntakeRollerSubsystem extends SubsystemBase {
 
   @Override
   public void simulationPeriodic() {
-    intakeSim.updateMotor();
     
   }
 

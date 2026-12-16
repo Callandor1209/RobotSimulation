@@ -27,8 +27,8 @@ public class TurretConstants {
 
   public static Slot0Configs getSlot0Configs() {
     var slot0Config = new Slot0Configs();
-    slot0Config.kP = 60;
-    slot0Config.kD = 0;
+    slot0Config.kP = 30;
+    slot0Config.kD = 1;
     slot0Config.kG = 0;
     slot0Config.kS = .4;
 

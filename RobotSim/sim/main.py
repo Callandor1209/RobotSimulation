@@ -1,6 +1,7 @@
 import sys
 import ntcore
 import time
+import math
 
 # ============================================================================
 # TODO: REMOVE VIDEO RECORDING  [added for debugging the intake] -- BLOCK 1/4
@@ -18,7 +19,7 @@ from wpimath.system.plant import DCMotor
 # ============================================================================
 # TODO: REMOVE VIDEO RECORDING  -- BLOCK 2/4  (imports + master switch)
 # Flip this to False to turn OFF all recording (no renderer, no mp4, no overlay).
-RECORD = True
+RECORD = False
 import imageio  # pip install imageio imageio-ffmpeg
 import numpy as np  # for frame array conversion (torque overlay)
 # ============================================================================
@@ -44,10 +45,10 @@ xml = """
 <include file="C:\\RobotSimulation\\RobotSim\\xml\\Block CAD\\field.xml"/>
     <default>
         <default class="fuel">
-            <geom type="sphere" size="0.0751" mass="0.215"        friction="1.05 0.02 0.01"     solref="0.06 0.8"
-             solimp="0.2 0.75 0.07 0.5 2"
-             condim="6"
-             margin="0.001"/>
+            <geom type="sphere" size="0.0751" mass="0.215" friction="0.5 0.005 0.002" priority="2"
+             solref="0.01524 1.0"
+             solimp="0.7 0.7 0.001 0.5 2"
+             condim="6"/>
         </default>
     </default>
         <worldbody>
@@ -72,23 +73,177 @@ xml = """
 
 MJB_PATH = "C:\\RobotSimulation\\RobotSim\\sim\\compiled_model.mjb"
 import os
-# if os.path.exists(MJB_PATH):
-#     model = mujoco.MjModel.from_binary_path(MJB_PATH)  # type: ignore
-# else:
-model = mujoco.MjModel.from_xml_string(xml)  # type: ignore
+if os.path.exists(MJB_PATH):
+    model = mujoco.MjModel.from_binary_path(MJB_PATH)  # type: ignore
+else:
+    model = mujoco.MjModel.from_xml_string(xml)  # type: ignore
 
 
-# More grip on the flywheel: priority=1 makes the flywheel's contact settings win over the ball's soft "fuel" ones,
-# only where a ball touches the flywheel. Everything else keeps the normal ball settings.
-FLYWHEEL_FRICTION = 1.5      # sliding friction, higher = more grip (the balls use 1.05)
-FLYWHEEL_SOLREF = [0.015, 0.5]   # contact stiffness: lower first number = firmer (the balls use 0.06, very soft)
-body = model.jnt_bodyid[model.joint("flywheel_joint").id]
+# Grippy rollers: priority 3 beats the fuel's 2, so these friction values are the ones used where a ball touches them.
+# They copy the fuel's solref/solimp, so the ball still squashes like the real one; only the grip changes.
+FUEL_SOLREF = [0.01524, 1.0]
+FUEL_SOLIMP = [0.7, 0.7, 0.001, 0.5, 2]
+GRIP_JOINTS = {"flywheel_joint": 1.5, "intake_lower_joint": 1.3, "intake_upper_joint": 1.3,
+               "kicker1_joint": 1.3, "kicker2_joint": 1.3, "kicker3_joint": 1.3}
+for jointName, gripFriction in GRIP_JOINTS.items():
+    body = model.jnt_bodyid[model.joint(jointName).id]
+    for g in range(model.ngeom):
+        if model.geom_bodyid[g] == body:
+            model.geom_priority[g] = 3
+            model.geom_friction[g] = [gripFriction, 0.02, 0.01]
+            model.geom_solref[g] = FUEL_SOLREF
+            model.geom_solimp[g] = FUEL_SOLIMP
+# The hood is a gear centred on the flywheel shaft, so it has to pivot there. The CAD mate puts its pivot
+# 0.177 m away, which swings the hood away from the ball when it moves. Moving the body keeps it in place.
+# Safe to run every start: once the hood sits on the flywheel shaft, the offset is zero.
+hoodBody = model.body("hood_joint_link").id
+flywheelBody = model.body("flywheel_joint_link").id
+hoodOffset = model.body_pos[flywheelBody] - model.body_pos[hoodBody]
+model.body_pos[hoodBody] += hoodOffset
+model.body_ipos[hoodBody] -= hoodOffset
+for g in range(model.body_geomadr[hoodBody], model.body_geomadr[hoodBody] + model.body_geomnum[hoodBody]):
+    model.geom_pos[g] -= hoodOffset
+
+# Swerve wheels: the CAD wheel collision is a many-sided hull, so at speed the robot rattles up and down on the
+# flat sides, the wheels keep leaving the carpet and spin free (top speed was ~2.7 m/s instead of ~4.5).
+# Swap each wheel's tread for a real cylinder the same size, lined up with its drive axle.
+# Safe to run every start: once a wheel is a cylinder it is skipped.
+for wheel in ["fl", "fr", "bl", "br"]:
+    joint = model.joint(wheel + "Drive_joint").id
+    body = model.jnt_bodyid[joint]
+    axis = model.jnt_axis[joint] / np.linalg.norm(model.jnt_axis[joint])
+    wheelGeoms = [g for g in range(model.ngeom) if model.geom_bodyid[g] == body and model.geom_contype[g] != 0]
+    if len(wheelGeoms) == 0 or any(model.geom_type[g] == mujoco.mjtGeom.mjGEOM_CYLINDER for g in wheelGeoms):  # type: ignore
+        continue
+    tread = max(wheelGeoms, key=lambda g: model.geom_rbound[g])
+    mesh = model.geom_dataid[tread]
+    rotation = np.zeros(9)
+    mujoco.mju_quat2Mat(rotation, model.geom_quat[tread])  # type: ignore
+    verts = model.mesh_vert[model.mesh_vertadr[mesh]:model.mesh_vertadr[mesh] + model.mesh_vertnum[mesh]]
+    verts = verts @ rotation.reshape(3, 3).T + model.geom_pos[tread] - model.jnt_pos[joint]
+    along = verts @ axis
+    radius = np.max(np.linalg.norm(verts - np.outer(along, axis), axis=1))
+    halfWidth = (along.max() - along.min()) / 2
+    center = model.jnt_pos[joint] + axis * (along.max() + along.min()) / 2
+    # cylinder's own axis is z, so turn z onto the axle
+    v = np.cross([0, 0, 1], axis)
+    q = np.array([1 + axis[2], v[0], v[1], v[2]]) if axis[2] > -0.999 else np.array([0, 1, 0, 0])
+    for g in wheelGeoms:
+        if g != tread:
+            model.geom_contype[g] = 0
+            model.geom_conaffinity[g] = 0
+    model.geom_type[tread] = mujoco.mjtGeom.mjGEOM_CYLINDER  # type: ignore
+    model.geom_dataid[tread] = -1
+    model.geom_size[tread] = [radius, halfWidth, 0]
+    model.geom_pos[tread] = center
+    model.geom_quat[tread] = q / np.linalg.norm(q)
+    model.geom_rbound[tread] = np.hypot(radius, halfWidth)
+    model.geom_aabb[tread] = [0, 0, 0, radius, radius, halfWidth]
+    print(f"{wheel} wheel -> cylinder r={radius:.4f} m, width={2 * halfWidth:.4f} m")
+
+# Wheel grip: nitrile tread on carpet grips at about 1.2 (the Wheel COF in PathPlanner), more than MuJoCo's default 1.0.
+# Runs every start, so it also reaches wheels already turned into cylinders in compiled_model.mjb.
+WHEEL_FRICTION = 1.2
+for wheel in ["fl", "fr", "bl", "br"]:
+    body = model.jnt_bodyid[model.joint(wheel + "Drive_joint").id]
+    for g in range(model.ngeom):
+        if model.geom_bodyid[g] == body and model.geom_type[g] == mujoco.mjtGeom.mjGEOM_CYLINDER:  # type: ignore
+            model.geom_friction[g][0] = WHEEL_FRICTION
+
+# Bumpers: real bumper fabric slides over the bump's plastic and the field walls (friction about 0.3). With the
+# default 1.0 the bumper catches the bump's ramp and crest and the robot stalls on top of it.
+# Priority 4 beats everything else on the field, so this friction is the one used wherever the bumper touches.
+BUMPER_MESHES = ["Fabric"]
 for g in range(model.ngeom):
-    if model.geom_bodyid[g] == body:
-        model.geom_priority[g] = 1
-        model.geom_friction[g] = [FLYWHEEL_FRICTION, 0.02, 0.01]
-        model.geom_solref[g] = FLYWHEEL_SOLREF
-#     mujoco.mj_saveModel(model, MJB_PATH, None)  # type: ignore
+    if model.geom_type[g] == mujoco.mjtGeom.mjGEOM_MESH and model.mesh(model.geom_dataid[g]).name in BUMPER_MESHES:  # type: ignore
+        model.geom_priority[g] = 4
+        model.geom_friction[g] = [0.3, 0.005, 0.0001]
+
+# Shooter path: the fuel is slippery (0.5) so the pile spreads and the robot isn't held back by balls rubbing on it.
+# The parts a ball slides along on its way out of the shooter keep the old fuel contact instead, so shots are the same
+# as before. Priority 3 beats the fuel's 2, and the higher priority geom decides the whole contact (friction, rolling,
+# softness), so all of it is copied. Only these few parts change, so it costs next to nothing.
+# The flywheel and kickers already have their own grip above. Delete compiled_model.mjb after changing this list.
+SHOOTER_PATH_JOINTS = ["turret_joint", "hood_joint", "indexer_joint"]
+OLD_FUEL_FRICTION = [1.05, 0.005, 0.002]
+for jointName in SHOOTER_PATH_JOINTS:
+    body = model.jnt_bodyid[model.joint(jointName).id]
+    for g in range(model.ngeom):
+        if model.geom_bodyid[g] == body and model.geom_priority[g] < 3:
+            model.geom_priority[g] = 3
+            model.geom_friction[g] = OLD_FUEL_FRICTION
+            model.geom_condim[g] = 6
+            model.geom_solref[g] = FUEL_SOLREF
+            model.geom_solimp[g] = FUEL_SOLIMP
+
+# Intake vs carpet: the intake's zero angle in the CAD is off, so in the sim it reaches the carpet at about 0.165
+# rotations instead of the real robot's ~0.245. The robot code keeps driving it to 0.245, so it pushed into the carpet
+# and lifted the front of the robot: the robot sat 6.5 deg nose-up on its intake with the front wheels carrying nothing
+# and accelerated on two wheels (tested on this exact model: 1.5 s to reach 4 m/s instead of 1.1 s).
+# Fix: the intake doesn't collide with the carpet. It still hits balls and every other field element (bump, walls...).
+# Collision bits: carpet and robot stay 1, intake is 2, balls are 1+2, other field parts also accept 2.
+# The real fix is correcting the intake fold angle in fix_urdf.py. Delete compiled_model.mjb after changing this.
+INTAKE_JOINTS = ["baseplate_joint", "deploy_joint", "intake_tilt_joint", "deploy_lower_link_joint"]
+intakeBodies = set(model.jnt_bodyid[model.joint(jointName).id] for jointName in INTAKE_JOINTS)
+chassisBody = model.body("chassis").id
+for g in range(model.ngeom):
+    if model.geom_contype[g] == 0 and model.geom_conaffinity[g] == 0:
+        continue   # visual only
+    body = model.geom_bodyid[g]
+    bodyName = model.body(body).name
+    if body in intakeBodies:
+        model.geom_contype[g] = 2
+        model.geom_conaffinity[g] = 2
+    elif bodyName.startswith("ball"):
+        model.geom_contype[g] = 3
+        model.geom_conaffinity[g] = 3
+    elif model.body_rootid[body] != chassisBody and "carpet" not in bodyName:
+        model.geom_conaffinity[g] |= 2
+# Intake stops: with the carpet and robot frame no longer touching it, nothing holds the intake. Disabled, it fell
+# backwards to -0.335; extended, it sagged to 0.283, outside "Extend Intake Command"'s 0.245 +- 0.025 window.
+# Stops at 0 (stowed) and 0.25 (extended) hold it where the robot code expects. Mechanism rotations = joint radians / 2pi
+# (checked against the robot code's IntakePivotMotorPosition: the disabled fall reads -0.335 here and in the log).
+DEPLOY_STOWED_STOP = 0.0
+DEPLOY_EXTENDED_STOP = 0.25
+deployJoint = model.joint("deploy_joint").id
+model.jnt_limited[deployJoint] = 1
+model.jnt_range[deployJoint] = [DEPLOY_STOWED_STOP * 2 * math.pi - 0.02, DEPLOY_EXTENDED_STOP * 2 * math.pi]
+
+# Robot weight: scale every part of the robot (not the balls or field) so the total matches the real robot as driven,
+# battery and bumpers included. Safe to run every start: once the total matches, the scale is 1.
+ROBOT_WEIGHT_LB = 110.0
+robotBodies = [b for b in range(model.nbody) if model.body_rootid[b] == model.body("chassis").id]
+robotMass = sum(model.body_mass[b] for b in robotBodies)
+massScale = ROBOT_WEIGHT_LB * 0.45359 / robotMass
+if abs(massScale - 1) > 0.001:
+    for b in robotBodies:
+        model.body_mass[b] *= massScale
+        model.body_inertia[b] *= massScale
+    print(f"robot mass {robotMass / 0.45359:.1f} lb -> {ROBOT_WEIGHT_LB:.1f} lb")
+
+    # Flywheel drag: the real flywheel has bearing and air drag that kS and kV in ShooterConstants are tuned to hold
+# against. Without it the sim flywheel spins about 1.3 rot/s past its target and ShooterRevCommand never finishes
+# (it waits for 0.5), so the indexer never feeds. Two Krakens, so twice the torque per amp.
+KRAKEN_KT = 9.37 / 483  # N*m per amp
+FLYWHEEL_KS = 2.05      # amps, ShooterConstants kS
+FLYWHEEL_KV = 0.2       # amps per rot/s, ShooterConstants kV
+flywheelDof = model.jnt_dofadr[model.joint("flywheel_joint").id]
+model.dof_frictionloss[flywheelDof] = 2 * KRAKEN_KT * FLYWHEEL_KS
+model.dof_damping[flywheelDof] = 2 * KRAKEN_KT * FLYWHEEL_KV / (2 * math.pi)
+
+# Flywheel inertia: the real flywheel loses about 7% speed per shot, the sim one 11%, so the real one has about
+# 1.5x the inertia (weights, pulleys and motor rotors the CAD doesn't carry). Armature adds it on the joint.
+FLYWHEEL_EXTRA_INERTIA = 0.0009  # kg*m^2, on top of the CAD's 0.00128
+model.dof_armature[flywheelDof] = FLYWHEEL_EXTRA_INERTIA
+
+# Fuel colour: the game's fuel is yellow. Set every start, so it works on an existing compiled_model.mjb too, and the
+# recording uses the same model, so the video gets it as well.
+FUEL_COLOR = [1.0, 0.85, 0.0, 1.0]
+for g in range(model.ngeom):
+    if model.body(model.geom_bodyid[g]).name.startswith("ball"):
+        model.geom_rgba[g] = FUEL_COLOR
+
+mujoco.mj_saveModel(model, MJB_PATH, None)  # type: ignore
 
 
 # The XML's own joint damping, so the motor back-EMF damping can be added on top of it every step
@@ -111,6 +266,7 @@ drivePositions = table.getDoubleArrayTopic("drivePositions").publish()
 driveVelocities = table.getDoubleArrayTopic("driveVelocities").publish()
 
 robotPosition = table.getStructTopic("robotPosition", Pose3d).publish()
+robotSpeed = table.getDoubleTopic("robotSpeed").publish()   # true ground speed of the robot, m/s
 
 subsystemArraySub = table.getStringArrayTopic("subsystemArray").subscribe([])
 
@@ -127,7 +283,7 @@ expectedSubsystems = 0
 
 # AdvantageScope display offset: shifts published poses (robot + fuel) in z so
 # they line up with the AS field model, WITHOUT changing the MuJoCo physics.
-AS_Z_OFFSET = -0.125
+AS_Z_OFFSET = 0
 
 
 inst.setServer("localhost")
@@ -139,11 +295,10 @@ print(f"Data arena: {data.narena / 1e6:.0f} MB")
 # ============================================================================
 # TODO: REMOVE VIDEO RECORDING  -- BLOCK 3/4  (renderer + writer + camera setup)
 # Records the sim to sim.mp4. Delete this whole block when done debugging.
-_rec_renderer = None
-_rec_video = None
-if RECORD:
-    _rec_renderer = mujoco.Renderer(model, height=720, width=1280)  # type: ignore
-    _rec_video = imageio.get_writer(f"C:\\RobotSimulation\\RobotSim\\sim\\sim_{int(time.time())}.mp4", fps=50, macro_block_size=None)
+# While the sim runs it only saves where everything is (a few KB a frame), so the sim keeps up with real time and
+# PathPlanner doesn't fall behind. The video is drawn from those saved frames after the run, when Python shuts down.
+_rec_frames = []        # (qpos, overlay lines) every _REC_EVERY steps
+_rec_video_path = f"C:\\RobotSimulation\\RobotSim\\sim\\sim_{int(time.time())}.mp4"
 _rec_frame_i = 0
 _REC_EVERY = 5          # timestep 0.004 * 5 = 0.02s -> 50 fps. Bump to 10 if it drags.
 
@@ -152,7 +307,7 @@ _REC_EVERY = 5          # timestep 0.004 * 5 = 0.02s -> 50 fps. Bump to 10 if it
 _rec_cam = mujoco.MjvCamera()                               # type: ignore
 _rec_cam.type = mujoco.mjtCamera.mjCAMERA_TRACKING          # type: ignore
 _rec_cam.trackbodyid = model.body("chassis").id
-_rec_cam.distance = 2.0     # zoom: smaller = closer to the intake
+_rec_cam.distance = 12.0     # zoom: smaller = closer to the intake
 _rec_cam.azimuth = 90       # spin around the robot
 _rec_cam.elevation = -40    # tilt down
 
@@ -215,14 +370,58 @@ def _rec_ball_roller_loads():
     return out
 # ============================================================================
 
+# Shooter efficiency: MuJoCo hands the ball less of the flywheel's speed than a real shooter does (about a third of
+# the rim speed). When a ball leaves the flywheel its speed is multiplied by this, so shots match the real robot.
+# 1.0 = off. Set it from one real shot: the speed your real robot needs from a known distance, divided by the
+# ball speed leaving the shooter in the sim for the same RPS and hood angle.
+SHOT_EFFICIENCY = 1.1
+flywheelBody = model.jnt_bodyid[model.joint("flywheel_joint").id]
+onFlywheel = set()
+lastBoost = {}
+def boostShots(ids):
+    global onFlywheel
+    if SHOT_EFFICIENCY == 1.0:
+        return
+    n = data.ncon
+    g1, g2 = data.contact.geom1[:n], data.contact.geom2[:n]
+    b1, b2 = model.geom_bodyid[g1], model.geom_bodyid[g2]
+    touching = set(b2[b1 == flywheelBody].tolist()) | set(b1[b2 == flywheelBody].tolist())
+    for i in onFlywheel - touching:          # balls that just came off the flywheel
+        if data.time - lastBoost.get(i, -1.0) < 0.5:
+            continue                         # a ball can touch on and off while it's in the shooter: once per shot
+        adr = model.body_dofadr[i]
+        data.qvel[adr:adr + 3] *= SHOT_EFFICIENCY
+        lastBoost[i] = data.time
+    onFlywheel = touching & ballSet
+
+def _rec_write_video():
+    renderer = mujoco.Renderer(model, height=720, width=1280)  # type: ignore
+    video = imageio.get_writer(_rec_video_path, fps=50, macro_block_size=None)
+    playback = mujoco.MjData(model)  # type: ignore
+    print(f"Drawing {len(_rec_frames)} frames to {_rec_video_path} ...")
+    for n, (qpos, lines) in enumerate(_rec_frames):
+        playback.qpos[:] = qpos
+        mujoco.mj_forward(model, playback)  # type: ignore
+        renderer.update_scene(playback, camera=_rec_cam)
+        img = Image.fromarray(renderer.render())
+        draw = ImageDraw.Draw(img)
+        y = 10
+        for line in lines:
+            draw.text((12, y), line, fill=(255, 255, 0), font=_rec_font, stroke_width=2, stroke_fill=(0, 0, 0))
+            y += 34
+        video.append_data(np.asarray(img))
+        if n % 500 == 0:
+            print(f"  frame {n} / {len(_rec_frames)}")
+    video.close()
+    print(f"Saved {_rec_video_path}")
+
 def triggerShutdown():
-    # --- TODO: REMOVE VIDEO RECORDING -- BLOCK 4a/4 (finalize the mp4) ---
-    if RECORD and _rec_video is not None:
+    # --- TODO: REMOVE VIDEO RECORDING -- BLOCK 4a/4 (draw and save the mp4) ---
+    if RECORD and len(_rec_frames) > 0:
         try:
-            _rec_video.close()
-            print("Saved sim.mp4")
-        except Exception:
-            pass
+            _rec_write_video()
+        except Exception as e:
+            print(f"Video failed: {e}")
     # --------------------------------------------------------------------
     sys.exit(0)
 
@@ -240,37 +439,113 @@ def collectIds():
     return ball_ids
 
 
-def main():
-    # --- TODO: REMOVE VIDEO RECORDING -- BLOCK 4b/4 (needed to write the counter) ---
-    global _rec_frame_i
-    # -------------------------------------------------------------------------------
+# Clock mode: the physics follows the robot code's clock (real time). Each loop works out how far real time has
+# moved on and runs as many 4 ms physics steps as it takes to catch up, so the robot never falls behind PathPlanner's
+# clock even when a loop is slow. The robot code is never paused, so CTRE's Talon sims keep running normally.
+STEP = model.opt.timestep        # 0.004 s
+MAX_CATCHUP = 25                 # most steps in one loop (0.1 s); if it is further behind than this, it skips ahead
+simLagPub = table.getDoubleTopic("simLag").publish()   # how far the physics is behind real time, s (should stay ~0)
+simSpeedPub = table.getDoubleTopic("simSpeed").publish()   # sim time / real time over the last second (below 1.0 = skipping physics)
 
+
+def physicsStep(ids):
+    # One 4 ms physics step with the latest motor voltages from the robot code
+    global _rec_frame_i
+    logSubsystems()
+    mujoco.mj_step(model,data) # type: ignore 
+    boostShots(ids)
+
+    # --- TODO: REMOVE VIDEO RECORDING -- BLOCK 4c/4 (grab a frame) ---
+    _rec_frame_i += 1
+    if RECORD and _rec_frame_i % _REC_EVERY == 0:
+        # Commanded motor torque (sum over driven actuators):
+        _rec_cmd = sum(float(data.actuator(a).force[0]) for a in _rec_intake_acts)
+        # Resisting/contact torque on each roller joint:
+        _rec_react = {j: float(data.joint(j).qfrc_constraint[0]) for j in _rec_intake_joints}
+
+        _rec_lines = [f"cmd torque: {_rec_cmd:+.3f} N*m"]
+        for j in _rec_intake_joints:
+            _rec_lines.append(f"react {j}: {_rec_react[j]:+.3f} N*m")
+
+        # Per-ball load from the rollers (only balls actually in contact).
+        # Fz is the vertical force -- positive = roller pushing the ball UP.
+        _rec_loads = _rec_ball_roller_loads()
+        if _rec_loads:
+            _rec_lines.append(f"-- balls on roller: {len(_rec_loads)} --")
+            _rec_ranked = sorted(_rec_loads.items(), key=lambda kv: -kv[1][0])
+            for _bid, (_F, _Fz, _T) in _rec_ranked[:_REC_MAX_BALLS_SHOWN]:
+                _rec_lines.append(
+                    f"{model.body(_bid).name}: F={_F:5.1f} Fz={_Fz:+5.1f} N  tau={_T:.3f} N*m")
+        else:
+            _rec_lines.append("-- no ball on roller --")
+
+        _rec_frames.append((data.qpos.copy(), _rec_lines))   # drawn into the video after the run
+    # ----------------------------------------------------------------
+
+
+def printPhysicsLoad():
+    # TEMP: once a second, how long one physics step takes and which pairs of bodies have the most contacts
+    t0 = time.perf_counter()
+    mujoco.mj_forward(model, data)  # type: ignore
+    stepMs = (time.perf_counter() - t0) * 1000
+    pairs = {}
+    for i in range(data.ncon):
+        c = data.contact[i]
+        b1 = model.body(model.geom_bodyid[c.geom1]).name
+        b2 = model.body(model.geom_bodyid[c.geom2]).name
+        if b1.startswith("ball"): b1 = "ball"
+        if b2.startswith("ball"): b2 = "ball"
+        key = " / ".join(sorted([b1, b2]))
+        pairs[key] = pairs.get(key, 0) + 1
+    top = sorted(pairs.items(), key=lambda kv: -kv[1])[:4]
+    print(f"Physics load: {stepMs:.1f} ms per step (need < 4), {data.ncon} contacts, {data.nefc} constraint rows, "
+          f"{data.solver_niter[0]} solver iterations | most contacts: " + ", ".join(f"{k} {v}" for k, v in top))
+
+def main():
     connectionCounter = 0
 
+    global ballSet
     ids = collectIds()
+    ballSet = set(ids)
 
-    timesRun = 0    
-
-    previousLoopTime = 0
-
-
+    timesRun = 0
     x = 0
+    clockStart = None            # real time that lines up with data.time = 0
+    lastLagWarning = 0.0
+    speedClock = time.perf_counter()
+    speedSimTime = data.time
 
-    #This is the main "periodic" loop, no lockstep has been given yet
     while True:
         timesRun += 1
         if(timesRun % 2500 == 0):   # every ~10 s
-            print(f"Python memory: {_proc.memory_info().rss / 1e6:.0f} MB  steps: {timesRun}")
+            print(f"Python memory: {_proc.memory_info().rss / 1e6:.0f} MB  sim time: {data.time:.1f} s")
         start_time = time.perf_counter()
 
         if(inst.isConnected() == False):
             connectionCounter += 1
+            clockStart = None        # start the clock again when the robot code comes back
             time.sleep(0.02)
         else:
             if(len(subsystemArraySub.get()) != expectedSubsystems):
                 setUpSubsystems()
-            connectionCounter = 0  
-            if(x > 24):   # fuel poses at 10 Hz, they are a big array and only for AdvantageScope
+            connectionCounter = 0
+            if clockStart is None:
+                clockStart = time.perf_counter() - data.time
+
+            # catch the physics up to real time
+            behind = (time.perf_counter() - clockStart) - data.time
+            steps = int(behind / STEP)
+            if steps > MAX_CATCHUP:
+                # too far behind to catch up (e.g. Windows froze for a moment): skip the clock ahead instead of spiralling
+                if time.perf_counter() - lastLagWarning > 5:
+                    print(f"Sim fell {behind:.2f} s behind real time; skipping ahead")
+                    lastLagWarning = time.perf_counter()
+                clockStart += (steps - MAX_CATCHUP) * STEP
+                steps = MAX_CATCHUP
+            for _ in range(steps):
+                physicsStep(ids)
+
+            if(x > 8):   # fuel poses at 10 Hz, they are a big array and only for AdvantageScope
                 poseArray = []
                 for i in ids:
                     # AS display offset: shift published z down to match the AS field model.
@@ -281,63 +556,25 @@ def main():
                 x = 0
             x += 1
             logSwerveModules()
-            logSubsystems()
-            mujoco.mj_step(model,data) # type: ignore 
-
-            # --- TODO: REMOVE VIDEO RECORDING -- BLOCK 4c/4 (grab a frame) ---
-            _rec_frame_i += 1
-            if RECORD and _rec_frame_i % _REC_EVERY == 0:
-                _rec_renderer.update_scene(data, camera=_rec_cam)
-                _rec_pixels = _rec_renderer.render()
-
-                # Commanded motor torque (sum over driven actuators):
-                _rec_cmd = sum(float(data.actuator(a).force[0]) for a in _rec_intake_acts)
-                # Resisting/contact torque on each roller joint:
-                _rec_react = {j: float(data.joint(j).qfrc_constraint[0]) for j in _rec_intake_joints}
-
-                _rec_img = Image.fromarray(_rec_pixels)
-                _rec_draw = ImageDraw.Draw(_rec_img)
-                _rec_lines = [f"cmd torque: {_rec_cmd:+.3f} N*m"]
-                for j in _rec_intake_joints:
-                    _rec_lines.append(f"react {j}: {_rec_react[j]:+.3f} N*m")
-
-                # Per-ball load from the rollers (only balls actually in contact).
-                # Fz is the vertical force -- positive = roller pushing the ball UP.
-                _rec_loads = _rec_ball_roller_loads()
-                if _rec_loads:
-                    _rec_lines.append(f"-- balls on roller: {len(_rec_loads)} --")
-                    _rec_ranked = sorted(_rec_loads.items(), key=lambda kv: -kv[1][0])
-                    for _bid, (_F, _Fz, _T) in _rec_ranked[:_REC_MAX_BALLS_SHOWN]:
-                        _rec_lines.append(
-                            f"{model.body(_bid).name}: F={_F:5.1f} Fz={_Fz:+5.1f} N  tau={_T:.3f} N*m")
-                else:
-                    _rec_lines.append("-- no ball on roller --")
-
-                _rec_y = 10
-                for _rec_line in _rec_lines:
-                    _rec_draw.text((12, _rec_y), _rec_line, fill=(255, 255, 0),
-                                   font=_rec_font, stroke_width=2, stroke_fill=(0, 0, 0))
-                    _rec_y += 34
-                _rec_video.append_data(np.asarray(_rec_img))
-            # ----------------------------------------------------------------
-
+            simLagPub.set((time.perf_counter() - clockStart) - data.time)
+            # sim speed readout, once a second
+            if time.perf_counter() - speedClock >= 1.0:
+                simSpeedPub.set((data.time - speedSimTime) / (time.perf_counter() - speedClock))
+                printPhysicsLoad()   # TEMP: what the physics is busy with, delete when the lag is found
+                speedClock = time.perf_counter()
+                speedSimTime = data.time
             inst.flush()
+
         if(connectionCounter > 100):    
             print("Python out")
             triggerShutdown()
-        timer = 0
-        end_time = time.perf_counter()
-        timer = end_time - start_time
-        #print(timer)
-        if(timer <= 0.004 - previousLoopTime ): 
-            time.sleep(0.004 - previousLoopTime - timer)
-        end_time = time.perf_counter()
-        timer = end_time - start_time
-        periodicLoopTime.set(timer)
-        if(timer - 0.004 > 0):
-            previousLoopTime = timer - 0.004
-        else:
-            previousLoopTime = 0
+
+        # sleep until the next physics step is due
+        if clockStart is not None:
+            wait = (clockStart + data.time + STEP) - time.perf_counter()
+            if wait > 0:
+                time.sleep(wait)
+        periodicLoopTime.set(time.perf_counter() - start_time)
 
 
 def logSwerveModules():
@@ -385,11 +622,15 @@ def logSwerveModules():
     pos = data.body("chassis").xpos
     quat = data.body("chassis").xquat
 
-    translation = Translation3d(pos[0], pos[1], pos[2] - 0.18)  # AS display offset
+    translation = Translation3d(pos[0], pos[1], pos[2] )  # AS display offset
     rotation = Rotation3d(Quaternion(quat[0], quat[1], quat[2], quat[3]))
 
     pose = Pose3d(translation,rotation)
     robotPosition.set(pose)
+
+    # the free joint's first three velocities are the chassis moving across the field (world frame)
+    chassisVel = data.joint("chassis_base").qvel
+    robotSpeed.set(math.hypot(chassisVel[0], chassisVel[1]))
 
 
 def logSubsystems():
@@ -438,4 +679,7 @@ def setUpSubsystems():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except KeyboardInterrupt:   # Ctrl+C still saves the video
+        triggerShutdown()

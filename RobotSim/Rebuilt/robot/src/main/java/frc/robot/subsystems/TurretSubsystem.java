@@ -45,11 +45,11 @@ public class TurretSubsystem extends SubsystemBase {
   private final CANcoderConfiguration _CANcoderConfiguration = this.createCANcoderConfigurationObject();
   private Pose2d pose2d = Robot.DRIVETRAIN_SUBSYSTEM.getState().Pose;
 
-  private MotorSimTalonFX turretSim;
+  public MotorSimTalonFX turretSim;
 
   private CANcoderConfiguration createCANcoderConfigurationObject() {
     CANcoderConfiguration cc_cfg = new CANcoderConfiguration();
-    cc_cfg.MagnetSensor.withMagnetOffset(TurretConstants.MAGNET_OFFSET);
+    cc_cfg.MagnetSensor.withMagnetOffset(Robot.isSimulation() ? 0 : TurretConstants.MAGNET_OFFSET);
     cc_cfg.MagnetSensor.SensorDirection = SensorDirectionValue.Clockwise_Positive;
     return cc_cfg;
   }
@@ -87,7 +87,7 @@ public class TurretSubsystem extends SubsystemBase {
     _CANcoder.getConfigurator().apply(_CANcoderConfiguration);
 
     if(!Robot.isReal()){
-      turretSim = new MotorSimTalonFX("turret", _turretMotor, 5.5,1, DCMotor.getKrakenX60(1)).withCANcoder(_CANcoder, ChassisReference.Clockwise_Positive, 1);
+      turretSim = new MotorSimTalonFX("turret", _turretMotor,  5.5,1, DCMotor.getKrakenX60(1),ChassisReference.Clockwise_Positive).withCANcoder(_CANcoder, ChassisReference.CounterClockwise_Positive, 1);
 
     }
 
@@ -225,7 +225,6 @@ public class TurretSubsystem extends SubsystemBase {
     Logger.recordOutput("Own Zoe", Robot.FIELD_ZONES.isInOwnAllianceZone());
     if (Robot.FIELD_ZONES.isInOwnAllianceZone()) {
       pose2d = Robot.DRIVETRAIN_SUBSYSTEM.getWPIEstimatorPose();
-      System.out.println("pose" + pose2d.getX());
 
       if (Robot.VISION_LOCALIZATION_SUBSYSTEM.turretHasTarget()) {
         targetAngle = calculateGoalTrackingAngle2d();
@@ -334,7 +333,6 @@ public class TurretSubsystem extends SubsystemBase {
 
   @Override
   public void simulationPeriodic() {
-    turretSim.updateMotor();
   }
 
 }

@@ -131,8 +131,6 @@ public class FieldZones {
     public void fieldZonesPeriodic() {
         if (Robot.DRIVETRAIN_SUBSYSTEM.getWPIEstimatorPose() != null) {
             getPointFieldZone(Robot.DRIVETRAIN_SUBSYSTEM.getWPIEstimatorPose().getTranslation());
-            System.out.println("Field zone pose " + Robot.DRIVETRAIN_SUBSYSTEM.getWPIEstimatorPose().getTranslation().getX());
-            System.out.println(getCurrentFieldZone().getZone().name());
             isInRetractZone = setIsRetractZone(Robot.DRIVETRAIN_SUBSYSTEM.getWPIEstimatorPose().getTranslation());
             isInDepotZone = setIsDepotZone(Robot.DRIVETRAIN_SUBSYSTEM.getWPIEstimatorPose().getTranslation());
         }

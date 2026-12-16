@@ -52,7 +52,7 @@ public class IndexerSubsystem extends SubsystemBase {
     _kickerMotor.getConfigurator().apply(createTalonFXConfigurationObjectForKicker());
     if (Robot.isSimulation()) {
       kickerSim = new MotorSimTalonFX("kicker1", _kickerMotor, 2,1, DCMotor.getKrakenX60(1));
-      indexerSim = new MotorSimTalonFX("indexer", _spindexerMotor, 2,1, DCMotor.getKrakenX60(1));
+      indexerSim = new MotorSimTalonFX("indexer", _spindexerMotor, -2,1, DCMotor.getKrakenX60(1));
     }
     
 
@@ -172,7 +172,5 @@ public class IndexerSubsystem extends SubsystemBase {
 
   @Override
   public void simulationPeriodic() {
-    kickerSim.updateMotor();
-    indexerSim.updateMotor();
   }
 }

@@ -10,11 +10,14 @@ import org.littletonrobotics.junction.LoggedRobot;
 import org.littletonrobotics.junction.Logger;
 import org.littletonrobotics.junction.networktables.NT4Publisher;
 import org.littletonrobotics.junction.wpilog.WPILOGWriter;
+import org.photonvision.PhotonCamera;
 
 import com.ctre.phoenix6.CANBus;
 import com.ctre.phoenix6.Utils;
+import com.ctre.phoenix6.hardware.TalonFX;
 import com.ctre.phoenix6.swerve.SwerveModule.DriveRequestType;
 import com.ctre.phoenix6.swerve.SwerveRequest;
+import com.pathplanner.lib.auto.AutoBuilder;
 import com.pathplanner.lib.pathfinding.LocalADStar;
 import com.pathplanner.lib.pathfinding.Pathfinding;
 
@@ -22,6 +25,7 @@ import edu.wpi.first.wpilibj.BuiltInAccelerometer;
 import edu.wpi.first.wpilibj.DriverStation;
 import edu.wpi.first.wpilibj.DriverStation.Alliance;
 import edu.wpi.first.wpilibj.GenericHID.RumbleType;
+import edu.wpi.first.wpilibj.RobotController;
 import edu.wpi.first.wpilibj.Timer;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.CommandScheduler;
@@ -68,6 +72,7 @@ import frc.robot.tests.TestOrchestrator;
 import frc.robot.util.Field.FieldZones;
 import frc.robot.util.GameStates;
 import frc.robot.util.MechanismSim;
+import frc.robot.util.MotorSimTalonFX;
 import frc.robot.util.NetworkTables;
 import frc.robot.util.constants.Constants;
 import frc.robot.util.constants.HoodConstants;
@@ -89,7 +94,7 @@ public class Robot extends LoggedRobot {
       .withDriveRequestType(DriveRequestType.OpenLoopVoltage); // Use open-loop control for drive motors
   public static final SwerveRequest.SwerveDriveBrake SWERVE_REQUEST_BRAKE = new SwerveRequest.SwerveDriveBrake();
   public static final DrivetrainSubsystem DRIVETRAIN_SUBSYSTEM = TunerConstantsBotC.createDrivetrain();
-    public static final NetworkTables NETWORK_TABLES = new NetworkTables();
+    public static final NetworkTables NETWORK_TABLES = new NetworkTables().withAdvantageKitLogging();
   public static final CommandXboxController DRIVER_CONTROLLER = new CommandXboxController(
       RobotMap.DRIVE_CONTROLLER_PORT);
   public static final CommandXboxController OPERATOR_CONTROLLER = new CommandXboxController(
@@ -115,6 +120,7 @@ public class Robot extends LoggedRobot {
   public static final AdjustableHoodSubsystem ADJUSTABLE_HOOD_SUBSYSTEM = new AdjustableHoodSubsystem();
   public static final PathPlannerConfigurator PATHPLANNER_CONFIG = new PathPlannerConfigurator();
   public static final AutoChooserReactSubsystem AUTO_CHOOSER_REACT_SUBSYSTEM = new AutoChooserReactSubsystem();
+
 
   public static boolean isIntaking = false;
   public final static FieldZones FIELD_ZONES = new FieldZones();
@@ -142,7 +148,7 @@ public class Robot extends LoggedRobot {
   public static double lastLoopTime = 0;
   public Robot() {
 
-    super(0.004);
+    super(0.02);
     
 
       if(isSimulation()){
@@ -415,8 +421,12 @@ public class Robot extends LoggedRobot {
   public void robotPeriodic() {
     setDriverStationData();
     FIELD_ZONES.fieldZonesPeriodic();
+    NETWORK_TABLES.logWithAK();
 
     CommandScheduler.getInstance().run();
+
+    Logger.recordOutput("Drive/ModuleTargets", DRIVETRAIN_SUBSYSTEM.getState().ModuleTargets);
+Logger.recordOutput("Drive/ModuleStates", DRIVETRAIN_SUBSYSTEM.getState().ModuleStates);
   }
 
   @Override
@@ -429,9 +439,9 @@ public class Robot extends LoggedRobot {
   }
 
   public Command getAutonomousCommand() {
-    return AUTO_CHOOSER_REACT_SUBSYSTEM.GetAutoCommand();
+    //return AUTO_CHOOSER_REACT_SUBSYSTEM.GetAutoCommand();
     // return new InstantCommand(() -> System.out.println("Hello"));
-    // return AutoBuilder.buildAuto("Right-1-Cycle");
+    return AutoBuilder.buildAuto("Left-2-Cycle-Middle");
   }
 
   @Override
@@ -471,6 +481,7 @@ public class Robot extends LoggedRobot {
 
   @Override
   public void simulationInit() {
+    PhotonCamera.setVersionCheckEnabled(false);
   }
 
   @Override
@@ -478,6 +489,9 @@ public class Robot extends LoggedRobot {
         lastLoopTime = periodicTimer.get();
     periodicTimer.restart();
     MechanismSim.periodic();
+    MotorSimTalonFX.updateBattery();
     timesRun++; 
   }
+
+
 }

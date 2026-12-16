@@ -52,7 +52,7 @@ public class AdjustableHoodSubsystem extends SubsystemBase {
 
   private CANcoderConfiguration createCANcoderConfigurationObject() {
     CANcoderConfiguration cc_cfg = new CANcoderConfiguration();
-    cc_cfg.MagnetSensor.withMagnetOffset(HoodConstants.MAGNET_OFFSET);
+    cc_cfg.MagnetSensor.withMagnetOffset(Robot.isSimulation() ? 0 : HoodConstants.MAGNET_OFFSET);
     return cc_cfg;
   }
 
@@ -188,7 +188,6 @@ public class AdjustableHoodSubsystem extends SubsystemBase {
 
   @Override
   public void simulationPeriodic() {
-    hoodSim.updateMotor();
   }
 
   /** Creates a new AdjustableHoodSubsystem. */
@@ -201,7 +200,7 @@ public class AdjustableHoodSubsystem extends SubsystemBase {
 
         if (Robot.isSimulation()) {
 
-    hoodSim = new MotorSimTalonFX("hood",_hoodMotor, 72.8,1, DCMotor.getKrakenX44(1)).withCANcoder(_CANcoder, ChassisReference.CounterClockwise_Positive, 72.8/ HoodConstants.ROTOR_TO_SENSOR_RATIO);
+    hoodSim = new MotorSimTalonFX("hood",_hoodMotor, -72.8,1, DCMotor.getKrakenX44(1)).withCANcoder(_CANcoder, ChassisReference.CounterClockwise_Positive, -72.8/ HoodConstants.ROTOR_TO_SENSOR_RATIO);
     hoodSim.getTalonFX().getSimState().setMotorType(MotorType.KrakenX44);
         }
     // populateAngleToPositionMap();

@@ -65,7 +65,11 @@ public class LocalizationCamera {
         cameraProp.setAvgLatencyMs(avgLatMS);
         cameraProp.setLatencyStdDevMs(latStdDevMs);
 
+        
         cameraSim = new PhotonCameraSim(camera, cameraProp);
+                cameraSim.enableRawStream(false);
+cameraSim.enableProcessedStream(false);
+cameraSim.enableDrawWireframe(false);
     }
 
     public LocalizationCamera(String cameraN) {

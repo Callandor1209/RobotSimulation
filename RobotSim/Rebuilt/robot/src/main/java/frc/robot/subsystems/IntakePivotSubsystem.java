@@ -59,7 +59,7 @@ public class IntakePivotSubsystem extends SubsystemBase {
 
     intakeExtended = false;
     if (Robot.isSimulation()) {
-      intakePivotSim = new MotorSimTalonFX("deploy", _intakePivotMotor,49.37 ,1, DCMotor.getKrakenX60(1)).withCANcoder(_CANcoder, ChassisReference.Clockwise_Positive,1);
+      intakePivotSim = new MotorSimTalonFX("deploy", _intakePivotMotor,-IntakeConstants.ROTOR_TO_SENSOR_RATIO * IntakeConstants.SENSOR_TO_MECHANISM_RATIO ,1, DCMotor.getKrakenX60(1)).withCANcoder(_CANcoder, ChassisReference.Clockwise_Positive, IntakeConstants.SENSOR_TO_MECHANISM_RATIO);
     }
 
     _intakePivotMotor.setPosition(0);
@@ -90,7 +90,6 @@ public class IntakePivotSubsystem extends SubsystemBase {
 
   @Override
   public void simulationPeriodic() {
-    intakePivotSim.updateMotor();
   }
 
   public void setIntakePivotMotorPower(double speed) {
@@ -188,7 +187,7 @@ public class IntakePivotSubsystem extends SubsystemBase {
 
   private CANcoderConfiguration createCANcoderConfigurationObject() {
     CANcoderConfiguration cc_cfg = new CANcoderConfiguration();
-    cc_cfg.MagnetSensor.withMagnetOffset(IntakeConstants.MAGNET_OFFSET);
+    cc_cfg.MagnetSensor.withMagnetOffset(Robot.isSimulation() ? 0 : IntakeConstants.MAGNET_OFFSET);
     cc_cfg.MagnetSensor.SensorDirection = SensorDirectionValue.Clockwise_Positive;
     return cc_cfg;
   }

@@ -22,6 +22,8 @@ public class MechanismSim {
     public static void periodic(){
         turretPose = new Pose3d(-0.05, -0.08, 0, new Rotation3d(0, 0, Math.toRadians(Robot.TURRET_SUBSYSTEM.getCurrentAngle())));
         intakePose = new Pose3d(0.25, 0.125, 0.245, new Rotation3d(0, Math.toRadians(Robot.INTAKE_PIVOT_SUBSYSTEM.getIntakePivotMotorPosition()),0));
+                Logger.recordOutput("MechSim/Intake", intakePose);
+                        Logger.recordOutput("MechSim/Turret", turretPose);
     }
 
     // Intake methods

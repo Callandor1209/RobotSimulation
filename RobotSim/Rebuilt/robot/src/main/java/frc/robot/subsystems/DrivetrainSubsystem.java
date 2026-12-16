@@ -391,16 +391,6 @@ public class DrivetrainSubsystem extends TunerSwerveDrivetrain implements Subsys
                     if(Robot.NETWORK_TABLES != null){
         Robot.NETWORK_TABLES.periodic();
         }
-        if(Robot.isSimulation()){
-        frontLeftDriveSim.updateMotor();
-        frontLeftSteerSim.updateMotor();
-        frontRightDriveSim.updateMotor();
-        frontRightSteerSim.updateMotor();
-        backLeftDriveSim.updateMotor();
-        backLeftSteerSim.updateMotor();
-        backRightDriveSim.updateMotor();
-        backRightSteerSim.updateMotor();
-        }
         });
         m_simNotifier.startPeriodic(kSimLoopPeriod);
     }

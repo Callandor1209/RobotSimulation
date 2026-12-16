@@ -9,7 +9,7 @@
       "prevControl": null,
       "nextControl": {
         "x": 6.749866666666665,
-        "y": 0.7998444444444428
+        "y": 0.7998444444444415
       },
       "isLocked": false,
       "linkedName": "Right-2-Cycle-Middle 4"
@@ -21,7 +21,7 @@
       },
       "prevControl": {
         "x": 6.983733333333333,
-        "y": 0.4295555555555552
+        "y": 0.429555555555555
       },
       "nextControl": null,
       "isLocked": false,

@@ -104,27 +104,33 @@
     <mesh file="block_cad_block_cad_depot_red/block_cad_block_cad_depot_red_collision_1.obj" />
     <mesh file="block_cad_block_cad_depot_red/block_cad_block_cad_depot_red_collision_2.obj" />
     <mesh file="block_cad_block_cad_hub_blue/block_cad_block_cad_hub_blue.obj" />
-    <mesh file="block_cad_block_cad_hub_blue/block_cad_block_cad_hub_blue_collision_0.obj" />
-    <mesh file="block_cad_block_cad_hub_blue/block_cad_block_cad_hub_blue_collision_1.obj" />
-    <mesh file="block_cad_block_cad_hub_blue/block_cad_block_cad_hub_blue_collision_2.obj" />
-    <mesh file="block_cad_block_cad_hub_blue/block_cad_block_cad_hub_blue_collision_3.obj" />
-    <mesh file="block_cad_block_cad_hub_blue/block_cad_block_cad_hub_blue_collision_4.obj" />
-    <mesh file="block_cad_block_cad_hub_blue/block_cad_block_cad_hub_blue_collision_5.obj" />
-    <mesh file="block_cad_block_cad_hub_blue/block_cad_block_cad_hub_blue_collision_6.obj" />
-    <mesh file="block_cad_block_cad_hub_blue/block_cad_block_cad_hub_blue_collision_7.obj" />
-    <mesh file="block_cad_block_cad_hub_blue/block_cad_block_cad_hub_blue_collision_8.obj" />
-    <mesh file="block_cad_block_cad_hub_blue/block_cad_block_cad_hub_blue_collision_9.obj" />
-    <mesh file="block_cad_block_cad_hub_blue/block_cad_block_cad_hub_blue_collision_10.obj" />
+    <!-- hub_blue: open funnel, hollow inside, ramp out the front slot -->
+    <mesh name="hub_blue_funnel_0" vertex="3.9950 0.0000 1.4350 3.8200 0.3031 1.4350 3.9530 0.5335 1.8290 4.2610 0.0000 1.8290 3.9950 0.0000 1.4150 3.8200 0.3031 1.4150 3.9530 0.5335 1.8090 4.2610 0.0000 1.8090" />
+    <mesh name="hub_blue_deck_0" vertex="3.9950 0.0000 1.4400 3.8200 0.3031 1.4400 4.2450 0.0000 1.4400 3.9914 0.6000 1.4400 4.2450 0.6000 1.4400 4.2450 0.6000 1.4400 3.9950 0.0000 1.4200 3.8200 0.3031 1.4200 4.2450 0.0000 1.4200 3.9914 0.6000 1.4200 4.2450 0.6000 1.4200 4.2450 0.6000 1.4200" />
+    <mesh name="hub_blue_funnel_1" vertex="3.8200 0.3031 1.4350 3.4700 0.3031 1.4350 3.3370 0.5335 1.8290 3.9530 0.5335 1.8290 3.8200 0.3031 1.4150 3.4700 0.3031 1.4150 3.3370 0.5335 1.8090 3.9530 0.5335 1.8090" />
+    <mesh name="hub_blue_deck_1" vertex="3.8200 0.3031 1.4400 3.4700 0.3031 1.4400 3.9914 0.6000 1.4400 3.2986 0.6000 1.4400 3.8200 0.3031 1.4200 3.4700 0.3031 1.4200 3.9914 0.6000 1.4200 3.2986 0.6000 1.4200" />
+    <mesh name="hub_blue_funnel_2" vertex="3.4700 0.3031 1.4350 3.2950 0.0000 1.4350 3.0290 0.0000 1.8290 3.3370 0.5335 1.8290 3.4700 0.3031 1.4150 3.2950 0.0000 1.4150 3.0290 0.0000 1.8090 3.3370 0.5335 1.8090" />
+    <mesh name="hub_blue_deck_2" vertex="3.4700 0.3031 1.4400 3.2950 0.0000 1.4400 3.2986 0.6000 1.4400 3.0450 0.0000 1.4400 3.0450 0.6000 1.4400 3.0450 0.6000 1.4400 3.4700 0.3031 1.4200 3.2950 0.0000 1.4200 3.2986 0.6000 1.4200 3.0450 0.0000 1.4200 3.0450 0.6000 1.4200 3.0450 0.6000 1.4200" />
+    <mesh name="hub_blue_funnel_3" vertex="3.2950 0.0000 1.4350 3.4700 -0.3031 1.4350 3.3370 -0.5335 1.8290 3.0290 0.0000 1.8290 3.2950 0.0000 1.4150 3.4700 -0.3031 1.4150 3.3370 -0.5335 1.8090 3.0290 0.0000 1.8090" />
+    <mesh name="hub_blue_deck_3" vertex="3.2950 0.0000 1.4400 3.4700 -0.3031 1.4400 3.0450 0.0000 1.4400 3.2986 -0.6000 1.4400 3.0450 -0.6000 1.4400 3.0450 -0.6000 1.4400 3.2950 0.0000 1.4200 3.4700 -0.3031 1.4200 3.0450 0.0000 1.4200 3.2986 -0.6000 1.4200 3.0450 -0.6000 1.4200 3.0450 -0.6000 1.4200" />
+    <mesh name="hub_blue_funnel_4" vertex="3.4700 -0.3031 1.4350 3.8200 -0.3031 1.4350 3.9530 -0.5335 1.8290 3.3370 -0.5335 1.8290 3.4700 -0.3031 1.4150 3.8200 -0.3031 1.4150 3.9530 -0.5335 1.8090 3.3370 -0.5335 1.8090" />
+    <mesh name="hub_blue_deck_4" vertex="3.4700 -0.3031 1.4400 3.8200 -0.3031 1.4400 3.2986 -0.6000 1.4400 3.9914 -0.6000 1.4400 3.4700 -0.3031 1.4200 3.8200 -0.3031 1.4200 3.2986 -0.6000 1.4200 3.9914 -0.6000 1.4200" />
+    <mesh name="hub_blue_funnel_5" vertex="3.8200 -0.3031 1.4350 3.9950 0.0000 1.4350 4.2610 0.0000 1.8290 3.9530 -0.5335 1.8290 3.8200 -0.3031 1.4150 3.9950 0.0000 1.4150 4.2610 0.0000 1.8090 3.9530 -0.5335 1.8090" />
+    <mesh name="hub_blue_deck_5" vertex="3.8200 -0.3031 1.4400 3.9950 0.0000 1.4400 3.9914 -0.6000 1.4400 4.2450 -0.0000 1.4400 4.2450 -0.6000 1.4400 4.2450 -0.6000 1.4400 3.8200 -0.3031 1.4200 3.9950 0.0000 1.4200 3.9914 -0.6000 1.4200 4.2450 -0.0000 1.4200 4.2450 -0.6000 1.4200 4.2450 -0.6000 1.4200" />
     <mesh file="block_cad_block_cad_hub_red/block_cad_block_cad_hub_red.obj" />
-    <mesh file="block_cad_block_cad_hub_red/block_cad_block_cad_hub_red_collision_0.obj" />
-    <mesh file="block_cad_block_cad_hub_red/block_cad_block_cad_hub_red_collision_1.obj" />
-    <mesh file="block_cad_block_cad_hub_red/block_cad_block_cad_hub_red_collision_2.obj" />
-    <mesh file="block_cad_block_cad_hub_red/block_cad_block_cad_hub_red_collision_3.obj" />
-    <mesh file="block_cad_block_cad_hub_red/block_cad_block_cad_hub_red_collision_4.obj" />
-    <mesh file="block_cad_block_cad_hub_red/block_cad_block_cad_hub_red_collision_5.obj" />
-    <mesh file="block_cad_block_cad_hub_red/block_cad_block_cad_hub_red_collision_6.obj" />
-    <mesh file="block_cad_block_cad_hub_red/block_cad_block_cad_hub_red_collision_7.obj" />
-    <mesh file="block_cad_block_cad_hub_red/block_cad_block_cad_hub_red_collision_8.obj" />
+    <!-- hub_red: open funnel, hollow inside, ramp out the front slot -->
+    <mesh name="hub_red_funnel_0" vertex="-3.2950 0.0000 1.4350 -3.4700 0.3031 1.4350 -3.3370 0.5335 1.8290 -3.0290 0.0000 1.8290 -3.2950 0.0000 1.4150 -3.4700 0.3031 1.4150 -3.3370 0.5335 1.8090 -3.0290 0.0000 1.8090" />
+    <mesh name="hub_red_deck_0" vertex="-3.2950 0.0000 1.4400 -3.4700 0.3031 1.4400 -3.0450 0.0000 1.4400 -3.2986 0.6000 1.4400 -3.0450 0.6000 1.4400 -3.0450 0.6000 1.4400 -3.2950 0.0000 1.4200 -3.4700 0.3031 1.4200 -3.0450 0.0000 1.4200 -3.2986 0.6000 1.4200 -3.0450 0.6000 1.4200 -3.0450 0.6000 1.4200" />
+    <mesh name="hub_red_funnel_1" vertex="-3.4700 0.3031 1.4350 -3.8200 0.3031 1.4350 -3.9530 0.5335 1.8290 -3.3370 0.5335 1.8290 -3.4700 0.3031 1.4150 -3.8200 0.3031 1.4150 -3.9530 0.5335 1.8090 -3.3370 0.5335 1.8090" />
+    <mesh name="hub_red_deck_1" vertex="-3.4700 0.3031 1.4400 -3.8200 0.3031 1.4400 -3.2986 0.6000 1.4400 -3.9914 0.6000 1.4400 -3.4700 0.3031 1.4200 -3.8200 0.3031 1.4200 -3.2986 0.6000 1.4200 -3.9914 0.6000 1.4200" />
+    <mesh name="hub_red_funnel_2" vertex="-3.8200 0.3031 1.4350 -3.9950 0.0000 1.4350 -4.2610 0.0000 1.8290 -3.9530 0.5335 1.8290 -3.8200 0.3031 1.4150 -3.9950 0.0000 1.4150 -4.2610 0.0000 1.8090 -3.9530 0.5335 1.8090" />
+    <mesh name="hub_red_deck_2" vertex="-3.8200 0.3031 1.4400 -3.9950 0.0000 1.4400 -3.9914 0.6000 1.4400 -4.2450 0.0000 1.4400 -4.2450 0.6000 1.4400 -4.2450 0.6000 1.4400 -3.8200 0.3031 1.4200 -3.9950 0.0000 1.4200 -3.9914 0.6000 1.4200 -4.2450 0.0000 1.4200 -4.2450 0.6000 1.4200 -4.2450 0.6000 1.4200" />
+    <mesh name="hub_red_funnel_3" vertex="-3.9950 0.0000 1.4350 -3.8200 -0.3031 1.4350 -3.9530 -0.5335 1.8290 -4.2610 0.0000 1.8290 -3.9950 0.0000 1.4150 -3.8200 -0.3031 1.4150 -3.9530 -0.5335 1.8090 -4.2610 0.0000 1.8090" />
+    <mesh name="hub_red_deck_3" vertex="-3.9950 0.0000 1.4400 -3.8200 -0.3031 1.4400 -4.2450 0.0000 1.4400 -3.9914 -0.6000 1.4400 -4.2450 -0.6000 1.4400 -4.2450 -0.6000 1.4400 -3.9950 0.0000 1.4200 -3.8200 -0.3031 1.4200 -4.2450 0.0000 1.4200 -3.9914 -0.6000 1.4200 -4.2450 -0.6000 1.4200 -4.2450 -0.6000 1.4200" />
+    <mesh name="hub_red_funnel_4" vertex="-3.8200 -0.3031 1.4350 -3.4700 -0.3031 1.4350 -3.3370 -0.5335 1.8290 -3.9530 -0.5335 1.8290 -3.8200 -0.3031 1.4150 -3.4700 -0.3031 1.4150 -3.3370 -0.5335 1.8090 -3.9530 -0.5335 1.8090" />
+    <mesh name="hub_red_deck_4" vertex="-3.8200 -0.3031 1.4400 -3.4700 -0.3031 1.4400 -3.9914 -0.6000 1.4400 -3.2986 -0.6000 1.4400 -3.8200 -0.3031 1.4200 -3.4700 -0.3031 1.4200 -3.9914 -0.6000 1.4200 -3.2986 -0.6000 1.4200" />
+    <mesh name="hub_red_funnel_5" vertex="-3.4700 -0.3031 1.4350 -3.2950 0.0000 1.4350 -3.0290 0.0000 1.8290 -3.3370 -0.5335 1.8290 -3.4700 -0.3031 1.4150 -3.2950 0.0000 1.4150 -3.0290 0.0000 1.8090 -3.3370 -0.5335 1.8090" />
+    <mesh name="hub_red_deck_5" vertex="-3.4700 -0.3031 1.4400 -3.2950 0.0000 1.4400 -3.2986 -0.6000 1.4400 -3.0450 -0.0000 1.4400 -3.0450 -0.6000 1.4400 -3.0450 -0.6000 1.4400 -3.4700 -0.3031 1.4200 -3.2950 0.0000 1.4200 -3.2986 -0.6000 1.4200 -3.0450 -0.0000 1.4200 -3.0450 -0.6000 1.4200 -3.0450 -0.6000 1.4200" />
     <mesh file="block_cad_block_cad_outpost_blue/block_cad_block_cad_outpost_blue.obj" />
     <mesh file="block_cad_block_cad_outpost_blue/block_cad_block_cad_outpost_blue_collision_0.obj" />
     <mesh file="block_cad_block_cad_outpost_blue/block_cad_block_cad_outpost_blue_collision_1.obj" />
@@ -251,7 +257,7 @@
     <mesh file="block_cad_block_cad_trench_pin_red/block_cad_block_cad_trench_pin_red_collision_1.obj" />
   </asset>
   <worldbody>
-    <body pos="8.27 4.035 0">
+    <body pos="8.27 4.035 0" quat="0 0 0 1">
     <body name="block_cad_block_cad_alliance_station_blue_1_2">
       <geom material="0.901961_0.901961_0.901961_0.000000_0.000000" mesh="block_cad_block_cad_alliance_station_blue_1_2" class="visual" />
       <geom mesh="block_cad_block_cad_alliance_station_blue_1_2_collision_0" rgba="0.47898426941079053 0.14269823251627567 0.06317316330803358 1" class="collision" />
@@ -336,7 +342,7 @@
       <geom mesh="block_cad_block_cad_alliance_station_red_corner_upright_collision_2" rgba="0.5362559012084177 0.6982004354449469 0.2149157379535256 1" class="collision" />
       <geom mesh="block_cad_block_cad_alliance_station_red_corner_upright_collision_3" rgba="0.32227932129279036 0.6881655196791729 0.545293380983784 1" class="collision" />
     </body>
-    <body pos="0 0 .125">
+    <body pos="0 0 0"> <!-- was 0.125 to sit on the old 12.4 cm-high floor collision -->
     <body name="block_cad_block_cad_bump_blue_audience">
       <geom material="0.447059_0.243137_0.000000_0.000000_0.000000" mesh="block_cad_block_cad_bump_blue_audience" class="visual" />
       <geom mesh="block_cad_block_cad_bump_blue_audience_collision_0" rgba="0.2081090200599628 0.4618073294920424 0.773264176155712 1" class="collision" />
@@ -356,7 +362,8 @@
     </body>
     <body name="block_cad_block_cad_carpet">
       <geom material="0.501961_0.501961_0.501961_0.000000_0.000000" mesh="block_cad_block_cad_carpet" class="visual" />
-      <geom mesh="block_cad_block_cad_carpet_collision_0" rgba="0.3367510260324055 0.9050340407133876 0.6836947937871549 1" class="collision" />
+      <!-- flat floor, top at z=0 (the old carpet collision mesh was a 25 cm slab topping out at 12.4 cm) -->
+      <geom type="box" size="11.34 4.6 0.05" pos="0 0 -0.05" rgba="0.3367510260324055 0.9050340407133876 0.6836947937871549 1" class="collision" />
     </body>
     <body name="block_cad_block_cad_depot_blue">
       <geom material="0.000000_0.000000_1.000000_0.000000_0.000000" mesh="block_cad_block_cad_depot_blue" class="visual" />
@@ -372,29 +379,51 @@
     </body>
     <body name="block_cad_block_cad_hub_blue">
       <geom material="0.000000_0.000000_1.000000_0.000000_0.000000" mesh="block_cad_block_cad_hub_blue" class="visual" />
-      <geom mesh="block_cad_block_cad_hub_blue_collision_0" rgba="0.8149411749124535 0.1868252850478216 0.3132950525778284 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_blue_collision_1" rgba="0.3858795314440121 0.23061174471492696 0.586592930916944 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_blue_collision_2" rgba="0.2602390475709426 0.29674241942756563 0.8884914106502118 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_blue_collision_3" rgba="0.14116844130626516 0.1280628913909856 0.3146079562488946 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_blue_collision_4" rgba="0.8844830403717173 0.4483621250816564 0.40125308780082103 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_blue_collision_5" rgba="0.4570131206884893 0.7562975580226255 0.5659038287894381 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_blue_collision_6" rgba="0.5917504932978757 0.10530529454692228 0.873773734909303 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_blue_collision_7" rgba="0.5066220777572362 0.2304267818453194 0.9427738475338279 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_blue_collision_8" rgba="0.684286685326469 0.5340294010290092 0.14410572296559654 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_blue_collision_9" rgba="0.8701562338095385 0.035365277889341074 0.2714829491788445 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_blue_collision_10" rgba="0.6882562931194148 0.20002555503180663 0.5873395299360595 1" class="collision" />
+      <geom name="hub_blue_wall_left" type="box" pos="3.6450 0.5800 0.7200" size="0.6000 0.0200 0.7200" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_wall_right" type="box" pos="3.6450 -0.5800 0.7200" size="0.6000 0.0200 0.7200" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_wall_back" type="box" pos="4.2250 0.0000 0.7200" size="0.0200 0.6000 0.7200" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_wall_front_low" type="box" pos="3.0650 0.0000 0.3850" size="0.0200 0.6000 0.3850" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_wall_front_high" type="box" pos="3.0650 0.0000 1.2025" size="0.0200 0.6000 0.2375" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_slot_post_left" type="box" pos="3.0650 0.5750 0.8675" size="0.0200 0.0250 0.0975" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_slot_post_right" type="box" pos="3.0650 -0.5750 0.8675" size="0.0200 0.0250 0.0975" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_ramp" type="box" pos="3.6517 0.0000 0.9662" size="0.6374 0.5600 0.0200" euler="0.0000 -19.7143 0.0000" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_funnel_0" mesh="hub_blue_funnel_0" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_deck_0" mesh="hub_blue_deck_0" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_funnel_1" mesh="hub_blue_funnel_1" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_deck_1" mesh="hub_blue_deck_1" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_funnel_2" mesh="hub_blue_funnel_2" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_deck_2" mesh="hub_blue_deck_2" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_funnel_3" mesh="hub_blue_funnel_3" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_deck_3" mesh="hub_blue_deck_3" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_funnel_4" mesh="hub_blue_funnel_4" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_deck_4" mesh="hub_blue_deck_4" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_funnel_5" mesh="hub_blue_funnel_5" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_deck_5" mesh="hub_blue_deck_5" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_blue_net" type="box" pos="2.7800 0.0000 2.3500" size="0.0100 0.7200 0.7000" rgba="0.6 0.6 0.6 1" class="collision" />
     </body>
     <body name="block_cad_block_cad_hub_red">
       <geom material="1.000000_0.000000_0.000000_0.000000_0.000000" mesh="block_cad_block_cad_hub_red" class="visual" />
-      <geom mesh="block_cad_block_cad_hub_red_collision_0" rgba="0.333174031270119 0.5346832502936203 0.38383337599164336 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_red_collision_1" rgba="0.38054720953772403 0.9079359280655768 0.2566508518983477 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_red_collision_2" rgba="0.31173220662722034 0.26414808205383755 0.5139848635211102 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_red_collision_3" rgba="0.47983421811516025 0.3019011448408149 0.934931450173923 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_red_collision_4" rgba="0.3673767649164251 0.3701316411991161 0.9647080627292194 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_red_collision_5" rgba="0.7180844918017327 0.5743990245405952 0.30222380531605275 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_red_collision_6" rgba="0.14598747533197087 0.26769386084514535 0.5254577799121946 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_red_collision_7" rgba="0.8553474760602073 0.6177715624347665 0.8283923497537532 1" class="collision" />
-      <geom mesh="block_cad_block_cad_hub_red_collision_8" rgba="0.5443541853838721 0.9730714987097201 0.9295622412635385 1" class="collision" />
+      <geom name="hub_red_wall_left" type="box" pos="-3.6450 0.5800 0.7200" size="0.6000 0.0200 0.7200" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_wall_right" type="box" pos="-3.6450 -0.5800 0.7200" size="0.6000 0.0200 0.7200" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_wall_back" type="box" pos="-4.2250 0.0000 0.7200" size="0.0200 0.6000 0.7200" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_wall_front_low" type="box" pos="-3.0650 0.0000 0.3850" size="0.0200 0.6000 0.3850" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_wall_front_high" type="box" pos="-3.0650 0.0000 1.2025" size="0.0200 0.6000 0.2375" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_slot_post_left" type="box" pos="-3.0650 0.5750 0.8675" size="0.0200 0.0250 0.0975" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_slot_post_right" type="box" pos="-3.0650 -0.5750 0.8675" size="0.0200 0.0250 0.0975" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_ramp" type="box" pos="-3.6517 0.0000 0.9662" size="0.6374 0.5600 0.0200" euler="0.0000 19.7143 0.0000" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_funnel_0" mesh="hub_red_funnel_0" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_deck_0" mesh="hub_red_deck_0" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_funnel_1" mesh="hub_red_funnel_1" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_deck_1" mesh="hub_red_deck_1" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_funnel_2" mesh="hub_red_funnel_2" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_deck_2" mesh="hub_red_deck_2" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_funnel_3" mesh="hub_red_funnel_3" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_deck_3" mesh="hub_red_deck_3" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_funnel_4" mesh="hub_red_funnel_4" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_deck_4" mesh="hub_red_deck_4" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_funnel_5" mesh="hub_red_funnel_5" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_deck_5" mesh="hub_red_deck_5" rgba="0.6 0.6 0.6 1" class="collision" />
+      <geom name="hub_red_net" type="box" pos="-2.7800 0.0000 2.3500" size="0.0100 0.7200 0.7000" rgba="0.6 0.6 0.6 1" class="collision" />
     </body>
     <body name="block_cad_block_cad_outpost_blue">
       <geom material="0.000000_0.000000_1.000000_0.000000_0.000000" mesh="block_cad_block_cad_outpost_blue" class="visual" />
@@ -477,7 +506,8 @@
     <body name="block_cad_block_cad_trench_fixed_blue">
       <geom material="0.972549_0.529412_0.003922_0.000000_0.000000" mesh="block_cad_block_cad_trench_fixed_blue" class="visual" />
       <geom mesh="block_cad_block_cad_trench_fixed_blue_collision_0" rgba="0.3031969090812001 0.6224621285361891 0.11669257300635605 1" class="collision" />
-      <geom mesh="block_cad_block_cad_trench_fixed_blue_collision_1" rgba="0.8134963215442454 0.6936070185212475 0.5238372537425752 1" class="collision" />
+      <!-- trench beam: underside at the real 56.5 cm (collision_1 sagged to 52.1 cm) -->
+      <geom type="box" pos="3.645 3.5025 0.6255" size="0.076 0.7515 0.0605" rgba="0.8134963215442454 0.6936070185212475 0.5238372537425752 1" class="collision" />
       <geom mesh="block_cad_block_cad_trench_fixed_blue_collision_2" rgba="0.7199809398622042 0.7184270604258247 0.4727585373440166 1" class="collision" />
       <geom mesh="block_cad_block_cad_trench_fixed_blue_collision_3" rgba="0.9880965474613651 0.7903015768199015 0.48190047446578277 1" class="collision" />
       <geom mesh="block_cad_block_cad_trench_fixed_blue_collision_4" rgba="0.20974739541388443 0.6317649596428452 0.01965660491835608 1" class="collision" />
@@ -488,7 +518,8 @@
     <body name="block_cad_block_cad_trench_fixed_red">
       <geom material="0.972549_0.529412_0.003922_0.000000_0.000000" mesh="block_cad_block_cad_trench_fixed_red" class="visual" />
       <geom mesh="block_cad_block_cad_trench_fixed_red_collision_0" rgba="0.8260076063675661 0.43182521733781953 0.15033168135378772 1" class="collision" />
-      <geom mesh="block_cad_block_cad_trench_fixed_red_collision_1" rgba="0.9419228177308078 0.36958405852603704 0.052119654296107765 1" class="collision" />
+      <!-- trench beam: underside at the real 56.5 cm (collision_1 sagged to 51.2 cm) -->
+      <geom type="box" pos="-3.645 -3.5025 0.6255" size="0.076 0.7515 0.0605" rgba="0.9419228177308078 0.36958405852603704 0.052119654296107765 1" class="collision" />
       <geom mesh="block_cad_block_cad_trench_fixed_red_collision_2" rgba="0.4930522348070109 0.40511402709307365 0.8767046110959994 1" class="collision" />
       <geom mesh="block_cad_block_cad_trench_fixed_red_collision_3" rgba="0.4906020935396752 0.1648420952658708 0.30980529762690545 1" class="collision" />
       <geom mesh="block_cad_block_cad_trench_fixed_red_collision_4" rgba="0.8756929024314752 0.007469215662837536 0.5251896435853902 1" class="collision" />

@@ -155,6 +155,9 @@ public class ShooterSubsystem extends SubsystemBase {
 
   @Override
   public void simulationPeriodic() {
-    shooterSim.updateMotor();
+  }
+
+    public TalonFX getMotor(){
+    return _shooterMotor;
   }
 }

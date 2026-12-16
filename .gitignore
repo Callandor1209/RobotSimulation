@@ -1,0 +1,22 @@
+# Sim: things the sim makes by itself. Nothing here needs to be in git.
+
+# Compiled model caches (rebuilt automatically from the XMLs on the first run)
+**/compiled_*.mjb
+
+# Recordings
+**/sim_*.mp4
+
+# MuJoCo's own error log
+**/MUJOCO_LOG.TXT
+
+# Merger caches and backups (rebuilt on the next merge)
+**/mjmerge_collision/
+**/mujoco_meshes/
+**/mjmerge_backups/
+
+# Python
+**/__pycache__/
+*.pyc
+**/compiled_model.zip
+**/*.mjb
+**/*.mp4

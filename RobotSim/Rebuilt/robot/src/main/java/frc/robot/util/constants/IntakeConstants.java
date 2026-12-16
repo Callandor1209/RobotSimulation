@@ -95,12 +95,6 @@ public class IntakeConstants {
         slot0.GravityType = GravityTypeValue.Arm_Cosine;
         slot0.StaticFeedforwardSign = StaticFeedforwardSignValue.UseClosedLoopSign;
 
-        if (Robot.isSimulation()) {// lot0.kV = 0.5;
-            slot0.kP = 5;
-            // slot0.kI = 0.25;
-            slot0.kD = 0.0;
-        }
-
         return slot0;
     }
 

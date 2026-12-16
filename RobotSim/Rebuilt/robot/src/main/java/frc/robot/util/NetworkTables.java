@@ -5,6 +5,7 @@
 package frc.robot.util;
 
 import java.util.ArrayList;
+import java.util.concurrent.CopyOnWriteArrayList;
 
 import org.littletonrobotics.junction.Logger;
 
@@ -24,6 +25,7 @@ import edu.wpi.first.networktables.NetworkTable;
 import edu.wpi.first.networktables.NetworkTableInstance;
 import edu.wpi.first.networktables.StringArrayPublisher;
 import edu.wpi.first.networktables.StringArraySubscriber;
+import edu.wpi.first.networktables.StructArraySubscriber;
 import edu.wpi.first.networktables.StructSubscriber;
 import frc.robot.Robot;
 
@@ -44,19 +46,29 @@ public class NetworkTables {
 
     StructSubscriber<Pose3d> robotPosition;
 
+    StructArraySubscriber<Pose3d> fuelPoses;
+
     Pigeon2 pigeon2 = Robot.DRIVETRAIN_SUBSYSTEM.getPigeon2();
 
-    ArrayList<Double> steerVoltageArray = new ArrayList<>();
-    ArrayList<Double> driveVoltageArray = new ArrayList<>();
-
+    CopyOnWriteArrayList<Double> steerVoltageArray = new CopyOnWriteArrayList<>();
+    CopyOnWriteArrayList<Double> driveVoltageArray = new CopyOnWriteArrayList<>();
+    
     NetworkTableInstance inst = NetworkTableInstance.getDefault();
     NetworkTable table = inst.getTable("Sim Logging Table");
 
-    private ArrayList<String> subsystemArray = new ArrayList<>();
+    private boolean withAKLogging = false;
+
+    private static CopyOnWriteArrayList<String> subsystemArray = new CopyOnWriteArrayList<>();
     private StringArrayPublisher  subsystemArrayPub;
 
-    private ArrayList<Double> gearRatioArray = new ArrayList<>();
+    private static CopyOnWriteArrayList<Double> gearRatioArray = new CopyOnWriteArrayList<>();
     private DoubleArrayPublisher gearRatioPub;
+
+    private static CopyOnWriteArrayList<MotorSimTalonFX> motorSimArray = new CopyOnWriteArrayList<>();
+
+
+    Pose3d[] fuelPoseArray;
+    Pose3d robotPos;
 
     public NetworkTables() {
 
@@ -77,6 +89,13 @@ public class NetworkTables {
         driveVelocities = table.getDoubleArrayTopic("driveVelocities").subscribe(new double[] {0,0,0,0});
 
         robotPosition = table.getStructTopic("robotPosition", Pose3d.struct).subscribe(new Pose3d());
+
+        fuelPoses = table.getStructArrayTopic("fuelPoses", Pose3d.struct).subscribe(new Pose3d[] {new Pose3d()});
+    }
+
+    public NetworkTables withAdvantageKitLogging(){
+        withAKLogging = true;
+        return this;
     }
 
     public void periodic() {
@@ -86,10 +105,15 @@ public class NetworkTables {
        gearRatioPub.set(gearRatioArray.stream().mapToDouble(Double::doubleValue).toArray());
 
        
-        Pose3d robotPos = robotPosition.get();
+        robotPos = robotPosition.get();
+        fuelPoseArray = fuelPoses.get();
 
         pigeon2.getSimState().setSupplyVoltage(12);
         pigeon2.getSimState().setRawYaw(Math.toDegrees(robotPos.getRotation().getZ()));
+
+        for(int i = 0; i < motorSimArray.size(); i++){
+            motorSimArray.get(i).updateMotor();
+        }
 
         //Flush last so this loop's values go out now instead of next loop
         inst.flush();
@@ -99,6 +123,12 @@ public class NetworkTables {
         Pose3d robotPos = robotPosition.get();
         return new Pose2d(robotPos.getX(), robotPos.getY(), new Rotation2d(robotPos.getRotation().getZ()));
     }
+
+    public void logWithAK(){
+        Logger.recordOutput("Fuel Poses", fuelPoseArray);
+        Logger.recordOutput("Robot Pose", robotPos);
+    }
+
 
 
     @Deprecated
@@ -157,9 +187,10 @@ public class NetworkTables {
         
     }
 
-    public void registerSubsystem(String name, double gearRatio){
+    public static void registerSubsystem(String name, double gearRatio, MotorSimTalonFX motorSim){
         subsystemArray.add(name);
         gearRatioArray.add(gearRatio);
+        motorSimArray.add(motorSim);
     }
 
     //The decided way of logging swerves will be fl fr bl br (in accordance with the Phoenix CTRE method of logging )
