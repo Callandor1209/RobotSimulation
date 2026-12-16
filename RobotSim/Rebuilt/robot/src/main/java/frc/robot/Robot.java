@@ -152,13 +152,9 @@ public class Robot extends LoggedRobot {
     
 
       if(isSimulation()){
-      ProcessBuilder pb = new ProcessBuilder("py", "-u", "C:\\RobotSimulation\\RobotSim\\sim\\main.py").inheritIO();
+      ProcessBuilder pb = new ProcessBuilder("py", "-u", "C:\\RobotSimulation\\RobotSim\\sim\\main.py", "--rebuild").inheritIO();
       try {
         pb.start();
-        // int exitCode = pb.start().waitFor();
-        // if(exitCode != 0){
-        //   System.out.println("The simulation failed to start");
-        // }
         System.out.println("Java: Hello Python");
       } catch (IOException e) {
         e.printStackTrace();

@@ -1,0 +1,76 @@
+{
+  "start_pose": [
+    12.837,
+    0.598,
+    -3.1120000027102837
+  ],
+  "weight_lb": 110.0,
+  "swerve_modules": [
+    "fl",
+    "fr",
+    "bl",
+    "br"
+  ],
+  "wheel_friction": 1.2,
+  "bumper_meshes": [
+    "Fabric"
+  ],
+  "grip_joints": {
+    "flywheel_joint": 1.5,
+    "intake_lower_joint": 1.3,
+    "intake_upper_joint": 1.3,
+    "kicker1_joint": 1.3,
+    "kicker2_joint": 1.3,
+    "kicker3_joint": 1.3
+  },
+  "shooter_path_joints": [
+    "turret_joint",
+    "hood_joint",
+    "indexer_joint"
+  ],
+  "hood_pivot": [
+    "hood_joint",
+    "flywheel_joint"
+  ],
+  "no_carpet_joints": [
+    "baseplate_joint",
+    "deploy_joint",
+    "intake_tilt_joint",
+    "deploy_lower_link_joint"
+  ],
+  "joint_stops": {
+    "deploy_joint": [
+      0.0,
+      0.25
+    ]
+  },
+  "flywheel": {
+    "joint": "flywheel_joint",
+    "motors": 2,
+    "ks": 2.05,
+    "kv": 0.2,
+    "extra_inertia": 0.0009
+  },
+  "shot_efficiency": 1.1,
+  "rec_overlay_joints": [
+    "indexer_joint"
+  ],
+  "check_drive": {
+    "motor": "krakenX60",
+    "gear": 6.75,
+    "currentLimit": 120,
+    "driveJoints": [
+      "flDrive_joint",
+      "frDrive_joint",
+      "blDrive_joint",
+      "brDrive_joint"
+    ],
+    "steerJoints": [
+      "flSteer_joint",
+      "frSteer_joint",
+      "blSteer_joint",
+      "brSteer_joint"
+    ],
+    "steerGear": 21.4286
+  }
+}
